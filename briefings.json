@@ -1,5 +1,160 @@
 [
   {
+    "date": "2026-11-29",
+    "title": "KI, Plattformen und Hardware: Die wichtigsten Tech-Signale vom 29.11.2026",
+    "summary": "Am stärksten stechen heute drei Linien heraus: neue Hardware-Ansätze, Druck auf KI-/Creator-Plattformen und geopolitische Fragen rund um Infrastruktur. Dazu kommen ein fallender Krypto-Token und ein prominenter Auftritt von Nvidia-Chef Jensen Huang vor dem US-Kongress.",
+    "topSummary": "Heute ging es vor allem um KI-Infrastruktur, Plattform-Geschäftsmodelle und neue Hardware. Gleichzeitig zeigen mehrere Meldungen, wie eng Technik, Regulierung und öffentliche Wahrnehmung inzwischen zusammenhängen.",
+    "implications": [
+      "Creator- und Newsletter-Tools geraten unter Druck, wenn der Markt reifer wird und KI die Inhalteerstellung weiter verändert.",
+      "Neue Wearables wie Smart Lenses oder Smart Bandages deuten auf eine nächste Hardware-Welle hin, die auch für Produktvideos spannend sein kann.",
+      "Nvidias Kongressauftritt zeigt, dass KI-Infrastruktur politisch immer stärker reguliert und geprüft wird.",
+      "Bei Plattformen und Tokens bleibt das Risiko hoch, wenn Reichweite, Vertrauen oder Marktstimmung kippen."
+    ],
+    "watchlist": [
+      "Wie stark verlangsamt sich das Newsletter-Wachstum bei Substack und Beehiiv wirklich?",
+      "Welche Folgen hat Jensens Huangs Aussage vor dem Kongress für Nvidia und die KI-Industrie?",
+      "Ob Rocket doch noch irgendwie weiterfinanziert oder endgültig abgewickelt wird.",
+      "Wie sich Hardware- und Wearable-Startups von Prototypen zu massentauglichen Produkten entwickeln."
+    ],
+    "tags": [
+      "#KI",
+      "#CreatorEconomy",
+      "#Hardware",
+      "#Plattformen",
+      "#Regulierung",
+      "#Security"
+    ],
+    "stories": [
+      {
+        "title": "Neue Wearables rücken mit Smart-Contact-Lenses und Smart-Bandages noch näher an den Körper",
+        "originalTitle": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+        "category": "Hardware",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Einzelquelle",
+        "source": "TechCrunch AI",
+        "summary": "Zwei Startups arbeiten an Wearables, die Elektronik direkt auf Auge und Haut bringen. Damit verschiebt sich der Formfaktor von Technik wieder näher an den menschlichen Körper.",
+        "why": "Für Creator und Medienproduktionen ist das interessant, weil solche Interfaces neue Demo-, Review- und Storytelling-Formate ermöglichen. Langfristig könnten daraus auch neue Anwendungen für Gesundheit, AR und smarte Assistenz entstehen.",
+        "opportunity": "Als Zukunftsformat über die nächste Wearable-Generation beobachten.",
+        "links": [
+          "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+        ]
+      },
+      {
+        "title": "TechCrunch warnt vor dem Missbrauch von KI zum heimlichen Aufzeichnen von Dates",
+        "originalTitle": "Whatever you do with AI, don’t use it to secretly record your dates",
+        "category": "Security",
+        "priority": "hoch",
+        "signal": "mittel",
+        "relevance": "hoch",
+        "trust": "Einzelquelle",
+        "source": "TechCrunch AI",
+        "summary": "Ein Hedgefonds-Manager soll so besessen davon gewesen sein, sein Liebesleben zu optimieren, dass er Dates heimlich aufzeichnete. Die Meldung ist vor allem als Warnung vor verantwortungslosem KI-Einsatz aufbereitet.",
+        "why": "Das berührt direkt Fragen von Privatsphäre, Einwilligung und Missbrauch von Aufzeichnungs- und KI-Tools. Für Video-Creator ist das auch relevant, weil der Umgang mit Mitschnitten, Dritten und Rechtefragen immer sensibler wird.",
+        "opportunity": "Eine klare Social-/Video-Positionierung zu KI-Ethik und Recording-Consent wäre naheliegend.",
+        "links": [
+          "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+        ]
+      },
+      {
+        "title": "Rocket, ein indischer Rivale von Lovable und Replit, macht dicht",
+        "originalTitle": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+        "category": "KI-Tools",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Rocket stellt den Betrieb ein, nachdem ein geplantes Funding-Round abgesagt wurde und nur noch wenige Monate Runway übrig waren. Das Startup war unter anderem von Accel und Salesforce Ventures unterstützt worden.",
+        "why": "Das ist ein starkes Signal dafür, wie hart der Markt für KI-Dev-Tools und App-Builder geworden ist. Für Creator und Produktvideo-Formate ist das relevant, weil solche Tools oft schnell gehypt, aber ebenso schnell vom Markt aussortiert werden.",
+        "opportunity": "Den Markt für Lovable-/Replit-Alternativen im Blick behalten und daraus ein Vergleichsformat entwickeln.",
+        "links": [
+          "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+        ]
+      },
+      {
+        "title": "Das Newsletter-Geschäft gerät unter Druck",
+        "originalTitle": "Is the newsletter business slowing down?",
+        "category": "Business",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "hoch",
+        "trust": "Einzelquelle",
+        "source": "TechCrunch",
+        "summary": "TechCrunch fragt, ob das Newsletter-Geschäft nach Jahren des Wachstums abkühlt. Substack und Beehiiv müssen sich mit überfüllten Inboxes, einem reiferen Markt und KI auseinandersetzen.",
+        "why": "Für Creator ist das wichtig, weil Newsletter ein Kernkanal für Reichweite, Monetarisierung und Community-Bindung sind. Wenn der Markt reifer wird, steigen der Konkurrenzdruck und die Anforderungen an Differenzierung.",
+        "opportunity": "Prüfen, ob sich Video, Newsletter und Community stärker verzahnen lassen, statt nur auf einen Kanal zu setzen.",
+        "links": [
+          "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/"
+        ]
+      },
+      {
+        "title": "SpaceX weist zurück, dass Starlink vom iranischen Militär gegen die USA genutzt wurde",
+        "originalTitle": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+        "category": "Plattformen",
+        "priority": "hoch",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Einzelquelle",
+        "source": "TechCrunch",
+        "summary": "SpaceX bestreitet, dass Starlink vom iranischen Militär gegen die USA eingesetzt wurde. Die Meldung dreht sich damit um die sicherheitspolitische Dimension von Satelliteninfrastruktur.",
+        "why": "Das zeigt, wie Infrastrukturprodukte plötzlich Teil geopolitischer Debatten werden können. Für Tech- und Medienbeobachtung ist wichtig, dass Plattformen und Netzwerke nicht nur Produkt-, sondern auch Sicherheits- und Machtfragen sind.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+        ]
+      },
+      {
+        "title": "Der Trump-unterstützte Krypto-Token WLFI fällt weiter stark",
+        "originalTitle": "Trump-backed crypto token takes another dive",
+        "category": "Business",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "niedrig",
+        "trust": "Einzelquelle",
+        "source": "TechCrunch",
+        "summary": "Der WLFI-Token ist laut Bericht mehr als 90 % unter sein Allzeithoch gefallen. TechCrunch beschreibt damit eine weitere deutliche Abwärtsbewegung im Token-Preis.",
+        "why": "Für Denis ist das eher ein Markt- und Stimmungssignal als ein Kern-Tech-Thema. Es zeigt aber, wie schnell Hype-Narrative bei Krypto wieder kippen können.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/"
+        ]
+      },
+      {
+        "title": "Jensen Huang soll diese Woche vor dem US-Kongress aussagen",
+        "originalTitle": "Jensen Huang scheduled to testify before Congress this week",
+        "category": "Regulierung",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Einzelquelle",
+        "source": "The Verge AI",
+        "summary": "Nvidias CEO Jensen Huang ist diese Woche vor beiden Kammern des Kongresses angesetzt. Zusätzlich wird Nvidias General Counsel Tim Teter in einer geschlossenen Sitzung mit Ausschüssen des Repräsentantenhauses angehört.",
+        "why": "Das ist ein wichtiges Signal dafür, dass KI-Infrastruktur und Halbleiterpolitik politisch noch stärker unter Beobachtung stehen. Für die Branche kann das Folgen für Exportfragen, Regulierung und öffentliche Debatten um KI haben.",
+        "opportunity": "Eine kurze Analyse zu Nvidia zwischen Politik, KI-Infrastruktur und Exportdruck könnte stark sein.",
+        "links": [
+          "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+        ]
+      }
+    ],
+    "generatedAt": "2026-11-30T15:57:25.763Z",
+    "generatedAtBerlin": "30.11.2026, 16:57",
+    "mode": "ai",
+    "sourceCount": 11,
+    "highlights": [
+      "TechCrunch warnt vor dem Missbrauch von KI zum heimlichen Aufzeichnen von Dates",
+      "Rocket, ein indischer Rivale von Lovable und Replit, macht dicht",
+      "SpaceX weist zurück, dass Starlink vom iranischen Militär gegen die USA genutzt wurde"
+    ],
+    "audioPath": "audio/briefing-2026-11-29.mp3",
+    "audioUrl": "audio/briefing-2026-11-29.mp3",
+    "audioGeneratedAt": "2026-11-30T15:58:07.425Z",
+    "audioVoice": "cedar",
+    "audioModel": "gpt-4o-mini-tts",
+    "audioScriptLength": 3900
+  },
+  {
     "date": "2026-11-28",
     "title": "KI-Sicherheitsrisiken, Plattform-Streit und neue Creator-Features",
     "summary": "Der Vortag war geprägt von Security- und Governance-Themen rund um KI-Modelle, dazu kamen ein großer Rechtsstreit zwischen OpenAI und Apple sowie neue Produkt- und Plattformsignale. Für Creator und Tech-Teams besonders relevant: Risiken bei Modellnutzung, Kostenfallen in LLM-Workflows und neue Foto-/Video-Funktionen auf Consumer-Geräten.",
