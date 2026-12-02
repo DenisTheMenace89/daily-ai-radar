@@ -1,5 +1,96 @@
 [
   {
+    "date": "2026-12-01",
+    "title": "Daily Briefing: KI, Tech und Plattformen",
+    "summary": "Die auffälligsten Themen drehen sich um neue KI-Modelle und -Tools, Datenschutz- und Regulierungsfragen sowie Infrastruktur- und Plattformentscheidungen großer Player. Besonders relevant für Creator und Medien: Google schärft Publisher-Tools nach, Meta testet neue Social- und Wearable-Produkte, und bei KI-Agenten und Datenfragen verschieben sich die Risiken weiter nach vorn.",
+    "topSummary": "Heute in 30 Sekunden: Amazon bringt mit Ergo sein erstes Open-Weight-Modell, während OpenAI und Anthropic bei unabhängigen Tests bei Agenten-Risiken besser abschneiden als Rivalen. Gleichzeitig zeigt der Fall Character.AI, wie brisant Datenverwertung nach einem Unternehmensverkauf werden kann. Für Creator und Medien spannend: Google baut Publisher-Tools aus, Meta erweitert Social- und AI-Produkte, und Security bleibt ein Top-Thema.",
+    "implications": [
+      "Open-Weight-Modelle und Agenten-Tests werden für Unternehmen und Tool-Bauer zunehmend ein Produkt- und Vertrauensfaktor.",
+      "Datenschutz und Datenverkauf bei KI-Produkten bleiben ein politisches und reputationsrelevantes Risiko.",
+      "Publisher- und Plattform-Tools verschieben den Kampf um Reichweite und Messbarkeit weiter Richtung Plattformen.",
+      "Creator- und Medien-Workflows werden indirekt von besseren Analytics, neuen Social-Features und mehr AI-Integration beeinflusst."
+    ],
+    "watchlist": [
+      "Wie sich Amazons Ergo im Markt gegen andere Open-Weight-Modelle positioniert.",
+      "Ob die Behörden den Character.AI-Datenverkauf tatsächlich blockieren.",
+      "Wie Google seine neuen Publisher-Analytics in der Praxis ausrollt.",
+      "Ob weitere AI-bezogene Cybervorfälle zu strengeren Offline- oder Notfallmaßnahmen führen."
+    ],
+    "tags": [
+      "#KI",
+      "#CreatorTools",
+      "#Security",
+      "#Plattformen",
+      "#OpenWeight",
+      "#Publisher"
+    ],
+    "stories": [
+      {
+        "title": "Amazon veröffentlicht sein erstes Open-Weight-Modell Ergo",
+        "originalTitle": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+        "category": "KI-Tools",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Amazon hat sein erstes intern entwickeltes Open-Weight-Modell namens Ergo vorgestellt. Laut Quelle soll es Unternehmen helfen, ihre Prompts und Daten nicht an proprietäre Modellanbieter weiterzugeben.",
+        "why": "Das ist für Enterprise-Workflows relevant und zeigt, wie stark sich der Markt Richtung kontrollierbarer, lokal nutzbarer Modelle bewegt. Für Creator-Tooling und Produktvideos ist das interessant, weil sich damit neue AI-Features mit mehr Datenkontrolle bauen lassen könnten.",
+        "opportunity": "Beobachten, ob Ergo für Video-, Assistenz- oder Produktions-Workflows als günstige Alternative positioniert wird.",
+        "links": [
+          "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+        ]
+      },
+      {
+        "title": "Google erweitert seine Publisher-Tools, während der Suchtraffic sinkt",
+        "originalTitle": "Google expands its tools for publishers as search traffic dries up",
+        "category": "Plattformen",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Google baut die Features „Favorites“ und Publisher-Profile aus und liefert detailliertere Analytics für AI-Search-Traffic. Die Neuerungen kommen vor dem Hintergrund sinkender Suchzugriffe auf Publisher-Seiten.",
+        "why": "Für Creator, Verlage und Medienmarken ist das direkt relevant, weil Reichweite und Attribution weiter stärker von Plattform-Messung abhängen. Auch für YouTube-/Video-Strategien ist wichtig, wie stark sich Traffic und Sichtbarkeit in Plattformökosystemen verschieben.",
+        "opportunity": "Ein Video oder Post dazu, wie Creator und Medien ihre Sichtbarkeit jenseits klassischer Suche absichern können.",
+        "links": [
+          "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/"
+        ]
+      },
+      {
+        "title": "Google behebt Authenticator-Bug, der iPhone-Nutzer aus ihren Konten ausgesperrt hat",
+        "originalTitle": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
+        "category": "Security",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Primärquelle",
+        "source": "TechCrunch",
+        "summary": "Google hat einen Fehler in der iOS-Version von Authenticator behoben, der Nutzer von ihren Konten aussperren konnte. Der Vorfall zeigt, wie schnell Softwarefehler kritische Zugänge blockieren können.",
+        "why": "Für Creator, die auf Zwei-Faktor-Authentifizierung und mobile Workflows angewiesen sind, ist das praktisch relevant. Solche Bugs können direkte Auswirkungen auf Accounts, Kanäle und Produktionszugänge haben.",
+        "opportunity": "Ein kurzer Sicherheits-Reminder für Creator und Teams wäre sinnvoll: Backup-Codes und Recovery-Prozesse prüfen.",
+        "links": [
+          "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/"
+        ]
+      }
+    ],
+    "generatedAt": "2026-12-02T00:43:06.631Z",
+    "generatedAtBerlin": "02.12.2026, 01:43",
+    "mode": "ai",
+    "sourceCount": 32,
+    "highlights": [
+      "Amazon veröffentlicht sein erstes Open-Weight-Modell Ergo",
+      "Google erweitert seine Publisher-Tools, während der Suchtraffic sinkt",
+      "Google behebt Authenticator-Bug, der iPhone-Nutzer aus ihren Konten ausgesperrt hat"
+    ],
+    "audioPath": "audio/briefing-2026-12-01.mp3",
+    "audioUrl": "audio/briefing-2026-12-01.mp3",
+    "audioGeneratedAt": "2026-12-02T00:43:42.825Z",
+    "audioVoice": "cedar",
+    "audioModel": "gpt-4o-mini-tts",
+    "audioScriptLength": 3475
+  },
+  {
     "date": "2026-11-30",
     "title": "KI-Governance, Chips und Security prägen den Vortag",
     "summary": "Am 30. November dominierten drei Themen: große KI-Anbieter fordern mehr Sicherheits- und Wachstumsgrenzen, gleichzeitig verschärfen die Hersteller die Kontrolle über Chips und Server. Dazu kamen neue Signale zu KI-getriebener Forschung, Datenschutz- und Sicherheitsrisiken sowie ein weiterer Streit um OpenAI und Apple.",
