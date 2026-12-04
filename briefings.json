@@ -1,5 +1,178 @@
 [
   {
+    "date": "2026-12-03",
+    "title": "KI- und Tech-Briefing: Nvidia unter Druck, Creator-Tools suchen neue Geschäftsmodelle",
+    "summary": "Der Vortag war geprägt von Nvidia-Politik, Sicherheitsthemen und mehreren Produktbewegungen rund um KI-Tools. Besonders relevant für Creator und Produkt-Teams: YouTube TV wird teurer, Browser und Design-Tools setzen stärker auf KI-Agenten, und ein neues Werbemodell in Vibe-Coding-Apps wirft Spam-Fragen auf.",
+    "topSummary": "Heute dominieren drei Linien: Nvidia steht wegen Chip-Exporten, China und politischem Druck im Fokus, während im KI-Ökosystem neue Produkte und Geschäftsmodelle auftauchen. Für Creator und Video-Teams sind vor allem die Preisänderung bei YouTube TV sowie neue Browser-, Design- und Coding-Tools spannend. Gleichzeitig bleibt Security ein Top-Thema, mit starkem Wachstum bei Aikido und weiterem Fokus auf Infrastruktur-Sicherheit.",
+    "implications": [
+      "KI- und Dev-Tools testen neue Monetarisierung, aber Werbeintegration kann schnell zu Spam- und Vertrauensproblemen führen.",
+      "Nvidia bleibt nicht nur ein Hardware-, sondern auch ein geopolitisches und regulatorisches Thema.",
+      "Creator-nahe Plattformen wie YouTube und Browser-Tools verändern sich weiter durch Preis- und Produktentscheidungen.",
+      "Security- und Infrastruktur-Tools gewinnen an Gewicht, besonders bei KI-Workflows und Cloud-Nutzung."
+    ],
+    "watchlist": [
+      "Ob sich die Werbeintegration in Vibe-Coding-Tools als skalierbar oder als Spam-Risiko erweist.",
+      "Wie sich die politischen und regulatorischen Angriffe auf Nvidia weiter entwickeln.",
+      "Ob Dew und ähnliche Browser mit KI-Agenten wirklich Nutzer außerhalb der Early-Adopter-Community erreichen.",
+      "Wie stark Preissteigerungen bei YouTube TV auf Creator- und Mediennutzung durchschlagen."
+    ],
+    "tags": [
+      "#AI",
+      "#CreatorTools",
+      "#Security",
+      "#Nvidia",
+      "#YouTube",
+      "#Startups"
+    ],
+    "stories": [
+      {
+        "title": "Vibe-Coding-Startups setzen auf Werbung, doch Spam-Risiken bleiben",
+        "originalTitle": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+        "category": "KI-Tools",
+        "priority": "hoch",
+        "signal": "mittel",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Google-unterstützte und andere Vibe-Coding-Plattformen wie Emergent und Replit integrieren Google Ads, damit Nutzer ihre Kundenbasis schneller erreichen können. Die Idee ist Wachstum über Sichtbarkeit, doch der Artikel warnt vor Spam-Risiken.",
+        "why": "Das ist relevant für alle, die KI-gestützte Kreativ- und Produkttools bauen oder nutzen: Monetarisierung und Distribution werden direkt in die Arbeitsoberfläche gezogen. Für Creator und Produkt-Video-Teams ist spannend, wie schnell aus einem Tool ein Werbekanal wird.",
+        "opportunity": "Eine Videoidee wäre ein kurzer Praxis-Check: Wie verändern Ads im KI-Tool die Nutzererfahrung und das Spam-Risiko?",
+        "links": [
+          "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+        ]
+      },
+      {
+        "title": "Die GPU-Mietpreise bleiben stabil, obwohl der Markt Nvidia genau beobachtet",
+        "originalTitle": "The most important indicator in AI hasn’t turned red yet",
+        "category": "Infrastruktur",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Die vielbeachteten GPU-Rental-Preise bleiben laut Bericht vorerst stabil. Der Compute-Markt bewertet damit weiterhin, wie sich die Lage rund um Nvidia entwickelt.",
+        "why": "Für KI-Teams ist das ein Frühindikator für Kosten und Verfügbarkeit von Rechenleistung. Wer KI-Tools, Agenten oder Video-Workflows skaliert, sollte diese Preisentwicklung im Blick behalten.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
+        ]
+      },
+      {
+        "title": "Jensen Huang gerät wegen Chip-Schmuggel, China und politischem Druck weiter unter Beschuss",
+        "originalTitle": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+        "category": "Regulierung",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "mehrere Quellen",
+        "source": "TechCrunch AI; TechCrunch",
+        "summary": "Jensen Huang sagte im Senat aus, Nvidia könne Chips nicht zuverlässig nachverfolgen, wenn Kunden sie weiterverkaufen. Parallel dazu kritisierten weitere Berichte Huang wegen China-Chipverkäufen, Trump-Nähe und einer möglichen Untersuchung.",
+        "why": "Das ist ein klares Signal, dass Nvidia nicht nur ein Tech-, sondern auch ein Politik- und Sicherheitsthema bleibt. Für Medien- und Creator-Formate eignet sich das als Beispiel dafür, wie Hardware, Geopolitik und Plattformmacht zusammenhängen.",
+        "opportunity": "Ein Erklärvideo zu den Folgen von Chip-Exporten und Lieferkettenkontrolle könnte hier gut passen.",
+        "links": [
+          "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+          "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+          "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/"
+        ]
+      },
+      {
+        "title": "Nvidia erklärt, warum Megaspeed 2025 vom Chip-Nachschub abgeschnitten wurde",
+        "originalTitle": "Huang explains why Nvidia banned Megaspeed in June 2025",
+        "category": "Security",
+        "priority": "hoch",
+        "signal": "mittel",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Nvidia stoppte laut Huang die Belieferung des malaysischen Data-Center-Betreibers Megaspeed, nachdem das Unternehmen Inspektionsversuche abgelehnt hatte. Hintergrund waren Sorgen vor Chip-Schmuggel nach China.",
+        "why": "Das unterstreicht, wie ernst Hardware-Hersteller inzwischen Kontrollen, Inspektionen und Missbrauchsrisiken nehmen. Für die Branche ist das ein starkes Signal zu Compliance und Supply-Chain-Security.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
+        ]
+      },
+      {
+        "title": "Aikido vervierfacht seine Bewertung auf 4 Milliarden Dollar und wird Europas wertvollstes Cybersecurity-Startup",
+        "originalTitle": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+        "category": "Security",
+        "priority": "mittel",
+        "signal": "hoch",
+        "relevance": "mittel",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Aikido hat seine Bewertung auf 4 Milliarden Dollar vervierfacht. Das Unternehmen meldet außerdem ein Umsatzwachstum von 400 Prozent in zehn Monaten auf rund 100 Millionen Dollar.",
+        "why": "Cybersecurity bleibt ein Kapitalmagnet, was auch für Creator-Tools, Video-Apps und KI-Produkte relevant ist: Sicherheit wird zunehmend Teil des Value Propositions. Das Wachstum zeigt zudem, wie schnell Security-Startups bei starker Nachfrage skalieren können.",
+        "opportunity": "Eine Beobachtung zu Security-Tools für Creator-Stacks und KI-Workflows wäre naheliegend.",
+        "links": [
+          "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+        ]
+      },
+      {
+        "title": "Dew bringt einen KI-Browser als Arc-Alternative für den Mac",
+        "originalTitle": "Dew’s new web browser is an Arc alternative with AI agents",
+        "category": "Plattformen",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Dew hat einen neuen Browser veröffentlicht, der als Arc-Alternative mit KI-Agenten positioniert wird. Zum Start gibt es die App nur für Mac, Windows und Linux sollen später folgen.",
+        "why": "Browser sind für Creator und Produktivitäts-Workflows zentral, und KI-Agenten im Browser könnten Recherche, Uploads und Content-Workflows verändern. Das ist besonders relevant für Video-Produktion und Tool-Testing.",
+        "opportunity": "Ein Praxis-Test der wichtigsten KI-Browser-Funktionen wäre für Denis ein guter Content-Ansatz.",
+        "links": [
+          "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"
+        ]
+      },
+      {
+        "title": "Automattic kauft im Zuge einer Reorganisation ein KI-Design-Tool für WordPress",
+        "originalTitle": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+        "category": "Business",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Automattic übernimmt Miles, ein KI-Design-Tool für WordPress. Die Software stammt von Andy Peatling, dessen frühere Firma BuddyPress ebenfalls von Automattic übernommen wurde.",
+        "why": "Das zeigt, dass WordPress und Creator-nahe Publishing-Workflows weiter mit KI-Design-Funktionen angereichert werden. Für Produkt- und Medienprojekte ist das ein Hinweis, dass Content-Erstellung noch stärker automatisiert wird.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
+        ]
+      },
+      {
+        "title": "YouTube TV erhöht den Preis für den Basistarif um 7 Dollar",
+        "originalTitle": "YouTube TV’s base plan price is increasing by $7",
+        "category": "Plattformen",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch",
+        "summary": "YouTube TV verteuert seinen Basistarif um 7 Dollar. Laut Bericht wurde der Monatspreis zuletzt vor zwei Jahren angehoben, damals von 72,99 auf 82,99 Dollar.",
+        "why": "Für Creator und Mediennutzer ist das relevant, weil sich die Kosten für TV- und Videopaket-Nutzung weiter erhöhen. Solche Preisänderungen können indirekt auch Reichweite, Viewing-Gewohnheiten und Streaming-Budgets beeinflussen.",
+        "opportunity": "Eine kurze Einordnung zu steigenden Plattformpreisen in der Creator- und Videoökonomie wäre passend.",
+        "links": [
+          "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/"
+        ]
+      }
+    ],
+    "generatedAt": "2026-12-04T05:27:00.065Z",
+    "generatedAtBerlin": "04.12.2026, 06:27",
+    "mode": "ai",
+    "sourceCount": 32,
+    "highlights": [
+      "Vibe-Coding-Startups setzen auf Werbung, doch Spam-Risiken bleiben",
+      "Jensen Huang gerät wegen Chip-Schmuggel, China und politischem Druck weiter unter Beschuss",
+      "Nvidia erklärt, warum Megaspeed 2025 vom Chip-Nachschub abgeschnitten wurde"
+    ],
+    "audioPath": "audio/briefing-2026-12-03.mp3",
+    "audioUrl": "audio/briefing-2026-12-03.mp3",
+    "audioGeneratedAt": "2026-12-04T05:27:35.966Z",
+    "audioVoice": "cedar",
+    "audioModel": "gpt-4o-mini-tts",
+    "audioScriptLength": 3900
+  },
+  {
     "date": "2026-12-02",
     "title": "KI-Briefing: Regulierung, Agenten-Sicherheit und neue Plattform- und Produktverschiebungen",
     "summary": "Der Tag war geprägt von stärkerem politischem Druck auf KI, einer konkreten Sicherheitsmeldung rund um autonome Angriffe und mehreren Produkt- und Plattformbewegungen bei OpenAI, AWS, Instagram, Twitch und Android. Dazu kamen ein paar marktprägende Signale aus der Infrastruktur- und Startup-Welt, etwa neue Finanzierung, Enterprise-AI-Deals und ein großer Seed für ein Infrastruktur-Startup.",
