@@ -1,5 +1,179 @@
 [
   {
+    "date": "2026-12-04",
+    "title": "KI, Chips und Regulierung prägten den Tag: OpenAI unter Druck, Nvidia im Senat, mehr Geld und Infrastruktur für Compute",
+    "summary": "Der Vortag stand im Zeichen von AI-Compute, politischem Gegenwind für Nvidia und mehr Regulierung rund um Datenzentren und Startups. Gleichzeitig gab es starke Signale aus dem Produkt- und Creator-Ökosystem: OpenAI öffnet sich für Behörden und Enterprise-Workflows, während Sicherheits- und Plattformthemen weiter hoch bleiben.",
+    "topSummary": "Heute dominieren drei Linien: Erstens wird AI-Compute teurer und strategischer, von TSMCs Arizona-Ausbau bis zu neuen Infrastruktur- und Permitting-Regeln. Zweitens geraten Nvidia und Jensen Huang politisch stärker unter Beschuss, was Lieferketten, Exportthemen und Regulierung von Chips weiter in den Fokus rückt. Drittens zeigen OpenAI, DoorDash und mehrere HN-Signale, wie schnell KI in Produktivität, Security und Alltags-Software einsickert.",
+    "implications": [
+      "Mehr Compute-Infrastruktur bedeutet mehr Wettbewerb um Chips, Strom, Flächen und Genehmigungen.",
+      "Politischer Druck auf Nvidia kann Export-, Compliance- und Lieferkettenrisiken für die gesamte KI-Branche erhöhen.",
+      "OpenAI und ähnliche Anbieter werden stärker an Kontrolle, Evaluierung und Enterprise-Tauglichkeit gemessen.",
+      "Security bleibt ein zentrales Thema, weil KI-gestützte Angriffe und Jailbreaks sichtbar bleiben."
+    ],
+    "watchlist": [
+      "Wie sich die Debatte um Jensen Huang und mögliche DOJ-Schritte weiter entwickelt.",
+      "Ob OpenAI die Kritik an der Einschränkung unabhängiger Evaluatoren entschärft.",
+      "Welche Folgen das neue Permitting-Gesetz für Rechenzentren und Startup-Infrastruktur in der Praxis hat.",
+      "Ob weitere größere Breaches mit KI-gestützten Angriffsmethoden auftauchen."
+    ],
+    "tags": [
+      "#AI",
+      "#Compute",
+      "#Security",
+      "#Nvidia",
+      "#OpenAI",
+      "#CreatorTools"
+    ],
+    "stories": [
+      {
+        "title": "TSMC stockt den Arizona-Ausbau um 100 Milliarden Dollar auf",
+        "originalTitle": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+        "category": "Hardware",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Einzelquelle",
+        "source": "TechCrunch AI",
+        "summary": "TSMC will weitere 100 Milliarden Dollar in seine neue Chip-Fabrik in Arizona investieren. Die Meldung unterstreicht, wie stark die Nachfrage nach Halbleitern für KI und Rechenzentren bleibt.",
+        "why": "Mehr Chip-Kapazität ist direkt relevant für die gesamte KI-Wertschöpfungskette, von Modelltraining bis Video- und Creator-Tools. Für Produktionen mit KI-gestützten Workflows hängen Verfügbarkeit und Preis von Compute und Hardware stark davon ab.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+        ]
+      },
+      {
+        "title": "OpenAI gerät wegen eingeschränkter unabhängiger Evaluatoren unter Kritik",
+        "originalTitle": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+        "category": "Regulierung",
+        "priority": "hoch",
+        "signal": "mittel",
+        "relevance": "hoch",
+        "trust": "Einzelquelle",
+        "source": "TechCrunch AI",
+        "summary": "Ein Executive von Apollo Research sagt, OpenAI schränke unabhängige Evaluatoren in seinem Lab-Pilot ein. Damit steht ein zentraler Teil von AI-Sicherheits- und Kontrollprozessen in der Kritik.",
+        "why": "Unabhängige Evaluation ist wichtig, wenn KI-Systeme produktiv und in großem Maßstab eingesetzt werden. Das betrifft auch Creator-Tools und Medien-Workflows, weil Vertrauen, Sicherheit und Nachvollziehbarkeit dort entscheidend sind.",
+        "opportunity": "Wenn Denis KI-Tools in Videos oder Produktionen zeigt, kann er den Punkt „Wie verlässlich sind Benchmarks und Evaluierungen?“ als Thema mitnehmen.",
+        "links": [
+          "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+        ]
+      },
+      {
+        "title": "Jensen Huang gerät wegen Chip-Schmuggelvorwürfen und Aussagen im Senat weiter unter Druck",
+        "originalTitle": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+        "category": "Regulierung",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "mehrere Quellen",
+        "source": "TechCrunch AI, TechCrunch, The Verge AI",
+        "summary": "Jensen Huang sagte auf dem Capitol Hill aus, um eine Chip-Schmuggelgeschichte einzudämmen, doch die Situation wurde dadurch offenbar größer. Mehrere Berichte beschreiben zusätzlichen politischen Druck auf Nvidia und Huang.",
+        "why": "Für die KI-Branche ist das mehr als eine Einzelgeschichte: Nvidia sitzt zentral in der Compute-Lieferkette, und politische oder regulatorische Turbulenzen können die gesamte Branche treffen. Für Videos zu KI-Hardware, Exportthemen oder Tech-Regulierung ist das hochrelevant.",
+        "opportunity": "Ein kurzes Erklärvideo zu „Warum Nvidia politisch so unter Druck steht“ wäre für Denis gut anschlussfähig.",
+        "links": [
+          "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+          "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+          "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+          "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+        ]
+      },
+      {
+        "title": "Compute-Kosten bleiben der wichtigste Bremsklotz für „runaway AI“",
+        "originalTitle": "The biggest obstacle to runaway AI is paying for compute",
+        "category": "Forschung",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "hoch",
+        "trust": "Einzelquelle",
+        "source": "TechCrunch AI",
+        "summary": "TechCrunch ordnet ein, dass nicht nur Technik, sondern vor allem das Bezahlen von Compute ein zentraler Engpass für autonome KI-Agenten ist. Die Verfügbarkeit und Finanzierung von Rechenleistung werden als entscheidender Flaschenhals beschrieben.",
+        "why": "Das ist ein Kernpunkt für KI-Produkte, Infrastruktur und auch Creator-Tools: Selbst gute Modelle scheitern oft an Kosten, Latenz und Skalierung. Für Videoproduktion und Automatisierung ist das besonders wichtig, wenn Workflows wirtschaftlich tragfähig bleiben sollen.",
+        "opportunity": "Denis kann in einer Videoidee den Satz „KI scheitert oft nicht an Intelligenz, sondern an Compute-Budgets“ aufgreifen.",
+        "links": [
+          "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
+        ]
+      },
+      {
+        "title": "Neue US-Genehmigungsregeln verändern die Lage für Rechenzentren und Startups",
+        "originalTitle": "Data centers and startups face big changes with new permitting bill",
+        "category": "Infrastruktur",
+        "priority": "hoch",
+        "signal": "mittel",
+        "relevance": "hoch",
+        "trust": "Einzelquelle",
+        "source": "TechCrunch",
+        "summary": "Das neu verabschiedete Bipartisan American Affordability and Jobs Act soll das Genehmigungsumfeld für Rechenzentren und Startups deutlich verändern. Im Fokus stehen damit Standortwahl, Ausbau und Planbarkeit für Infrastrukturprojekte.",
+        "why": "Für KI-Teams, Cloud-Anbieter und Compute-lastige Startups sind Genehmigungen oft ein unterschätzter Engpass. Wer Rechenzentren plant oder auf Plattform-Infrastruktur angewiesen ist, sollte die Folgen genau beobachten.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/"
+        ]
+      },
+      {
+        "title": "OpenAI bietet kalifornischen Behörden günstigeren Zugang zu ChatGPT Enterprise an",
+        "originalTitle": "Expanding AI access for California’s public servants",
+        "category": "Business",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Primärquelle",
+        "source": "OpenAI News",
+        "summary": "OpenAI kündigt an, dass berechtigte staatliche und lokale Behörden in Kalifornien ChatGPT Enterprise ohne monatliche Plattformgebühr pro Nutzer und mit 50 Prozent Rabatt auf die Nutzung bekommen können. Das Angebot ist auf Behörden-Workflows ausgerichtet.",
+        "why": "Das zeigt, wie stark KI inzwischen in öffentliche Verwaltung und Enterprise-Beschaffung vordringt. Für Medien- und Video-Creator ist das ein Signal, dass KI-Workflows immer stärker standardisiert und institutionell eingebettet werden.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://openai.com/index/expanding-ai-access-california-government"
+        ]
+      },
+      {
+        "title": "DoorDash meldet Datenleck nach Angriff mit automatisierten KI-Tools",
+        "originalTitle": "DoorDash systems were hacked using ‘automated AI tools’",
+        "category": "Security",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "mehrere Quellen",
+        "source": "The Verge AI",
+        "summary": "DoorDash hat ein Datenleck bestätigt, bei dem im November unter anderem Adress- und Kontaktdaten von Nutzern offengelegt wurden. Laut der Mitteilung nutzten die Angreifer „automated AI tools“ für den Angriff.",
+        "why": "Das ist ein klarer Hinweis darauf, dass KI-gestützte Angriffe in der Praxis angekommen sind. Für Plattformen, Creator-Accounts und jede Software mit Nutzerdaten ist das ein relevantes Warnsignal.",
+        "opportunity": "Ein Sicherheits-Update-Video zu „Wie KI Angriffe beschleunigt“ wäre ein brauchbares Thema.",
+        "links": [
+          "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+        ]
+      },
+      {
+        "title": "Yo erlebt ein Comeback mit Ende-zu-Ende-Verschlüsselung und Widgets",
+        "originalTitle": "Yo is back to remind us of a time when the internet was fun",
+        "category": "Plattformen",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Einzelquelle",
+        "source": "TechCrunch",
+        "summary": "Der einst virale Ein-Wort-Messenger Yo wird neu aufgelegt. Die Reboot-Version bringt Ende-zu-Ende-Verschlüsselung, Widgets und weitere moderne Funktionen mit.",
+        "why": "Das ist vor allem als Plattform- und Produktstory interessant: Nostalgie plus Privacy kann ein gutes Re-Entry-Muster sein. Für Creator-Content eignet sich die Frage, ob minimalistische Social-Apps heute noch eine Chance haben.",
+        "opportunity": "Mögliche Videoidee: „Warum kommen alte Internet-Apps zurück?“",
+        "links": [
+          "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/"
+        ]
+      }
+    ],
+    "generatedAt": "2026-12-05T13:37:07.287Z",
+    "generatedAtBerlin": "05.12.2026, 14:37",
+    "mode": "ai",
+    "sourceCount": 32,
+    "highlights": [
+      "TSMC stockt den Arizona-Ausbau um 100 Milliarden Dollar auf",
+      "OpenAI gerät wegen eingeschränkter unabhängiger Evaluatoren unter Kritik",
+      "Jensen Huang gerät wegen Chip-Schmuggelvorwürfen und Aussagen im Senat weiter unter Druck"
+    ],
+    "audioPath": "audio/briefing-2026-12-04.mp3",
+    "audioUrl": "audio/briefing-2026-12-04.mp3",
+    "audioGeneratedAt": "2026-12-05T13:37:40.331Z",
+    "audioVoice": "cedar",
+    "audioModel": "gpt-4o-mini-tts",
+    "audioScriptLength": 3900
+  },
+  {
     "date": "2026-12-03",
     "title": "KI- und Tech-Briefing: Nvidia unter Druck, Creator-Tools suchen neue Geschäftsmodelle",
     "summary": "Der Vortag war geprägt von Nvidia-Politik, Sicherheitsthemen und mehreren Produktbewegungen rund um KI-Tools. Besonders relevant für Creator und Produkt-Teams: YouTube TV wird teurer, Browser und Design-Tools setzen stärker auf KI-Agenten, und ein neues Werbemodell in Vibe-Coding-Apps wirft Spam-Fragen auf.",
