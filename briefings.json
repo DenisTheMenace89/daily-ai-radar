@@ -1,5 +1,165 @@
 [
   {
+    "date": "2026-12-08",
+    "title": "Daily-Briefing: KI-Tools, Sicherheit und Creator-Plattformen im Fokus",
+    "summary": "Heute standen vor allem neue KI-Produkte, Sicherheitsmaßnahmen bei großen Anbietern und ein paar klare Creator-relevante Plattformverschiebungen im Mittelpunkt. Besonders auffällig: Canva, Google, Anthropic und OpenAI liefern jeweils Signale, wie schnell sich KI in Arbeitsflows, Bildbearbeitung und Security-Prozesse einbettet.",
+    "topSummary": "Heute in 30 Sekunden: Canva und Google schieben ihre KI-Tools weiter in Richtung produktiver Alltags-Workflows, von Design bis Bildbearbeitung. Gleichzeitig ziehen Anthropic und OpenAI bei Sicherheit und Vulnerability-Response die Daumenschrauben an. Für Creator bleibt außerdem wichtig: Vevo stellt 2027 den Betrieb ein, Musikvideos bleiben aber über offizielle YouTube-Kanäle erreichbar.",
+    "implications": [
+      "KI-Funktionen werden zunehmend direkt in etablierte Creative- und Produktiv-Tools eingebaut, statt als separate Chatbots aufzutauchen.",
+      "Security und Missbrauchsvermeidung werden bei Frontier-Modellen stärker operationalisiert, nicht nur kommunikativ diskutiert.",
+      "Für Video- und Creator-Workflows verschiebt sich der Fokus auf Plattformen, die Design, Bild, Text und Video in einem System bündeln.",
+      "Plattformwechsel bei Musikvideos können YouTube als Verteilkanal weiter stärken."
+    ],
+    "watchlist": [
+      "Wie schnell Cora, Nano Banana 3 und ähnliche Features in echte Creator-Workflows übernommen werden.",
+      "Ob Anthropic, OpenAI und andere Anbieter weitere Nutzungsgrenzen für sicherheitskritische Anfragen nachziehen.",
+      "Wie sich die Vevo-Abwicklung auf Rechteverwaltung und Discovery von Musikvideos auswirkt.",
+      "Ob weitere Hinweise auf Chip-Diversion und Exportkontrollen die KI-Hardware-Lieferkette beeinflussen."
+    ],
+    "tags": [
+      "#KI",
+      "#CreatorTools",
+      "#Security",
+      "#YouTube",
+      "#Business",
+      "#Hardware"
+    ],
+    "stories": [
+      {
+        "title": "Canva startet Cora als neue KI-Assistentin für das gesamte Design-Ökosystem",
+        "originalTitle": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+        "category": "KI-Tools",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "mehrere Quellen",
+        "source": "TechCrunch AI; The Verge AI",
+        "summary": "Canva hat mit Cora einen neuen KI-Assistenten vorgestellt. Laut Quellen soll er quer durch die Plattform helfen und Inhalte wie Präsentationen, Dokumente, Tabellen, Websites, Social-Media-Posts und Videos erstellen.",
+        "why": "Das ist direkt relevant für Creator, weil Canva damit noch stärker zur All-in-one-Produktionsumgebung für visuelle Inhalte wird. Für Produktvideos, Social Assets und schnelle Pitch-Decks kann das die Erstellung deutlich beschleunigen.",
+        "opportunity": "Kann eine gute Videoidee für „Wie weit kommt man mit KI in Canva wirklich?“ sein.",
+        "links": [
+          "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+          "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
+        ]
+      },
+      {
+        "title": "Google erweitert Nano Banana 3 um Ebenen und stärkere Bildbearbeitung",
+        "originalTitle": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+        "category": "KI-Tools",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "mehrere Quellen",
+        "source": "TechCrunch AI; The Verge AI; Hacker News Frontpage",
+        "summary": "Google hat Nano Banana 3 vorgestellt. Das Modell soll Objekte besser unterscheiden, Bilder in Ebenen zerlegen und mehrschrittige Bearbeitungen unterstützen; außerdem gibt es in Gemini wohl einen neuen Workflow mit Custom Style.",
+        "why": "Für Video- und Social-Creator ist das relevant, weil Bildbearbeitung und Look-Konsistenz damit näher an professionelle Workflows rücken. Das kann auch für Thumbnails, Key Visuals und schnelle Konzeptvisuals wichtig werden.",
+        "opportunity": "Denis könnte daraus eine Testreihe für Thumbnail- und Poster-Workflows mit KI machen.",
+        "links": [
+          "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+        ]
+      },
+      {
+        "title": "Anthropic sperrt Claude für Forschung an Schwachstellen in weit verbreiteter Verschlüsselung",
+        "originalTitle": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+        "category": "Security",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "mittel",
+        "trust": "mehrere Quellen",
+        "source": "TechCrunch AI; The Verge AI",
+        "summary": "Anthropic hat neue Schutzmaßnahmen eingeführt, die verhindern sollen, dass Claude genutzt wird, um Wege zum Brechen weit verbreiteter Verschlüsselungsalgorithmen zu erforschen. Die Änderungen kommen laut Berichten nach jüngsten Fortschritten, die Schwachstellen in Kryptografie aufgedeckt haben sollen.",
+        "why": "Das zeigt, dass Anbieter ihre Modelle bei sicherheitskritischen Themen stärker begrenzen. Für Medien- und Tech-Themen ist das relevant, weil sich die Balance zwischen Forschung, Missbrauchsrisiko und Modellzugang weiter verschiebt.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+          "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+        ]
+      },
+      {
+        "title": "OpenAI beschreibt, wie Codex bei der Koordination von Vulnerability-Response hilft",
+        "originalTitle": "Scaling a coordinated response to critical vulnerabilities",
+        "category": "Security",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Primärquelle",
+        "source": "OpenAI News",
+        "summary": "OpenAI beschreibt einen Ansatz, bei dem Codex genutzt wird, um kritische Schwachstellen koordiniert zu bewerten, Risiken über Softwareprodukte hinweg einzuschätzen und Verteidigungen zu testen, bevor Patches verfügbar sind.",
+        "why": "Das ist ein wichtiges Signal dafür, wie KI künftig in Security-Teams eingesetzt wird: nicht nur zum Programmieren, sondern auch für Risk Triage und Abwehrtests. Für Produktsoftware und Creator-Tools kann das die Time-to-Fix bei Sicherheitslücken verkürzen.",
+        "opportunity": "Kann als Thema für ein Erklärvideo über „KI im Security-Team“ dienen.",
+        "links": [
+          "https://openai.com/index/vulnerability-response-with-ai"
+        ]
+      },
+      {
+        "title": "Vevo stellt den Betrieb 2027 ein, Musikvideos bleiben über offizielle YouTube-Kanäle zugänglich",
+        "originalTitle": "Vevo is shutting down in 2027",
+        "category": "Plattformen",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch",
+        "summary": "Vevo wird 2027 den Betrieb einstellen. Laut Bericht sollen Musikvideos von Künstlern aber weiterhin über deren offizielle YouTube-Kanäle erreichbar bleiben.",
+        "why": "Das ist direkt relevant für Video-Distribution und Rechtefragen im Musikbereich. Für Creator und Medienproduktionen unterstreicht es erneut, wie zentral YouTube als Archiv- und Distributionskanal bleibt.",
+        "opportunity": "Kann als kurzer News-Clip über die Zukunft von Musikvideos auf YouTube verwertet werden.",
+        "links": [
+          "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/"
+        ]
+      },
+      {
+        "title": "US-Behörden klagen drei Männer wegen Umleitung von Nvidia-GPUs an",
+        "originalTitle": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+        "category": "Security",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "mittel",
+        "trust": "mehrere Quellen",
+        "source": "TechCrunch AI; The Verge AI",
+        "summary": "In den USA wurden drei Männer angeklagt, Nvidia-GPUs umgeleitet und an Megaspeed verkauft zu haben. Laut Bericht geht es um Verstöße gegen Exportkontrollgesetze, Schmuggel und Betrug gegen die Vereinigten Staaten.",
+        "why": "Das zeigt, wie sensibel der Markt für KI-Hardware geworden ist und wie stark Exportkontrollen inzwischen die Infrastruktur rund um KI prägen. Für die gesamte Branche ist das ein Hinweis auf zunehmenden regulatorischen und logistischen Druck.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+          "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+        ]
+      },
+      {
+        "title": "OpenAI zeigt, wie Perplexity Codex und Daybreak für Suche und Entwicklung nutzt",
+        "originalTitle": "Perplexity builds and secures AI search with Codex and Daybreak",
+        "category": "Business",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Primärquelle",
+        "source": "OpenAI News",
+        "summary": "OpenAI beschreibt eine Kundenstory mit Perplexity, das GPT-6 Astra und GPT-6 Sol für Nutzeraufgaben einsetzt und intern mit Codex und Daybreak arbeitet. Im Fokus stehen sowohl Produktivität als auch Engineering-Workflows.",
+        "why": "Das ist interessant als Beispiel dafür, wie KI-Produkte bereits in kommerzielle Such- und Arbeitsprozesse eingebettet werden. Für Creator und Produktvideos ist vor allem spannend, wie solche Tools als Backend für komplexe Workflows fungieren.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+        ]
+      }
+    ],
+    "generatedAt": "2026-12-09T18:12:59.399Z",
+    "generatedAtBerlin": "09.12.2026, 19:12",
+    "mode": "ai",
+    "sourceCount": 32,
+    "highlights": [
+      "Canva startet Cora als neue KI-Assistentin für das gesamte Design-Ökosystem",
+      "Google erweitert Nano Banana 3 um Ebenen und stärkere Bildbearbeitung",
+      "Anthropic sperrt Claude für Forschung an Schwachstellen in weit verbreiteter Verschlüsselung"
+    ],
+    "audioPath": "audio/briefing-2026-12-08.mp3",
+    "audioUrl": "audio/briefing-2026-12-08.mp3",
+    "audioGeneratedAt": "2026-12-09T18:13:35.216Z",
+    "audioVoice": "cedar",
+    "audioModel": "gpt-4o-mini-tts",
+    "audioScriptLength": 3900
+  },
+  {
     "date": "2026-12-07",
     "title": "KI-Ökosysteme werden interoperabler, Security-Risiken bleiben hoch",
     "summary": "Am Vortag dominierten drei Themen: KI-Plattformen arbeiten stärker zusammen, Creator- und Medien-Tools werden weiter mit KI ergänzt, und Security-Vorfälle sowie Schwachstellen bleiben ein zentrales Risiko. Für Denis besonders relevant sind die neuen Standards für KI-Agenten, die Transkriptions- und Musik-Tools sowie die großen Datenschutz- und Sicherheitsmeldungen rund um DoorDash, OpenAI und Linux.",
