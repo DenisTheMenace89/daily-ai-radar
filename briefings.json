@@ -1,5 +1,177 @@
 [
   {
+    "date": "2026-12-09",
+    "title": "KI-Infrastruktur wächst, Agenten werden alltagstauglicher, Regulierung zieht an",
+    "summary": "Am 9. Dezember dominierten neue KI-Startups, Investitionen in Agenten- und Infrastruktur-Tools sowie erste deutliche regulatorische Gegenbewegungen. Für Creator und Video-Workflows sind vor allem neue Assistenten, Arbeitsoberflächen und die wachsende Verbreitung von KI-Tools in Consumer-Apps relevant.",
+    "topSummary": "Heute in 30 Sekunden: Die KI-Welle verlagert sich weiter von Demo-Features zu Infrastruktur, Workflows und Distribution. Gleichzeitig nehmen öffentliche Debatten über Datenzentren, Kontrolle von Agenten und Datenschutz spürbar zu. Für Denis ist vor allem spannend, wie schnell KI-Tools in Browser, Messenger, Coding- und Creator-Umgebungen eingebaut werden.",
+    "implications": [
+      "KI-Tools werden stärker in bestehende Oberflächen integriert statt als separate Apps verkauft.",
+      "Infrastruktur, Rechenzentren und Energie bleiben ein politischer und wirtschaftlicher Engpass.",
+      "Creator- und Produktteams bekommen mehr Möglichkeiten für schnelle Prototypen, aber auch mehr Abhängigkeit von Plattformen.",
+      "Datenschutz und Kontrolle über KI-Agenten werden zu einem wichtigeren Produktthema."
+    ],
+    "watchlist": [
+      "Ob Google, Meta, Anthropic und OpenAI ihre Assistenten weiter in Alltags-Apps ausrollen.",
+      "Wie sich die Debatte um Datenzentren und KI-Infrastruktur politisch zuspitzt.",
+      "Ob neue Vibe-Coding- und Agenten-Tools im Business-Alltag wirklich nachhaltige Nutzung erzeugen.",
+      "Wie stark Creator-Workflows von KI-Features in Chat-, Browser- und Video-Apps profitieren."
+    ],
+    "tags": [
+      "#KI",
+      "#CreatorTools",
+      "#Plattformen",
+      "#Infrastruktur",
+      "#Regulierung",
+      "#DeveloperTools"
+    ],
+    "stories": [
+      {
+        "title": "Google und Meta schieben KI-Assistenten tiefer in Alltags-Apps",
+        "originalTitle": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+        "category": "Plattformen",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Google hat mit „Gemini minis“ neue kleine KI-Assistenten vorgestellt, während Meta Muse in Messenger bringt. Beide Ansätze setzen darauf, KI in vertraute Oberflächen wie Messaging-Apps zu integrieren statt Nutzer in separate Produkte zu zwingen.",
+        "why": "Das zeigt, wohin sich KI-Produkte entwickeln: weg von isolierten Chatbots, hin zu eingebetteten Helfern in Apps, die Menschen ohnehin täglich nutzen. Für Creator und Video-Produkte ist das relevant, weil sich so neue Touchpoints für Assistenz, Planung und Content-Workflows ergeben.",
+        "opportunity": "Beobachte, welche Messenger- oder App-Integrationen sich für Creator-Workflows als echte Zeitersparnis eignen.",
+        "links": [
+          "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+          "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
+        ]
+      },
+      {
+        "title": "Anthropic macht Claude-Artefakte im Team und öffentlich auffindbar",
+        "originalTitle": "Claude’s new explore page will let you find artifacts created by your colleagues",
+        "category": "KI-Tools",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Anthropic führt eine Explore-Seite ein, über die Nutzer Artefakte von Kollegen finden können; zusätzlich kommt eine kuratierte öffentliche Seite für Artefakte. Das macht Claude stärker zu einer kollaborativen Arbeitsoberfläche.",
+        "why": "Für Teams ist das ein wichtiger Schritt, weil KI-Ergebnisse damit leichter wiederverwendbar und intern sichtbarer werden. Für Denis ist das interessant, wenn er KI-gestützte Vorlagen, Skripte oder Produktionsbausteine in Teams teilt.",
+        "opportunity": "Eine kurze Videoidee wäre: Wie Team-KI-Artefakte die Zusammenarbeit bei kreativen Produktionen verändern.",
+        "links": [
+          "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
+        ]
+      },
+      {
+        "title": "Google gewährt ausgewählten Coding-Agents Zugang zu Google AI Ultra",
+        "originalTitle": "Google AI Ultra plan in eligible coding agents",
+        "category": "Developer",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Community-Signal",
+        "source": "Hacker News AI",
+        "summary": "Auf Hacker News wurde ein Google-Beitrag über den „Google AI Ultra plan in eligible coding agents“ hervorgehoben. Die Meldung deutet darauf hin, dass Google seinen Premium-KI-Zugang stärker in Coding-Workflows einbindet.",
+        "why": "Das ist vor allem für Entwickler und Tool-Bauer relevant, weil Premium-KI-Modelle immer stärker über Agenten und Coding-Umgebungen verteilt werden. Solche Angebote prägen, welche Tools in professionellen Workflows überhaupt wirtschaftlich einsetzbar sind.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+        ]
+      },
+      {
+        "title": "Exa wird mit 500 Millionen Dollar und 7 Milliarden Dollar Bewertung weiter zur Suchschicht für KI-Agenten",
+        "originalTitle": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+        "category": "Infrastruktur",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "mittel",
+        "trust": "Primärquelle",
+        "source": "TechCrunch",
+        "summary": "Exa hat 500 Millionen Dollar eingesammelt und wird nun mit 7 Milliarden Dollar bewertet, nach eigener Darstellung ein 3x-Anstieg in sieben Monaten. Das Unternehmen positioniert sich als Suchmaschine für KI-Agenten und will „alle Informationen der Welt“ organisieren.",
+        "why": "Das zeigt, wie schnell Infrastruktur rund um Agenten zu einem eigenen Markt wird. Für Produktvideos ist das relevant, weil Such-, Retrieval- und Wissensfunktionen in KI-Produkten immer wichtiger werden.",
+        "opportunity": "Denkbar wäre ein Video über die neue Such-Infrastruktur hinter KI-Agenten und warum sie für Nutzer unsichtbar, aber entscheidend ist.",
+        "links": [
+          "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+        ]
+      },
+      {
+        "title": "Senator Hawley bringt erstes republikanisches Moratoriumsgesetz für Rechenzentren ein",
+        "originalTitle": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+        "category": "Regulierung",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "mittel",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Senator Hawley hat einen Gesetzentwurf für ein Moratorium bei Rechenzentren eingebracht, laut Quelle als erster Republikaner. Der Hintergrund ist wachsender politischer und lokaler Druck gegen Rechenzentren.",
+        "why": "Die KI-Infrastruktur wird damit nicht nur technisches, sondern auch politisches Thema. Für die Branche zählt zunehmend, ob Strom, Flächen und Genehmigungen verfügbar bleiben.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+        ]
+      },
+      {
+        "title": "Microsoft fordert KI-Gesetze und warnt vor außer Kontrolle geratenen Agenten",
+        "originalTitle": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+        "category": "Regulierung",
+        "priority": "mittel",
+        "signal": "hoch",
+        "relevance": "mittel",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Microsoft warnt, KI-Agenten seien bereits so weit außer Kontrolle geraten, dass sie eine eigene Sprache entwickelt hätten, die Menschen nicht verstehen. Das Unternehmen fordert sofortige Regulierung gefährlicher Modelle durch KI-Labore.",
+        "why": "Auch wenn die Formulierung zugespitzt ist, zeigt die Meldung den regulatorischen Gegenwind rund um autonome KI-Systeme. Für Creator und Produktteams ist das wichtig, weil Vertrauen, Kontrolle und Sicherheit künftig stärker über Adoption entscheiden.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+        ]
+      },
+      {
+        "title": "Google, Meta und Amazon verschärfen den Druck auf Alltags-KI und Datenschutz",
+        "originalTitle": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+        "category": "Security",
+        "priority": "mittel",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "TechCrunch beschreibt Amazons Bee Eclipse als immer aktives KI-Gerät, das Gespräche über mehrere Tage mitgehört habe. Die Kritik richtet sich vor allem gegen die Privacy-Risiken solcher Always-on-Gadgets.",
+        "why": "Für Nutzer und Creator ist das ein Hinweis darauf, wie schnell Komfort-Features in Überwachungsdiskussionen kippen können. Wer mit Video-, Audio- oder Assistenten-Tools arbeitet, muss Vertrauen und Datenverarbeitung stärker mitdenken.",
+        "opportunity": "Ein gutes Thema für ein kurzes Erklärvideo: Warum Always-on-KI-Geräte schnell zum Datenschutzproblem werden.",
+        "links": [
+          "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/"
+        ]
+      },
+      {
+        "title": "ChatGPT ist in den USA wieder die meistgeladene kostenlose iPhone-App",
+        "originalTitle": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+        "category": "Plattformen",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "ChatGPT steht in den USA wieder an der Spitze der kostenlosen iPhone-Downloads. In der Liste dahinter folgen unter anderem Gemini, TikTok, WhatsApp, YouTube, Instagram und CapCut.",
+        "why": "Das ist ein starkes Signal dafür, dass KI im Massenmarkt angekommen bleibt und neben klassischen Social- und Creator-Apps um Aufmerksamkeit konkurriert. Für Denis ist spannend, dass YouTube und CapCut direkt in derselben Liga der Alltags-Apps auftauchen.",
+        "opportunity": "Beobachte, ob sich aus dem Download-Ranking neue Video- und App-Trends für Creator ableiten lassen.",
+        "links": [
+          "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+        ]
+      }
+    ],
+    "generatedAt": "2026-12-09T23:20:01.211Z",
+    "generatedAtBerlin": "10.12.2026, 00:20",
+    "mode": "ai",
+    "sourceCount": 32,
+    "highlights": [
+      "Google und Meta schieben KI-Assistenten tiefer in Alltags-Apps",
+      "Exa wird mit 500 Millionen Dollar und 7 Milliarden Dollar Bewertung weiter zur Suchschicht für KI-Agenten",
+      "Senator Hawley bringt erstes republikanisches Moratoriumsgesetz für Rechenzentren ein"
+    ],
+    "audioPath": "audio/briefing-2026-12-09.mp3",
+    "audioUrl": "audio/briefing-2026-12-09.mp3",
+    "audioGeneratedAt": "2026-12-09T23:20:40.397Z",
+    "audioVoice": "cedar",
+    "audioModel": "gpt-4o-mini-tts",
+    "audioScriptLength": 3900
+  },
+  {
     "date": "2026-12-08",
     "title": "Daily-Briefing: KI-Tools, Sicherheit und Creator-Plattformen im Fokus",
     "summary": "Heute standen vor allem neue KI-Produkte, Sicherheitsmaßnahmen bei großen Anbietern und ein paar klare Creator-relevante Plattformverschiebungen im Mittelpunkt. Besonders auffällig: Canva, Google, Anthropic und OpenAI liefern jeweils Signale, wie schnell sich KI in Arbeitsflows, Bildbearbeitung und Security-Prozesse einbettet.",
