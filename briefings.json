@@ -1,5 +1,177 @@
 [
   {
+    "date": "2026-12-10",
+    "title": "KI, Plattformen und Security: Google, Nvidia, Meta und neue Risiken im Fokus",
+    "summary": "Der Vortag wurde von mehreren klaren Signalen geprägt: mehr KI direkt in alltäglichen Google- und Messaging-Produkten, neue Creator- und Commerce-Funktionen bei YouTube und Meta sowie anhaltender Druck auf Nvidia wegen Liefer-, Export- und Infrastrukturthemen. Dazu kamen mehrere Security- und Governance-Meldungen, die zeigen, wie stark technische Systeme und Vertrauen gerade gleichzeitig unter Stress stehen.",
+    "topSummary": "Heute in 30 Sekunden: Google schiebt KI tiefer in Chrome und Messages, während YouTube und Meta neue Monetarisierungs- und Editing-Features ausrollen. Gleichzeitig bleiben Nvidia, Rechenzentrumsprojekte und mehrere Sicherheitsvorfälle ein Risikoindikator für die gesamte Tech-Kette. Für Creator und Produkt-Teams ist vor allem spannend, wie schnell KI-Funktionen in bestehende Oberflächen eingebettet werden.",
+    "implications": [
+      "KI wandert von Spezial-Apps immer stärker in Standardprodukte wie Chrome, Messages, YouTube und E-Mail.",
+      "Creator- und Video-Workflows werden stärker an Plattform-Ökosysteme gebunden, vor allem bei Editing, Shopping und Distribution.",
+      "Security- und Compliance-Risiken bleiben ein zentrales Geschäftsthema für Big Tech, Infrastruktur und Behörden.",
+      "Investoren setzen weiter auf KI-Software für Unternehmen, aber die Infrastruktur dahinter wirkt fragiler als die Produktstory."
+    ],
+    "watchlist": [
+      "Ob Google, Meta und andere Plattformen ihre KI-Funktionen international ausrollen oder zunächst regional begrenzen.",
+      "Wie sich Nvidia-Export- und Diversionsprobleme auf Partner, Rechenzentren und Startups auswirken.",
+      "Ob die neuen Creator- und Commerce-Funktionen bei YouTube und Meta tatsächlich Nutzung bringen oder nur Feature-Inflation sind.",
+      "Ob weitere Sicherheitsvorfälle bei Behörden und Unternehmen zu regulatorischen Reaktionen führen."
+    ],
+    "tags": [
+      "#KI",
+      "#CreatorTools",
+      "#YouTube",
+      "#Security",
+      "#BigTech",
+      "#DeveloperTools"
+    ],
+    "stories": [
+      {
+        "title": "Google bringt Gemini in Chrome dazu, gespeicherte KI-Fähigkeiten automatisch anzuwenden",
+        "originalTitle": "Gemini in Chrome can now automatically apply saved AI skills",
+        "category": "KI-Tools",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Chrome kann nun gespeicherte KI-Skills automatisch anwenden. Außerdem lassen sich Skills per Chat mit Gemini erstellen und Referenzdateien zu den Anweisungen hinzufügen.",
+        "why": "Das ist relevant, weil KI damit noch stärker in den Standard-Browser einzieht statt in eine separate App. Für Creator und Produkt-Teams ist interessant, wie schnell solche Assistenten in konkrete Workflows übergehen.",
+        "opportunity": "Eine Videoidee wäre ein Praxisvergleich: Was kann Gemini direkt im Browser im Alltag wirklich automatisieren?",
+        "links": [
+          "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+        ]
+      },
+      {
+        "title": "Google Messages bekommt Instincts KI-Agenten per RCS ohne neue App",
+        "originalTitle": "Instinct brings its AI agent to Google Messages with RCS support",
+        "category": "Plattformen",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Instinct erweitert seine Reichweite über eine Google-Partnerschaft und lässt Nutzer per RCS mit dem KI-Agenten interagieren. Dafür ist keine neue App nötig.",
+        "why": "Das zeigt, wie KI-Funktionen direkt in bestehende Kommunikationskanäle wandern. Für Medien- und Creator-Workflows ist das spannend, weil Nutzungshürden weiter sinken.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
+        ]
+      },
+      {
+        "title": "Google erlaubt Käufe direkt aus YouTube-Anzeigen über ein aktualisiertes Shopping-Protokoll",
+        "originalTitle": "Google updates its shopping protocol to let users buy directly from YouTube ads",
+        "category": "Creator",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch",
+        "summary": "Nutzer in den USA können auf YouTube Mobile und TV mit wenigen Schritten direkt aus Anzeigen heraus kaufen. Google aktualisiert dafür sein Shopping-Protokoll.",
+        "why": "Das ist für Creator und Video-Ads direkt relevant, weil der Weg vom Content zum Kauf kürzer wird. Für Product-Video-Creator kann das neue Formate für Conversion-orientierte Inhalte bedeuten.",
+        "opportunity": "Eine starke Videoidee wäre zu zeigen, wie sich YouTube-Ads in Commerce-Funnels verwandeln.",
+        "links": [
+          "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/"
+        ]
+      },
+      {
+        "title": "Meta führt für Edits einen kostenpflichtigen Plan mit mehr Speicher und höheren KI-Limits ein",
+        "originalTitle": "Meta adds paid plan to Edits with more storage and higher AI limits",
+        "category": "Creator",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch",
+        "summary": "Metas Video-Editing-App Edits bekommt ein Paid Plan mit mehr Speicher und höheren KI-Limits. Zusätzlich gibt es eine kostenlose Stufe namens Edits Cloud mit 10 GB Speicher.",
+        "why": "Für Video-Creator ist das ein direktes Signal zur Monetarisierung von KI-gestütztem Editing. Es zeigt auch, wie Plattformen Funktionsumfang und Limits als Produkthebel einsetzen.",
+        "opportunity": "Ein Vergleichsvideo zu Free- vs. Paid-Funktionen in Edits könnte gut funktionieren.",
+        "links": [
+          "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/"
+        ]
+      },
+      {
+        "title": "Nvidia nennt neue Probleme mit seinem Geschäft, während Jensen Huang den Chip-Abfluss bekämpfen will",
+        "originalTitle": "Nvidia just issued a slew of new warnings about problems with its business",
+        "category": "Business",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Nvidias offizielle 10-Q enthält zahlreiche Warnungen und Eingeständnisse zu Geschäftsproblemen, darunter Export-Compliance, China-Verkäufe und Schwierigkeiten mit Neoclouds. Parallel dazu hat Jensen Huang im Kongress zum dritten Mal in diesem Monat zu Chip-Diversionen ausgesagt.",
+        "why": "Für die gesamte KI-Branche ist das zentral, weil Nvidia die Infrastrukturbasis vieler Produkte liefert. Wenn Lieferketten, Compliance und Verfügbarkeit unter Druck stehen, betrifft das indirekt auch Creator-Tools und KI-Startups.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+          "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+        ]
+      },
+      {
+        "title": "Nscale stoppt den Bau eines Anthropic-Rechenzentrums",
+        "originalTitle": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+        "category": "Infrastruktur",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Nscale sagt, es stoppe den Bau eines Rechenzentrums, das für Anthropic errichtet wird. Als Hintergrund wird Nvidias „Austerity“-Phase genannt.",
+        "why": "Das ist ein weiteres Zeichen dafür, dass KI-Infrastruktur nicht nur wächst, sondern auch an Finanzierung und Beschaffung scheitern kann. Für die Branche ist das wichtig, weil Produktwachstum direkt von Rechenzentrums-Kapazität abhängt.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+        ]
+      },
+      {
+        "title": "Google-Engineer kündigt aus Protest gegen das „rücksichtslose Tempo“ der KI-Entwicklung",
+        "originalTitle": "Google engineer resigns over ‘reckless pace of AI development’",
+        "category": "Regulierung",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Nach 14 Jahren bei Google hat Jeff Klingner öffentlich gekündigt. Anlass sind der Kurswechsel beim Thema KI-Waffen sowie das von ihm als „reckless pace of AI development“ bezeichnete Entwicklungstempo.",
+        "why": "Die Meldung zeigt interne Spannungen über Sicherheits- und Ethikfragen in großen KI-Organisationen. Das ist relevant, weil solche Konflikte oft Vorboten von Reputations- oder Governance-Debatten sind.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+        ]
+      },
+      {
+        "title": "Muse verbindet sich jetzt auch mit Adobe, HubSpot und weiteren Business-Plattformen",
+        "originalTitle": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+        "category": "Business",
+        "priority": "niedrig",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Muse arbeitet bereits mit Dutzenden Business-Apps wie Shopify und Slack und kann nun auch mit Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero und Zendesk verbunden werden.",
+        "why": "Das ist vor allem ein Integrationssignal: KI-Tools gewinnen, wenn sie in bestehende Arbeitssoftware eingebettet werden. Für Creator- und Agentur-Workflows kann das später operative Relevanz bekommen.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+        ]
+      }
+    ],
+    "generatedAt": "2026-12-11T01:24:09.498Z",
+    "generatedAtBerlin": "11.12.2026, 02:24",
+    "mode": "ai",
+    "sourceCount": 32,
+    "highlights": [
+      "Google bringt Gemini in Chrome dazu, gespeicherte KI-Fähigkeiten automatisch anzuwenden",
+      "Google Messages bekommt Instincts KI-Agenten per RCS ohne neue App",
+      "Google erlaubt Käufe direkt aus YouTube-Anzeigen über ein aktualisiertes Shopping-Protokoll"
+    ],
+    "audioPath": "audio/briefing-2026-12-10.mp3",
+    "audioUrl": "audio/briefing-2026-12-10.mp3",
+    "audioGeneratedAt": "2026-12-11T01:24:44.508Z",
+    "audioVoice": "cedar",
+    "audioModel": "gpt-4o-mini-tts",
+    "audioScriptLength": 3900
+  },
+  {
     "date": "2026-12-09",
     "title": "KI-Infrastruktur wächst, Agenten werden alltagstauglicher, Regulierung zieht an",
     "summary": "Am 9. Dezember dominierten neue KI-Startups, Investitionen in Agenten- und Infrastruktur-Tools sowie erste deutliche regulatorische Gegenbewegungen. Für Creator und Video-Workflows sind vor allem neue Assistenten, Arbeitsoberflächen und die wachsende Verbreitung von KI-Tools in Consumer-Apps relevant.",
