@@ -1,5 +1,113 @@
 [
   {
+    "date": "2026-12-11",
+    "title": "KI- und Tech-Briefing für Denis",
+    "summary": "Heute dominieren zwei Themenfelder: neue OpenAI-/Anthropic-Signale rund um Modellleistung, Risiko und Regulierung sowie Infrastruktur-Fragen rund um Rechenzentren, Energie und Sicherheit. Dazu kommen Plattform-Updates wie Threads sowie einzelne interessante Creator- und Product-Tool-Signale aus der AI-Community.",
+    "topSummary": "Heute geht es vor allem um die nächste Phase der KI-Industrie: leistungsfähigere Modelle, aber auch mehr Druck von Politik, Regulierung und Sicherheitsfragen. Gleichzeitig zeigt sich, dass die physische Infrastruktur hinter KI — Strom, Kühlung, Rechenzentren — immer wichtiger wird. Für Creator und Product-Video-Creator sind außerdem Plattform-Features und neue AI-Agent-Workflows spannend.",
+    "implications": [
+      "KI wird nicht nur als Produkt-, sondern immer stärker als Infrastruktur- und Governance-Thema verhandelt.",
+      "Für Creator und Medienleute bleiben Plattform-Features und AI-Agenten relevant, weil sie Content-, Workflow- und Distributionslogik verändern.",
+      "Sicherheits- und Copyright-Fragen werden stärker zum Business-Risiko für AI-Firmen und ihre Nutzer.",
+      "Rechenleistung und Kühlung werden zu einem sichtbaren Wettbewerbsfaktor in der KI-Ökonomie."
+    ],
+    "watchlist": [
+      "Wie sich GPT-6.3 Astra in der Praxis gegen Claude Fable 5.2 behauptet.",
+      "Ob die Diskussion um AI-Risiken und Copyright-Regulierung in den USA konkrete Folgen für Anbieter hat.",
+      "Ob sich der Trend zu dedizierten Apps für AI-Agenten ausweitet, nachdem WhatsApp als Kanal wegbricht.",
+      "Wie stark Infrastruktur- und Energie-Themen rund um Rechenzentren Investitionen und öffentliche Debatten prägen."
+    ],
+    "tags": [
+      "#KI",
+      "#CreatorTools",
+      "#Security",
+      "#Infrastruktur",
+      "#Plattformen",
+      "#Regulierung"
+    ],
+    "stories": [
+      {
+        "title": "OpenAI stellt GPT-6.3 Astra vor und rückt damit im Benchmark-Rennen nach vorn",
+        "originalTitle": "GPT-6.3 Astra",
+        "category": "KI-Tools",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "mehrere Quellen",
+        "source": "Hacker News Frontpage / OpenAI",
+        "summary": "OpenAI hat GPT-6.3 Astra vorgestellt. Zusätzlich berichtet Artificial Analysis, dass das Modell nur einen Punkt hinter Claude Fable 5.2 liegt und dabei etwa viermal geringere Kosten pro Task haben soll.",
+        "why": "Das ist direkt relevant für alle, die KI in Produkten, Workflows oder Video-Tools einsetzen: Leistung und Kosten bleiben die entscheidenden Hebel. Wenn sich das Preis-Leistungs-Verhältnis bestätigt, kann das die Tool-Landschaft für Creator und Startups schnell verschieben.",
+        "opportunity": "Ein kurzes Video über den neuen Modellvergleich und die praktische Bedeutung von Kosten pro Task wäre naheliegend.",
+        "links": [
+          "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+        ]
+      },
+      {
+        "title": "Ein Heat-Pump-Startup sammelt 320 Millionen Dollar für die Kühlung von Rechenzentren ein",
+        "originalTitle": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+        "category": "Infrastruktur",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Karman hat laut Bericht 320 Millionen Dollar eingesammelt. Das Unternehmen behauptet, seine HPU könne 10 Megawatt Wärme bewegen, fünf herkömmliche Chiller ersetzen und dabei 10 Prozent weniger Strom verbrauchen.",
+        "why": "KI-Rechenzentren brauchen immer mehr Energie- und Kühllösungen; genau hier entstehen neue Infrastruktur-Chancen. Das Thema ist auch für Produktvideos spannend, weil es die unsichtbare Seite von KI sichtbar macht.",
+        "opportunity": "Ein Video über die „verborgene Infrastruktur hinter KI“ wäre gut anschlussfähig.",
+        "links": [
+          "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+        ]
+      },
+      {
+        "title": "Instinct bringt eine eigene App heraus, bevor der Dienst aus WhatsApp entfernt wird",
+        "originalTitle": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+        "category": "Plattformen",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Der AI-Agent Instinct launcht eine eigene App, weil er bald aus WhatsApp entfernt werden soll. Laut Bericht betrifft das nicht nur Instinct, sondern auch andere Startups wie Twin.",
+        "why": "Das ist relevant, weil Plattformabhängigkeit für AI-Produkte ein echtes Geschäftsrisiko bleibt. Für Creator-Tools zeigt es auch, wie schnell sich Distributionskanäle und Produktzugänge verschieben können.",
+        "opportunity": "Ein kurzer Clip über Plattformrisiko für AI-Startups wäre sinnvoll.",
+        "links": [
+          "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+        ]
+      },
+      {
+        "title": "Threads bekommt eine eigene Version von Instagrams „Close Friends“",
+        "originalTitle": "Threads gets its own version of Instagram’s ‘Close Friends’",
+        "category": "Plattformen",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Primärquelle",
+        "source": "TechCrunch",
+        "summary": "Threads führt eine Funktion ein, mit der Nutzer Inhalte nur mit einer ausgewählten Gruppe von bis zu 50 Personen teilen können. Die Funktion orientiert sich an Instagrams „Close Friends“.",
+        "why": "Für Creator und Medienleute ist das relevant, weil Plattformen immer stärker zwischen öffentlicher Reichweite und enger Community differenzieren. Solche Features können Content-Strategien und Community-Aufbau direkt beeinflussen.",
+        "opportunity": "Ein Community-Strategie-Post oder Video über private vs. öffentliche Plattformräume bietet sich an.",
+        "links": [
+          "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/"
+        ]
+      }
+    ],
+    "generatedAt": "2026-12-12T01:22:57.239Z",
+    "generatedAtBerlin": "12.12.2026, 02:22",
+    "mode": "ai",
+    "sourceCount": 32,
+    "highlights": [
+      "OpenAI stellt GPT-6.3 Astra vor und rückt damit im Benchmark-Rennen nach vorn",
+      "Ein Heat-Pump-Startup sammelt 320 Millionen Dollar für die Kühlung von Rechenzentren ein",
+      "Instinct bringt eine eigene App heraus, bevor der Dienst aus WhatsApp entfernt wird"
+    ],
+    "audioPath": "audio/briefing-2026-12-11.mp3",
+    "audioUrl": "audio/briefing-2026-12-11.mp3",
+    "audioGeneratedAt": "2026-12-12T01:23:30.462Z",
+    "audioVoice": "cedar",
+    "audioModel": "gpt-4o-mini-tts",
+    "audioScriptLength": 3900
+  },
+  {
     "date": "2026-12-10",
     "title": "KI, Plattformen und Security: Google, Nvidia, Meta und neue Risiken im Fokus",
     "summary": "Der Vortag wurde von mehreren klaren Signalen geprägt: mehr KI direkt in alltäglichen Google- und Messaging-Produkten, neue Creator- und Commerce-Funktionen bei YouTube und Meta sowie anhaltender Druck auf Nvidia wegen Liefer-, Export- und Infrastrukturthemen. Dazu kamen mehrere Security- und Governance-Meldungen, die zeigen, wie stark technische Systeme und Vertrauen gerade gleichzeitig unter Stress stehen.",
