@@ -1,5 +1,129 @@
 [
   {
+    "date": "2026-12-12",
+    "title": "Daily-Briefing: OpenAI unter Druck, KI-Safety wird politisch, Security-Warnungen häufen sich",
+    "summary": "Am Vortag dominierten vor allem KI- und Security-Themen: Es gab Berichte über eine mögliche Umsatzverlangsamung bei OpenAI, zugleich versuchen frühere Safety-Mitarbeiter großer Labs, über Gesetzgeber gegenzusteuern. Parallel tauchten mehrere relevante Security-Meldungen zu Home Assistant, MediaTek und alten Geräten auf.",
+    "topSummary": "Heute in 30 Sekunden: Die KI-Branche wirkt gleichzeitig kommerziell unter Druck und politisch angespannter. Während OpenAI laut Bericht Tempo bei den Umsätzen verliert, wächst der Widerstand gegen ungebremste Frontier-Entwicklung. Dazu kommen praktische Sicherheitsfragen für vernetzte Geräte und Smart-Home-Setups.",
+    "implications": [
+      "KI ist nicht mehr nur ein Produkt- und Wachstums-Thema, sondern auch ein Regulierungs- und Safety-Thema.",
+      "Security bleibt ein starkes Signal für Consumer-Tech, Smart Home und ältere Hardware.",
+      "Creator- und Medienprodukte mit AI-Bezug geraten stärker in den Fokus, wenn Nutzererwartungen und Qualität auseinanderlaufen.",
+      "Für Videoformate bieten sich Erklärstücke zu KI-Sicherheit, Smart-Home-Risiken und dem wirtschaftlichen Druck hinter großen Labs an."
+    ],
+    "watchlist": [
+      "Ob die Berichte zu OpenAI und Mercor weitere Bestätigung bekommen.",
+      "Ob aus den Safety-Forderungen tatsächlich neue politische Initiativen oder Anhörungen entstehen.",
+      "Wie breit die Auswirkungen der Home-Assistant- und MediaTek-Sicherheitsmeldungen werden.",
+      "Ob weitere Creator- oder Consumer-Apps unter Druck geraten, wenn AI-Funktionen die Produktqualität nicht verbessern."
+    ],
+    "tags": [
+      "#AI",
+      "#Security",
+      "#Regulierung",
+      "#CreatorTools",
+      "#SmartHome",
+      "#OpenAI"
+    ],
+    "stories": [
+      {
+        "title": "OpenAI soll einen deutlichen Umsatzrückgang gesehen haben",
+        "originalTitle": "OpenAI reportedly sees major revenue slowdown",
+        "category": "Business",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Einzelquelle",
+        "source": "TechCrunch AI",
+        "summary": "Laut Bericht hat OpenAI im November die meisten Umsatzziele verfehlt. Die Meldung deutet auf eine spürbare Abkühlung im Wachstum hin.",
+        "why": "Für die gesamte KI-Branche ist das ein wichtiges Signal, weil OpenAI als Taktgeber für Investitionen, Produktzyklen und Erwartungsmanagement gilt. Auch für Creator- und Produktvideo-Themen ist relevant, wenn die wirtschaftliche Dynamik hinter den großen KI-Features nachlässt.",
+        "opportunity": "Ein kurzes Video könnte erklären, was ein Umsatz-Slowdown für KI-Produkte, Preise und Feature-Roadmaps bedeutet.",
+        "links": [
+          "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+        ]
+      },
+      {
+        "title": "Ehemalige Safety-Mitarbeiter von OpenAI und Anthropic wollen Gesetzgeber zum Eingreifen bewegen",
+        "originalTitle": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+        "category": "Regulierung",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Einzelquelle",
+        "source": "TechCrunch AI",
+        "summary": "Frühere Safety-Mitarbeiter von OpenAI und Anthropic werben bei Gesetzgebern für Regeln, die die Entwicklung von Frontier-KI bremsen sollen. Sie begründen das mit dem Druck im Wettbewerb, der Sicherheitsbemühungen geschadet habe.",
+        "why": "Das ist relevant, weil hier nicht nur externe Kritik, sondern interne Erfahrung aus führenden Labs in die Regulierung hineinwirkt. Für Denis ist das besonders anschlussfähig, wenn er Themen rund um Medienethik, KI-Risiken und öffentliche Debatten aufgreifen will.",
+        "opportunity": "Eine Video-These könnte lauten: Warum ausgerechnet ehemalige Insider jetzt Regulierung fordern.",
+        "links": [
+          "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+        ]
+      },
+      {
+        "title": "Google soll seine Arbeit mit dem Datenlabeling-Startup Mercor pausiert haben",
+        "originalTitle": "Google may have paused its work with data labeling startup Mercor",
+        "category": "Business",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Einzelquelle",
+        "source": "TechCrunch AI",
+        "summary": "TechCrunch berichtet, Google habe seine Arbeit mit dem Datenlabeling-Startup Mercor möglicherweise pausiert. Laut Quelle steht die Meldung nicht in direktem Zusammenhang mit den Vorwürfen zu Mercors Geschäft in China.",
+        "why": "Datenlabeling bleibt ein zentraler Baustein moderner KI-Modelle, und jede Veränderung bei einem großen Käufer wie Google ist strategisch interessant. Für Creator ist das vor allem als Hinweis relevant, wie stark die KI-Lieferkette von einzelnen Partnerschaften abhängt.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+        ]
+      },
+      {
+        "title": "Home Assistant veröffentlicht ein kritisches Sicherheitsupdate",
+        "originalTitle": "Critical security update in Home Assistant 2026.12.2",
+        "category": "Security",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "Home Assistant Blog / Hacker News",
+        "summary": "Home Assistant hat ein kritisches Sicherheitsupdate für Version 2026.12.2 veröffentlicht. Die Meldung wurde auf Hacker News stark aufgegriffen und mit weiterführenden Security-Links diskutiert.",
+        "why": "Das ist für Smart-Home-Nutzer direkt relevant, aber auch für Creator, die Heimtechnik, vernetzte Setups oder DIY-Automation in Videos zeigen. Sicherheitsupdates sind besonders wichtig, wenn Geräte dauerhaft online und mit dem Heimnetz verbunden sind.",
+        "opportunity": "Ein Praxisvideo könnte zeigen, wie man Smart-Home-Updates und Sicherheitsrisiken sauber prüft.",
+        "links": [
+          "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+          "https://news.ycombinator.com/item?id=50867211"
+        ]
+      },
+      {
+        "title": "Ein Investorenschlag gegen Duolingo wirft der App vor, dass KI sie verschlechtert habe",
+        "originalTitle": "Duolingo is facing a lawsuit from investors who say AI made the app worse",
+        "category": "Business",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Einzelquelle",
+        "source": "Hacker News AI / Fast Company",
+        "summary": "Laut Bericht sehen Investoren eine Klage gegen Duolingo, weil die KI-Strategie die App verschlechtert und den Aktienkurs belastet haben soll. Die Meldung ist vor allem als Gegenbeispiel zu aggressiver AI-Integration interessant.",
+        "why": "Für Creator-Tools und Produkt-Teams ist das ein Warnsignal: Nicht jede KI-Funktion schafft automatisch besseren Nutzen. Gerade bei Apps mit klarer Nutzererwartung kann zu viel Automatisierung das Produktgefühl verschlechtern.",
+        "opportunity": "Ein Analyseclip könnte zeigen, wann KI-Features ein Produkt verbessern und wann sie Nutzer frustrieren.",
+        "links": [
+          "https://www.fastcompany.com/91652528/duolingo-ai-push-made-app-worse-tanked-stock-lawsuit-says"
+        ]
+      }
+    ],
+    "generatedAt": "2026-12-12T23:56:50.564Z",
+    "generatedAtBerlin": "13.12.2026, 00:56",
+    "mode": "ai",
+    "sourceCount": 32,
+    "highlights": [
+      "OpenAI soll einen deutlichen Umsatzrückgang gesehen haben",
+      "Ehemalige Safety-Mitarbeiter von OpenAI und Anthropic wollen Gesetzgeber zum Eingreifen bewegen",
+      "Home Assistant veröffentlicht ein kritisches Sicherheitsupdate"
+    ],
+    "audioPath": "audio/briefing-2026-12-12.mp3",
+    "audioUrl": "audio/briefing-2026-12-12.mp3",
+    "audioGeneratedAt": "2026-12-12T23:57:23.639Z",
+    "audioVoice": "cedar",
+    "audioModel": "gpt-4o-mini-tts",
+    "audioScriptLength": 3900
+  },
+  {
     "date": "2026-12-11",
     "title": "KI- und Tech-Briefing für Denis",
     "summary": "Heute dominieren zwei Themenfelder: neue OpenAI-/Anthropic-Signale rund um Modellleistung, Risiko und Regulierung sowie Infrastruktur-Fragen rund um Rechenzentren, Energie und Sicherheit. Dazu kommen Plattform-Updates wie Threads sowie einzelne interessante Creator- und Product-Tool-Signale aus der AI-Community.",
