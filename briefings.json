@@ -1,5 +1,176 @@
 [
   {
+    "date": "2026-12-13",
+    "title": "KI, Plattformen und Infrastruktur: Die relevanten Signale vom 13. Dezember 2026",
+    "summary": "Heute dominieren drei Themen: Apple bereitet offenbar neue Hardware-Impulse rund um das iPhone-Jubiläum vor, während sich die Diskussion bei KI stärker um Sicherheit, Kontrolle und gesellschaftliche Folgen dreht. Dazu kommen mehrere Infrastruktur- und Plattform-Signale, darunter ein Azure-Ausfall und ein Blick auf AI-gestützte Medien-Workflows.",
+    "topSummary": "Heute in 30 Sekunden: Apple könnte 2027 mit Smart Glasses und einer breiten iPhone-Welle kommen. Gleichzeitig verschiebt sich der KI-Diskurs spürbar in Richtung Sicherheit, Regulierung und Missbrauchsrisiken. Für Creator und Tech-Produzenten sind besonders Plattform-Ausfälle, neue Medien-Tools und KI-Workflows rund um Video spannend.",
+    "implications": [
+      "KI wird zunehmend nicht nur als Produktivitäts-Tool, sondern als Sicherheits- und Governance-Thema verhandelt.",
+      "Plattform- und Infrastruktur-Störungen bleiben ein reales Business-Risiko für Creator, SaaS und produktionsnahe Workflows.",
+      "Video-, Media- und Automations-Tools werden weiter mit KI und MCP/Agent-Workflows verknüpft.",
+      "Hardware- und Plattformzyklen bei Apple und anderen großen Ökosystemen bleiben wichtig für Creator-Strategien und Produktvideos."
+    ],
+    "watchlist": [
+      "Ob Microsofts Azure-Ausfall nur kurzfristig war oder auf ein größeres Infrastrukturproblem hindeutet.",
+      "Wie stark der Fokus auf AI Safety bei Claude- und anderen KI-Produkten in echte Produktänderungen übersetzt wird.",
+      "Ob Apple die angedeutete Produktwelle 2027 wirklich so breit aufzieht und ob Smart Glasses dabei eine Rolle spielen.",
+      "Wie schnell Video- und FFmpeg-Workflows mit MCP und Agenten-Integrationen in Mainstream-Tools wandern."
+    ],
+    "tags": [
+      "#KI",
+      "#CreatorTools",
+      "#Security",
+      "#Plattformen",
+      "#Infrastruktur",
+      "#Hardware"
+    ],
+    "stories": [
+      {
+        "title": "Apple könnte 2027 Smart Glasses und eine ganze Reihe neuer iPhones auf den Markt bringen",
+        "originalTitle": "In 2027, Apple could launch smart glasses and so many iPhones",
+        "category": "Hardware",
+        "priority": "hoch",
+        "signal": "mittel",
+        "relevance": "hoch",
+        "trust": "Einzelquelle",
+        "source": "TechCrunch AI",
+        "summary": "TechCrunch berichtet, Apple könnte zum 20. iPhone-Jubiläum 2027 eine breite Produktwelle starten, darunter Smart Glasses und mehrere neue iPhones. Der Artikel deutet auf einen besonders vollen Produktzyklus hin.",
+        "why": "Für Creator, Produktvideo-Teams und Tech-Medien ist das relevant, weil Apple-Launches oft den Takt für Content, Reviews und Formatideen setzen. Smart Glasses wären zudem ein neues Hardware-Narrativ mit hoher Aufmerksamkeit.",
+        "opportunity": "Früh eine Videoidee zu „Was könnte Apple 2027 bringen?“ vorbereiten.",
+        "links": [
+          "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+        ]
+      },
+      {
+        "title": "Claude-Nutzer wünschen sich vor allem mehr KI-Sicherheit",
+        "originalTitle": "Claude users’ biggest request is AI safety",
+        "category": "KI-Tools",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Anthropic hat laut TechCrunch 490.074 Claude- und Claude-Code-Nutzer dazu befragt, wie KI ihr Leben beeinflusst und was sie sich vom Unternehmen wünschen. Die größte genannte Erwartung ist KI-Sicherheit.",
+        "why": "Das ist ein klares Signal, dass Nutzer bei KI-Tools nicht nur Leistung, sondern Vertrauen und Kontrolle erwarten. Für Creator und Business-Anwender ist das wichtig, weil Sicherheitsfragen direkt über Adoption und Einsatz im Alltag entscheiden.",
+        "opportunity": "Eine kurze Einordnung zu „Warum AI Safety zum Kaufkriterium wird“ könnte gut funktionieren.",
+        "links": [
+          "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+        ]
+      },
+      {
+        "title": "Forscher sehen in Tetris und ähnlichen Spielen einen Ansatz gegen KI-gestützte Cyberangriffe",
+        "originalTitle": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+        "category": "Security",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Einzelquelle",
+        "source": "TechCrunch AI",
+        "summary": "TechCrunch berichtet über Forschung, die ein ungewöhnliches Werkzeug gegen zunehmende KI-gestützte Cyberangriffe beschreibt. Genannt werden Videospiele wie Tetris als möglicher Störfaktor für solche Attacken.",
+        "why": "Auch wenn das ungewöhnlich klingt, zeigt es, wie kreativ sich Sicherheitsforschung auf KI-Bedrohungen einstellt. Für Video- und Tech-Content ist das ein guter Hook, weil das Thema sehr erklärungsbedürftig und aufmerksamkeitsstark ist.",
+        "opportunity": "Als „Was steckt hinter diesem ungewöhnlichen Sicherheitsansatz?“ aufbereiten.",
+        "links": [
+          "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+        ]
+      },
+      {
+        "title": "Microsoft Azure hatte einen globalen Ausfall",
+        "originalTitle": "Global Azure Outage",
+        "category": "Infrastruktur",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "Hacker News Frontpage",
+        "summary": "Auf Hacker News wurde ein globaler Azure-Ausfall prominent diskutiert; als Quelle ist der Microsoft-Statusbereich verlinkt. Das Signal deutet auf eine relevante Störung bei einem zentralen Cloud-Dienst hin.",
+        "why": "Für SaaS, Creator-Tools und Video-Workflows ist Cloud-Verfügbarkeit kritisch, weil Ausfälle Produktion, Uploads und Automationen direkt treffen können. Solche Störungen sind auch ein guter Realitätscheck für Teams, die stark auf eine einzige Plattform setzen.",
+        "opportunity": "Denis könnte das als Anlass nutzen, über Redundanz in Creator-Setups zu sprechen.",
+        "links": [
+          "https://azure.status.microsoft/en-us/status"
+        ]
+      },
+      {
+        "title": "AI erzeugt laut Studie inzwischen in 15 Tagen den Umfang des öffentlichen Internets",
+        "originalTitle": "AI is writing the equivalent of the public internet every 15 days",
+        "category": "Forschung",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Einzelquelle",
+        "source": "Hacker News Frontpage",
+        "summary": "Eine auf Hacker News stark diskutierte Studie behauptet, dass KI in nur 15 Tagen den Umfang des öffentlichen Internets an Text erzeugt. Die Debatte dreht sich damit erneut um Content-Flut, Qualität und Trainingsdaten.",
+        "why": "Das ist direkt relevant für Creator, Medien und Produktkommunikation, weil sich die Content-Landschaft durch KI massiv verdichtet. Wer sichtbar bleiben will, braucht stärkere Marke, klarere Positionierung und bessere Distribution.",
+        "opportunity": "Gute Grundlage für ein Video über „Was passiert, wenn KI mehr Content produziert als Menschen?“",
+        "links": [
+          "https://www.sid.ai/research/llm-output-vs-human-text"
+        ]
+      },
+      {
+        "title": "FFmate 2.3.0 bringt vollständige MCP-Unterstützung für KI-gesteuerte FFmpeg-Workflows",
+        "originalTitle": "FFmate 2.3.0 brings full MCP support for AI triggered media (FFmpeg) workflows",
+        "category": "Developer",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "hoch",
+        "trust": "Einzelquelle",
+        "source": "Hacker News AI",
+        "summary": "Die Release Notes von FFmate 2.3.0 nennen vollständige MCP-Unterstützung für KI-gesteuerte Medien-Workflows auf Basis von FFmpeg. Das verbindet Automatisierung, Medienverarbeitung und Agenten-Integration.",
+        "why": "Für Product-Video-Creator ist das besonders spannend, weil FFmpeg in vielen Produktionspipelines steckt. MCP-Support kann Workflows deutlich leichter mit KI-Agenten verbinden und damit Schnitt-, Export- oder Medienprozesse automatisieren.",
+        "opportunity": "Unbedingt beobachten, ob daraus ein praxistaugliches Creator-Tool-Ökosystem entsteht.",
+        "links": [
+          "https://docs.ffmate.io/docs/release-notes"
+        ]
+      },
+      {
+        "title": "OpenDNS ist für Nutzer in Belgien nicht verfügbar",
+        "originalTitle": "OpenDNS Service Unavailable to Users in Belgium",
+        "category": "Plattformen",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Primärquelle",
+        "source": "Hacker News Frontpage",
+        "summary": "Cisco weist in einer Community-Mitteilung darauf hin, dass OpenDNS für Nutzer in Belgien nicht verfügbar ist. Auf Hacker News wurde das als auffälliges Service-Problem aufgegriffen.",
+        "why": "DNS- und Sicherheitsdienste sind zentrale Infrastruktur für Websites, Tools und Creator-Setups. Selbst regionale Einschränkungen können zeigen, wie fragil wichtige Basisschichten des Internets sein können.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519"
+        ]
+      },
+      {
+        "title": "YouTube-Doku fragt, was aus dem Humane AI Pin geworden ist",
+        "originalTitle": "What Happened to the Humane AI Pin? [video]",
+        "category": "Creator",
+        "priority": "niedrig",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Community-Signal",
+        "source": "Hacker News AI",
+        "summary": "Auf Hacker News wurde ein YouTube-Video zur Frage diskutiert, was mit dem Humane AI Pin passiert ist. Die Quelle ist ein Videoessay, nicht eine Primärmeldung.",
+        "why": "Für Denis ist das als Creator-Thema interessant, weil Hardware-Hypes und gescheiterte KI-Produkte sich gut in analytische Videoformate übersetzen lassen. Es zeigt auch, dass das Publikum weiter starke Nachfrage nach Post-Mortems zu KI-Hardware hat.",
+        "opportunity": "Als Formatidee für ein Review- oder Analysevideo merken.",
+        "links": [
+          "https://www.youtube.com/watch?v=6n-UOZkX_ok"
+        ]
+      }
+    ],
+    "generatedAt": "2026-12-13T23:41:29.792Z",
+    "generatedAtBerlin": "14.12.2026, 00:41",
+    "mode": "ai",
+    "sourceCount": 32,
+    "highlights": [
+      "Apple könnte 2027 Smart Glasses und eine ganze Reihe neuer iPhones auf den Markt bringen",
+      "Claude-Nutzer wünschen sich vor allem mehr KI-Sicherheit",
+      "Microsoft Azure hatte einen globalen Ausfall"
+    ],
+    "audioPath": "audio/briefing-2026-12-13.mp3",
+    "audioUrl": "audio/briefing-2026-12-13.mp3",
+    "audioGeneratedAt": "2026-12-13T23:42:03.281Z",
+    "audioVoice": "cedar",
+    "audioModel": "gpt-4o-mini-tts",
+    "audioScriptLength": 3900
+  },
+  {
     "date": "2026-12-12",
     "title": "Daily-Briefing: OpenAI unter Druck, KI-Safety wird politisch, Security-Warnungen häufen sich",
     "summary": "Am Vortag dominierten vor allem KI- und Security-Themen: Es gab Berichte über eine mögliche Umsatzverlangsamung bei OpenAI, zugleich versuchen frühere Safety-Mitarbeiter großer Labs, über Gesetzgeber gegenzusteuern. Parallel tauchten mehrere relevante Security-Meldungen zu Home Assistant, MediaTek und alten Geräten auf.",
