@@ -1,5 +1,179 @@
 [
   {
+    "date": "2026-12-14",
+    "title": "Daily-Briefing: KI-Agenten, Plattformen, Security und Infrastruktur im Fokus",
+    "summary": "Der Tag wurde klar von KI-Agenten, neuen Investitionen in KI-Infrastruktur und mehreren Sicherheitsmeldungen geprägt. Dazu kommen Produkt- und Plattformbewegungen von Apple, Microsoft, Disney und Google, die für Creator und Video-Workflows relevant sein könnten.",
+    "topSummary": "Heute in 30 Sekunden: Die sichtbarsten Impulse kommen aus dem KI-Agenten-Markt, wo Google und OpenAI neue Ansätze zeigen und Perplexity sowie ClickHouse große Finanzierungsrunden melden. Gleichzeitig gibt es ernste Security-Signale, unter anderem zu Microsoft-Webservern und MacBook-Tastatureingaben. Für Creator und Medien ist vor allem spannend, dass Disney TikTok-Content in Disney+ testet und Apple weitere Siri-Audiofunktionen verzögert.",
+    "implications": [
+      "KI-Agenten werden schneller produktreif: Sprachsteuerung, Delegation und produktionsnahe Workflows rücken näher zusammen.",
+      "Die Sicherheitslage bleibt angespannt: Neue Schwachstellen und Forschung zu Eingabespuren betreffen auch Endgeräte und Unternehmens-IT.",
+      "Plattformen öffnen sich selektiv für Creator-Content, was neue Distributions- und Monetarisierungswege andeuten kann.",
+      "Die Nachfrage nach KI-Infrastruktur bleibt hoch, von Datenbanken bis Rechenleistung und Kühlung."
+    ],
+    "watchlist": [
+      "Wie sich OpenAIs Skydive und Googles Gemini Agent in der Praxis schlagen und ob sie für Creator-Workflows taugen.",
+      "Ob Microsoft die 365-Störung schnell behebt und ob die zugrunde liegende Schwachstelle breiter ausgenutzt wird.",
+      "Wie Disney TikTok-Videos in Disney+ kuratiert und ob das Creator-Programm ausgebaut wird.",
+      "Ob Perplexity, ClickHouse und weitere KI-Infra-Deals einen neuen Finanzierungszyklus im Sektor markieren."
+    ],
+    "tags": [
+      "#KI",
+      "#CreatorTools",
+      "#Security",
+      "#Plattformen",
+      "#Infrastruktur",
+      "#StartupFinanzierung"
+    ],
+    "stories": [
+      {
+        "title": "Perplexity sammelt Geld bei 35 Milliarden Dollar Bewertung ein, Nvidia ist beteiligt",
+        "originalTitle": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+        "category": "Business",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Perplexity hat eine Finanzierung bei einer Bewertung von 35 Milliarden Dollar erhalten; Nvidia ist beteiligt. Die Meldung ordnet das Wachstum der Firma als Folge ihres Enterprise-AI-Schubs ein.",
+        "why": "Das zeigt, wie stark der Markt für KI-Such- und Assistenzprodukte weiter bewertet wird. Für Creator und Produktvideos ist das relevant, weil solche Tools direkt in Recherche-, Skript- und Produktions-Workflows hineinwirken.",
+        "opportunity": "Als Beobachtung für ein Video zu „Welche KI-Tools gewinnen gerade im Business?“ nutzen.",
+        "links": [
+          "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+        ]
+      },
+      {
+        "title": "OpenAI zeigt Skydive für schnelle, sprachgesteuerte Computerbedienung",
+        "originalTitle": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+        "category": "KI-Tools",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Skydive soll es ermöglichen, Computer direkt per Sprache mit OpenAI-Modellen zu steuern. Das Tool wird als schnelle Form der Sprachbedienung beschrieben.",
+        "why": "Für Creator und Video-Produktion ist das besonders interessant, weil sprachgesteuerte Bedienung den Workflow beim Schneiden, Navigieren und Prototypen-Testen vereinfachen könnte. Es ist außerdem ein klares Signal, dass Agenten-Interfaces näher an den Desktop rücken.",
+        "opportunity": "Eine Test- und Demo-Idee für einen Praxisvergleich mit bestehenden Creator-Workflows.",
+        "links": [
+          "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "https://openai.com/index/meet-skydive/"
+        ]
+      },
+      {
+        "title": "Google bringt einen neuen Gemini-Agenten an den Start",
+        "originalTitle": "Google’s new Gemini agent takes on Muse and Instinct",
+        "category": "KI-Tools",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "mehrere Quellen",
+        "source": "TechCrunch AI / Hacker News Frontpage",
+        "summary": "Google macht den neuen Gemini-Agenten in den USA, Kanada, Australien und Südkorea verfügbar. Die Meldung positioniert ihn als Konkurrenz zu Muse und Instinct.",
+        "why": "Das ist wichtig, weil sich der Wettbewerb bei KI-Agenten sichtbar zuspitzt und die Verfügbarkeit in mehreren Märkten auf eine schnelle Produktisierung hindeutet. Für Creator kann das relevant werden, wenn solche Agents Aufgaben wie Recherche, Planung oder Automatisierung übernehmen.",
+        "opportunity": "Den Agenten als Benchmark für künftige Creator-Automation im Auge behalten.",
+        "links": [
+          "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+          "https://gemini.google/overview/agent/"
+        ]
+      },
+      {
+        "title": "Apple verschiebt Siri Recap und Live Rewind mit dem neuesten Software-Update",
+        "originalTitle": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+        "category": "Plattformen",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Apple sagt, dass Siri Recap und Live Rewind nicht mit dem aktuellen Software-Update ausgeliefert werden. Das Unternehmen arbeite weiter an seinen Audio-Intelligence-Funktionen.",
+        "why": "Das ist relevant, weil Apple bei KI-gestützten Audio- und Assistenzfunktionen langsamer vorankommt als der Markt möglicherweise erwartet. Für Video- und Medien-Workflows bleiben diese Funktionen damit vorerst unklar.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+        ]
+      },
+      {
+        "title": "ClickHouse sammelt 500 Millionen Dollar bei 25 Milliarden Dollar Bewertung ein",
+        "originalTitle": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+        "category": "Business",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch",
+        "summary": "ClickHouse hat 500 Millionen Dollar eingesammelt und wird nun mit 25 Milliarden Dollar bewertet. Laut Meldung ist die Bewertung in etwa einem Jahr von 15 auf 25 Milliarden Dollar gestiegen.",
+        "why": "Das unterstreicht, wie stark Datenbanken für Agenten und KI-Backends gefragt sind. Für Produkt- und Tech-Videos ist das ein gutes Signal für die Infrastruktur-Ebene hinter den sichtbaren KI-Tools.",
+        "opportunity": "Als Teil eines Videos über die „unsichtbare“ KI-Infrastruktur aufnehmen.",
+        "links": [
+          "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/"
+        ]
+      },
+      {
+        "title": "Microsoft untersucht eine neue Störung bei Microsoft 365, inklusive Teams",
+        "originalTitle": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+        "category": "Infrastruktur",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "mehrere Quellen",
+        "source": "TechCrunch / Hacker News Frontpage",
+        "summary": "Microsoft arbeitet an einer Störung, die Microsoft-365-Dienste einschließlich Teams betrifft. Laut Meldung kommen die meisten Berichte aus Europa; genannt werden auch SharePoint und OneDrive.",
+        "why": "Für Creator, Teams und Produktionsfirmen ist das unmittelbar relevant, weil Kollaboration und Dateizugriff betroffen sein können. Solche Ausfälle zeigen, wie abhängig Arbeitsabläufe von zentralen SaaS-Plattformen sind.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+          "https://status.cloud.microsoft/#2026-12-14"
+        ]
+      },
+      {
+        "title": "Eine neue Welle KI-gestützter Angriffe trifft Dutzende US-Behörden-Websites",
+        "originalTitle": "A fresh wave of AI-led hacks hit dozens of US government websites",
+        "category": "Security",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch",
+        "summary": "Eine neu entdeckte Sicherheitslücke in Microsoft-Servern soll Hackern den Zugriff auf verwundbare Regierungsseiten erleichtern. Forscher sprechen von Hunderten exponierten Systemen.",
+        "why": "Das ist ein klares Security-Signal mit breiter Relevanz über Behörden hinaus, weil Microsoft-Infrastruktur vielfach in Unternehmen und Medienumgebungen steckt. Für Creator und Produktionen ist das ein Reminder, lokale und cloudbasierte Systeme aktuell zu halten.",
+        "opportunity": "Als Warnhinweis in einem Security-Update oder Short einbauen.",
+        "links": [
+          "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
+        ]
+      },
+      {
+        "title": "Disney+ will bald TikTok-Videos von Fans und Creators integrieren",
+        "originalTitle": "Disney+ will soon include TikTok videos from fans and creators",
+        "category": "Plattformen",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch",
+        "summary": "Disney+ plant, TikTok-Videos von Fans und Creators einzubinden. Der Start soll mit Fan-Videos zu „Avengers: Doomsday“ beginnen, außerdem werden ausgewählte Creator in das Creator Ambassador Program eingeladen.",
+        "why": "Für Creator ist das ein wichtiges Signal, weil eine große Unterhaltungsplattform Social-Content direkt in ihr Angebot zieht. Das könnte neue Reichweite, aber auch neue Gatekeeping- und Lizenzfragen auslösen.",
+        "opportunity": "Eine Story über die Verschmelzung von Streaming, Creator-Content und Fan-UGC ist naheliegend.",
+        "links": [
+          "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/"
+        ]
+      }
+    ],
+    "generatedAt": "2026-12-14T23:54:22.887Z",
+    "generatedAtBerlin": "15.12.2026, 00:54",
+    "mode": "ai",
+    "sourceCount": 32,
+    "highlights": [
+      "Perplexity sammelt Geld bei 35 Milliarden Dollar Bewertung ein, Nvidia ist beteiligt",
+      "OpenAI zeigt Skydive für schnelle, sprachgesteuerte Computerbedienung",
+      "Google bringt einen neuen Gemini-Agenten an den Start"
+    ],
+    "audioPath": "audio/briefing-2026-12-14.mp3",
+    "audioUrl": "audio/briefing-2026-12-14.mp3",
+    "audioGeneratedAt": "2026-12-14T23:54:59.342Z",
+    "audioVoice": "cedar",
+    "audioModel": "gpt-4o-mini-tts",
+    "audioScriptLength": 3900
+  },
+  {
     "date": "2026-12-13",
     "title": "KI, Plattformen und Infrastruktur: Die relevanten Signale vom 13. Dezember 2026",
     "summary": "Heute dominieren drei Themen: Apple bereitet offenbar neue Hardware-Impulse rund um das iPhone-Jubiläum vor, während sich die Diskussion bei KI stärker um Sicherheit, Kontrolle und gesellschaftliche Folgen dreht. Dazu kommen mehrere Infrastruktur- und Plattform-Signale, darunter ein Azure-Ausfall und ein Blick auf AI-gestützte Medien-Workflows.",
