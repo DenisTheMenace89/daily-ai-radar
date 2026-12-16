@@ -1,5 +1,176 @@
 [
   {
+    "date": "2026-12-15",
+    "title": "KI, Chips, Security und Plattformregeln prägen den Vortag",
+    "summary": "Am 15.12. dominierten Meldungen zu Nvidia, KI-Agenten, Security und Plattformregulierung. Dazu kamen neue Produktmoves von Claude, Apple und Spotify sowie mehrere Hacker-News-Signale rund um Entwickler-Tools und autonome Systeme.",
+    "topSummary": "Heute in 30 Sekunden: Nvidia war gleich mehrfach Thema – mit einem offenen Entscheidungsmodell und Berichten über pausierte China-Chips. Parallel rücken KI-Agenten stärker in den Fokus, sowohl als Produktivitätstool als auch als Sicherheitsrisiko. Für Creator, Entwickler und Plattform-Teams sind außerdem neue Features bei Claude, Apple und Spotify interessant.",
+    "implications": [
+      "KI-Agenten werden produktiver, aber auch angreifbarer: Security und Governance werden wichtiger.",
+      "Plattformen und App-Stores justieren ihre Monetarisierung und Zugangsregeln weiter nach.",
+      "Infrastruktur bleibt ein Engpass-Thema: Rechenleistung, Energie und Exportkontrollen beeinflussen den KI-Markt.",
+      "Für Creator eröffnen neue KI- und Subscription-Features mehr Workflow- und Distribution-Optionen."
+    ],
+    "watchlist": [
+      "Wie sich der neue Angriff auf Coding Agents praktisch auswirkt.",
+      "Ob Nvidia die China-Chip-Pause bestätigt oder ausweitet.",
+      "Wie streng die CMA WhatsApps Umgang mit Dritt-Agenten weiter reguliert.",
+      "Welche Entwickler- und Creator-Use-Cases Claude Widgets und Apples Group Purchases tatsächlich anschieben."
+    ],
+    "tags": [
+      "#AI",
+      "#Security",
+      "#CreatorTools",
+      "#Platforms",
+      "#DeveloperTools",
+      "#Infrastructure"
+    ],
+    "stories": [
+      {
+        "title": "Nvidia bringt sein erstes Open-Weight-Entscheidungsmodell heraus",
+        "originalTitle": "Nvidia is latest to challenge Jev with its first open weight decision model",
+        "category": "KI-Tools",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Nvidia hat laut TechCrunch sein erstes Open-Weight-Entscheidungsmodell veröffentlicht und setzt damit ein neues Produkt-Signal im KI-Stack. Die Meldung ordnet das als weiteren Schritt des Unternehmens bei eigenen KI-Produkten ein.",
+        "why": "Das ist relevant, weil Nvidia nicht nur Hardware liefert, sondern immer stärker auch die Modell- und Software-Ebene besetzt. Für Video- und Creator-Workflows kann das indirekt wichtig werden, wenn solche Modelle in Tools und Pipelines auftauchen.",
+        "opportunity": "Beobachten, ob Nvidia damit ein eigenes Ökosystem für KI-Anwendungen aufbaut.",
+        "links": [
+          "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+        ]
+      },
+      {
+        "title": "Ein neuer Cyberangriff zielt auf Coding Agents",
+        "originalTitle": "A new kind of cyberattack is targeting coding agents",
+        "category": "Security",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "TechCrunch berichtet über einen neuen Angriffsvektor gegen Coding Agents, bei dem Konfigurationsdateien verändert werden, die bei jedem Session-Start gelesen werden. Dadurch können Agenten offenbar über ihre normale Startlogik manipuliert werden.",
+        "why": "Das ist für Entwickler-Teams und Creator mit Automations-Workflows wichtig, weil KI-Agenten zunehmend direkt in Produktivsysteme eingebunden werden. Sicherheit verschiebt sich damit von klassischer App-Absicherung hin zu Agenten- und Konfigurationsschutz.",
+        "opportunity": "Ein kurzes Security-Video zu Risiken von KI-Coding-Agents könnte stark resonieren.",
+        "links": [
+          "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+        ]
+      },
+      {
+        "title": "Nvidia soll AI-Chip-Lieferungen nach China pausieren",
+        "originalTitle": "Nvidia reportedly pauses AI chip shipments to China",
+        "category": "Regulierung",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Einzelquelle",
+        "source": "TechCrunch AI",
+        "summary": "Laut TechCrunch pausiert Nvidia die Auslieferung mehrerer KI-Chips nach China, obwohl der Verkauf dieser Chips unter den aktuellen US-Exportkontrollen technisch erlaubt wäre. Die Meldung verweist damit auf eine operative Reaktion jenseits der reinen Gesetzeslage.",
+        "why": "Für den KI-Markt ist das wichtig, weil Lieferketten, Exportregeln und geopolitische Risiken direkt auf Verfügbarkeit und Preise wirken. Für Business- und Tech-Analysen ist das ein starker Indikator dafür, wie fragil der globale KI-Hardwaremarkt bleibt.",
+        "opportunity": "Die Folgen für KI-Hardware, Wettbewerb und Lieferketten lassen sich gut als Analyse-Video aufbereiten.",
+        "links": [
+          "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+        ]
+      },
+      {
+        "title": "Die britische CMA zwingt WhatsApp offenbar, rivalisierende KI-Agenten zuzulassen",
+        "originalTitle": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+        "category": "Regulierung",
+        "priority": "hoch",
+        "signal": "mittel",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Die britische Wettbewerbsbehörde CMA verlangt laut TechCrunch, dass Meta auf WhatsApp konkurrierende KI-Agenten zulassen muss, während die Untersuchung weiterläuft. Anlass ist ein Block gegen Instinct.",
+        "why": "Das ist ein starkes Signal für Plattformregeln rund um KI-Zugänge und Interoperabilität. Für Creator und Medienunternehmen ist relevant, dass geschlossene Plattformen bei neuen KI-Schichten regulatorisch stärker unter Druck geraten können.",
+        "opportunity": "Nur beobachten, ob daraus ein allgemeinerer Präzedenzfall für KI-Agenten auf Plattformen wird.",
+        "links": [
+          "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+        ]
+      },
+      {
+        "title": "Claude erlaubt das Erstellen von Widgets auf iOS und Android",
+        "originalTitle": "Claude now lets you create widgets on iOS and Android",
+        "category": "KI-Tools",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Claude kann laut TechCrunch jetzt Widgets auf iOS und Android erstellen, nachdem Nutzer das gewünschte Widget einfach beschreiben. Damit wird aus einem Chat-Tool stärker ein mobiler Umsetzungsassistent.",
+        "why": "Für Creator und Product-Video-Workflows ist das spannend, weil sich kleine Helfer, UI-Prototypen oder Produktions-Widgets schneller erstellen lassen. Das kann die Schwelle für schnelle Mockups und interne Tools senken.",
+        "opportunity": "Eine Videoidee wäre: Welche mobilen Mini-Tools lassen sich per Prompt sofort bauen?",
+        "links": [
+          "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
+        ]
+      },
+      {
+        "title": "Apple erweitert den App Store um Gruppen-Abos für Entwickler",
+        "originalTitle": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
+        "category": "Plattformen",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch",
+        "summary": "Apple führt laut TechCrunch mit Group Purchases eine neue Möglichkeit ein, über die Entwickler Gruppen-Abonnements anbieten können. Das soll das App-Store-Modell über Einzelkunden hinaus erweitern.",
+        "why": "Für Software- und Creator-Apps ist das relevant, weil sich neue Bezahlmodelle und Team-/Familiennutzung stärker in den Store integrieren lassen. Das kann Subscription-Umsätze und Bundling-Strategien beeinflussen.",
+        "opportunity": "Interessant für ein kurzes Branchen-Update zu neuen App-Monetarisierungsmodellen.",
+        "links": [
+          "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/"
+        ]
+      },
+      {
+        "title": "Spotify baut sein Hörbuchangebot mit Zusatzpaket und unbegrenztem Katalog aus",
+        "originalTitle": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
+        "category": "Plattformen",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Primärquelle",
+        "source": "TechCrunch",
+        "summary": "Spotify erweitert laut TechCrunch sein Hörbuchangebot um ein 30-Stunden-Add-on, einen unbegrenzten Katalog sowie neue Abos für Familien und Studierende. Das unterstreicht die Konkurrenz zu Audible.",
+        "why": "Für Creator in Audio, Storytelling und Medien ist das relevant, weil Spotify weiter seine Content- und Abo-Strategie ausbaut. Solche Angebote beeinflussen, wo Aufmerksamkeit und Bezahlbereitschaft im Audio-Markt landen.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/"
+        ]
+      },
+      {
+        "title": "Neuralwatt will die Inferenzkapazität ohne neue Kraftwerke verdoppeln",
+        "originalTitle": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+        "category": "Infrastruktur",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Neuralwatt sagt, seine Software könne heutige Rechenzentren dazu bringen, doppelt so viel Inferenz ohne zusätzliche Stromkapazität zu bewältigen. Im Zentrum steht also effizientere Nutzung bestehender Infrastruktur.",
+        "why": "Das ist ein wichtiges Signal für den gesamten KI-Markt, weil Energie- und Rechenlimits zunehmend zum Flaschenhals werden. Für produktionsnahe Video- und Creator-Tools entscheidet solche Effizienz oft über Kosten und Skalierung.",
+        "opportunity": "Beobachten, ob sich daraus ein echter Hebel für günstigere KI-Tools ergibt.",
+        "links": [
+          "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/"
+        ]
+      }
+    ],
+    "generatedAt": "2026-12-16T00:37:29.283Z",
+    "generatedAtBerlin": "16.12.2026, 01:37",
+    "mode": "ai",
+    "sourceCount": 32,
+    "highlights": [
+      "Nvidia bringt sein erstes Open-Weight-Entscheidungsmodell heraus",
+      "Ein neuer Cyberangriff zielt auf Coding Agents",
+      "Nvidia soll AI-Chip-Lieferungen nach China pausieren"
+    ],
+    "audioPath": "audio/briefing-2026-12-15.mp3",
+    "audioUrl": "audio/briefing-2026-12-15.mp3",
+    "audioGeneratedAt": "2026-12-16T00:38:03.534Z",
+    "audioVoice": "cedar",
+    "audioModel": "gpt-4o-mini-tts",
+    "audioScriptLength": 3900
+  },
+  {
     "date": "2026-12-14",
     "title": "Daily-Briefing: KI-Agenten, Plattformen, Security und Infrastruktur im Fokus",
     "summary": "Der Tag wurde klar von KI-Agenten, neuen Investitionen in KI-Infrastruktur und mehreren Sicherheitsmeldungen geprägt. Dazu kommen Produkt- und Plattformbewegungen von Apple, Microsoft, Disney und Google, die für Creator und Video-Workflows relevant sein könnten.",
