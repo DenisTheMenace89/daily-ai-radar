@@ -1,5 +1,176 @@
 [
   {
+    "date": "2026-12-16",
+    "title": "KI, Cybersecurity und Creator-Tools: das Wichtigste vom 16.12.2026",
+    "summary": "Google stellt mit Titanium ein eigenes Frontier-Cybermodell vor, während gleichzeitig Security-Themen wie Redis und PHP auf Hacker News stark diskutiert werden. Dazu kommen Produkt- und Plattform-Updates von Adobe, Meta und Google sowie frische Signale zu Regulierung und AI-Safety.",
+    "topSummary": "Heute dominieren drei Themen: KI wird immer stärker in Cybersecurity und Plattformen eingebaut, gleichzeitig wächst der Druck durch Regulierung und Sicherheitsvorfälle. Für Creator und Medien-Workflows sind vor allem Adobes neue KI-Schalter, Metas Glasses-Update und neue KI-Features in Google Search und auf Amazon-Geräten relevant.",
+    "implications": [
+      "KI wird nicht mehr nur als Kreativ-Tool, sondern auch als Sicherheits- und Abwehrtechnik positioniert.",
+      "Plattformen reagieren auf Nutzerkritik und Regulierung mit mehr Kontrollmöglichkeiten für KI-Features.",
+      "Für Creator-Workflows werden Kamera-, Foto- und Assistenzprodukte weiter stärker mit KI verzahnt.",
+      "Sicherheitsvorfälle und die Debatte um Agentensicherheit bleiben ein zentrales Business-Thema."
+    ],
+    "watchlist": [
+      "Wie sich Googles Titanium in der Praxis gegen reale Angriffe bewährt.",
+      "Ob weitere Plattformen nach Adobe ähnliche Opt-out-Optionen für generative KI anbieten.",
+      "Wie streng Staaten und Gerichte frontier AI künftig über bestehende Gesetze regulieren.",
+      "Ob die Sicherheitsvorfälle bei Redis und die PHP-Sicherheitsrelease-Welle Folgewirkungen in der Dev-Szene haben."
+    ],
+    "tags": [
+      "#AI",
+      "#Security",
+      "#CreatorTools",
+      "#Plattformen",
+      "#Regulierung",
+      "#DeveloperTools"
+    ],
+    "stories": [
+      {
+        "title": "Google startet Titanium, sein erstes dediziertes Frontier-Cybermodell",
+        "originalTitle": "Google launches Titanium, its first dedicated frontier cyber model",
+        "category": "Security",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Google hat Titanium vorgestellt, sein erstes dediziertes Frontier-Cybermodell. Laut Google wurde es bereits eingesetzt, um Forschern bei der Entdeckung von Zero-Day-Schwachstellen in kritischen Systemen zu helfen.",
+        "why": "Das zeigt, dass KI-Modelle nicht nur Inhalte erzeugen, sondern auch aktiv in Cyberabwehr und Schwachstellenanalyse eingesetzt werden. Für Tech- und Security-Formate ist das ein starkes Signal, wie schnell KI in kritische Infrastruktur vordringt.",
+        "opportunity": "Als Video über den Wandel von generativer KI zu Sicherheits-KI aufbereiten.",
+        "links": [
+          "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+        ]
+      },
+      {
+        "title": "Staatsanwälte wollen Frontier AI ohne neue Gesetze bremsen",
+        "originalTitle": "State AGs say they don’t need new laws to rein in frontier AI",
+        "category": "Regulierung",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Vier US-Generalanwälte setzen bei potenziell gefährlicher Frontier-AI-Entwicklung auf bestehende Gesetze wie Fahrlässigkeit und öffentliche Belästigung. Sie wollen nicht auf neue Sicherheitsgesetze warten.",
+        "why": "Das ist relevant für die gesamte AI-Branche, weil Regulierung offenbar auch ohne neue Spezialgesetze verschärft werden kann. Für Medien- und Creator-Themen ist wichtig, dass der rechtliche Druck auf KI-Anbieter weiter steigt.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+        ]
+      },
+      {
+        "title": "Adobe lässt Photoshop- und Lightroom-Nutzer generative KI abschalten",
+        "originalTitle": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+        "category": "Creator",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Adobe führt eine Einstellung ein, mit der Nutzer Funktionen wie Generative Fill abschalten können. Auslöser sind Beschwerden von Fotografen über KI-Editing und Sorgen um die Authentizität von Bildern.",
+        "why": "Für Creator ist das direkt relevant, weil sich damit die Frage nach Kontrolle, Authentizität und Workflow in Bildbearbeitungstools verschiebt. Das ist auch ein gutes Signal für alle, die mit KI-gestützten Produktvideos und visuellen Assets arbeiten.",
+        "opportunity": "Eine Creator-Story über Vertrauen, Authentizität und KI-Schalter in Profi-Tools machen.",
+        "links": [
+          "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+        ]
+      },
+      {
+        "title": "Meta bringt Muse auf die US-Version der Meta AI Glasses",
+        "originalTitle": "Muse arrives on Meta AI glasses in the US",
+        "category": "Hardware",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Die Aktualisierung bringt Muse auf Meta AI Glasses in den USA und erlaubt Zugriff auf verbundene Apps und Dienste, geräteübergreifende Konversationen sowie ein eigenes Wake Word.",
+        "why": "Das ist interessant für die Entwicklung von Always-on-Assistenten in Wearables und damit für neue Medien- und Video-Workflows. Für Creator sind solche Geräte potenziell spannend als Capture- und Assistenz-Hardware.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+        ]
+      },
+      {
+        "title": "Google erlaubt Schulen, die KI in der Suche nach FTC-Vergleich abzuschalten",
+        "originalTitle": "Google will let schools switch off AI in Search after $1B FTC settlement",
+        "category": "Regulierung",
+        "priority": "hoch",
+        "signal": "mittel",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Google will Schulen eine Option geben, die KI-Funktionen in Search zu deaktivieren. Das folgt auf einen 1-Milliarden-Dollar-FTC-Vergleich und widerspricht früheren Aussagen, Search und KI seien dafür zu eng verbunden.",
+        "why": "Das zeigt, dass Plattformen KI-Funktionen zunehmend granular abschaltbar machen müssen, wenn Regulierung oder institutionelle Kunden das verlangen. Für Medien-, Bildungs- und Creator-Kontexte ist das ein wichtiges Muster für Produktgestaltung unter Druck.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+        ]
+      },
+      {
+        "title": "Cyera sammelt 1 Milliarde Dollar für Agenten-Sicherheit ein",
+        "originalTitle": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+        "category": "Business",
+        "priority": "mittel",
+        "signal": "hoch",
+        "relevance": "mittel",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Cyera hat 1 Milliarde Dollar eingesammelt und wird nun mit 20 Milliarden Dollar bewertet. Das Unternehmen verkauft eine Plattform, mit der Firmen das Verhalten von Agenten überwachen und freigeben können.",
+        "why": "Agentensicherheit wird damit klar zu einem großen Markt, nicht nur zu einem Nischenthema. Für Unternehmen, die KI in Workflows, Content-Produktion oder Support einbauen, ist das ein wichtiger Hinweis auf steigenden Kontrollbedarf.",
+        "opportunity": "Als Markttrend zu Agenten-Safety und Governance einordnen.",
+        "links": [
+          "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+        ]
+      },
+      {
+        "title": "Cognition kauft Zellic und baut Cybersecurity mit der zweiten Übernahme in zwei Monaten aus",
+        "originalTitle": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+        "category": "Business",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Cognition, der Hersteller des KI-Coding-Agenten Devin, hat Zellic übernommen. Es ist die zweite Cyber-Übernahme des Unternehmens innerhalb von zwei Monaten.",
+        "why": "Das signalisiert, dass AI-Coding-Anbieter ihr Produktprofil in Richtung Security erweitern. Für Developer-Tools ist das ein Hinweis, dass Codieragenten künftig stärker mit Sicherheits- und Prüf-Features konkurrieren.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
+        ]
+      },
+      {
+        "title": "Adobe-ähnlicher Gegenpol: Amazon Echo Show 16 wird zum KI-gestützten Familienorganizer",
+        "originalTitle": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
+        "category": "Hardware",
+        "priority": "niedrig",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Primärquelle",
+        "source": "TechCrunch",
+        "summary": "Der Echo Show 16 ist jetzt erhältlich und kombiniert gemeinsame Kalender, Aufgaben, konversationelle KI, Smart-Home-Steuerung und Streaming. Der Preis liegt bei 499,99 Dollar.",
+        "why": "Das ist ein typisches Beispiel dafür, wie Consumer-Hardware stärker als Assistenzzentrale positioniert wird. Für Creator-Haushalte oder Home-Office-Setups kann das als Produktkategorie interessant sein.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/"
+        ]
+      }
+    ],
+    "generatedAt": "2026-12-17T11:10:13.747Z",
+    "generatedAtBerlin": "17.12.2026, 12:10",
+    "mode": "ai",
+    "sourceCount": 32,
+    "highlights": [
+      "Google startet Titanium, sein erstes dediziertes Frontier-Cybermodell",
+      "Staatsanwälte wollen Frontier AI ohne neue Gesetze bremsen",
+      "Adobe lässt Photoshop- und Lightroom-Nutzer generative KI abschalten"
+    ],
+    "audioPath": "audio/briefing-2026-12-16.mp3",
+    "audioUrl": "audio/briefing-2026-12-16.mp3",
+    "audioGeneratedAt": "2026-12-17T11:10:46.715Z",
+    "audioVoice": "cedar",
+    "audioModel": "gpt-4o-mini-tts",
+    "audioScriptLength": 3900
+  },
+  {
     "date": "2026-12-15",
     "title": "KI, Chips, Security und Plattformregeln prägen den Vortag",
     "summary": "Am 15.12. dominierten Meldungen zu Nvidia, KI-Agenten, Security und Plattformregulierung. Dazu kamen neue Produktmoves von Claude, Apple und Spotify sowie mehrere Hacker-News-Signale rund um Entwickler-Tools und autonome Systeme.",
