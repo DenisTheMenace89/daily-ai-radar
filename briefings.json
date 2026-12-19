@@ -1,5 +1,177 @@
 [
   {
+    "date": "2026-12-18",
+    "title": "KI wird gleichzeitig persönlicher, regulierter und produktiver",
+    "summary": "Am 18.12. dominieren drei Linien: OpenAI bringt Live-Video in ChatGPT, Google/YouTube-ähnliche KI-Overlays geraten stärker unter Kritik, und Regulierer schauen genauer auf Übernahmen und KI-Deals. Dazu kommen Signale aus Security, Infrastruktur und Entwickler-Tools, die zeigen, dass KI-Produkte im Alltag und im Enterprise-Stack weiter reifen.",
+    "topSummary": "Heute in 30 Sekunden: KI-Tools werden deutlich multimodaler, vor allem durch Live-Video in ChatGPT und neue UI-/Workflow-Ansätze. Gleichzeitig steigt der Druck auf Plattformen und Deals: KI in Suche wird kritisiert, und FTC/DOJ wollen mehr Kontrolle bei Reverse Acquihires. Für Creator und Produkt-Teams heißt das: mehr neue Formate, aber auch mehr Reibung bei Trust, Security und Regulierung.",
+    "implications": [
+      "Live-Video und Intelligent UI machen Chatbots näher an echte Assistenz-Workflows für Creator, Support und Produktion.",
+      "Die Debatte um KI in der Suche zeigt: Nutzer wollen mehr Kontrolle über AI-Overlays und Zusammenfassungen.",
+      "Regulierer und Marktbeobachter schauen stärker auf Talent- und Technologie-Deals im KI-Sektor.",
+      "Security-Vorfälle in kritischer Software bleiben ein direktes Business-Risiko, nicht nur ein IT-Thema."
+    ],
+    "watchlist": [
+      "Ob OpenAIs Live-Video-Funktionen schnell in weitere Produkte und APIs wandern.",
+      "Ob Googles Such-KI und ähnliche Features mehr Opt-out-Optionen bekommen.",
+      "Wie stark FTC/DOJ Reverse-Acquihires tatsächlich ausbremsen.",
+      "Ob weitere Ausfälle bei Anbieter-Software wie AdvancedMD folgen oder der Vorfall eingegrenzt wird."
+    ],
+    "tags": [
+      "#CreatorAI",
+      "#OpenAI",
+      "#Security",
+      "#Regulierung",
+      "#DeveloperTools",
+      "#Plattformen"
+    ],
+    "stories": [
+      {
+        "title": "OpenAI bringt Live-Video in ChatGPT",
+        "originalTitle": "Introducing GPT-Live-1.2 with full-duplex video",
+        "category": "KI-Tools",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "OpenAI News / TechCrunch AI",
+        "summary": "OpenAI hat GPT-Live-1.2 vorgestellt, das Full-Duplex-Video in ChatGPT und in die OpenAI API bringt. Nutzer können damit teilen, was sie sehen, während das System gleichzeitig zuhört und in Echtzeit antwortet.",
+        "why": "Das ist ein klarer Schritt in Richtung echter multimodaler Assistenz und relevant für Video-Workflows, Produktdemos und Remote-Support. Für Creator kann das neue Formate für Live-Feedback, On-Set-Assistenz oder visuelle Erklärungen ermöglichen.",
+        "opportunity": "Eine Demo-Idee: zeigen, wie Live-Video-Chat bei Produktaufnahmen, Kamerasetups oder Requisiten-Checks hilft.",
+        "links": [
+          "https://openai.com/index/introducing-gpt-live-1-2",
+          "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+        ]
+      },
+      {
+        "title": "OpenAI beschreibt, wie es die Intelligent UI in ChatGPT gebaut hat",
+        "originalTitle": "How we built Intelligent UI in ChatGPT",
+        "category": "Developer",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "OpenAI News",
+        "summary": "OpenAI erklärt, dass die Intelligent UI in ChatGPT auf einem neuen Response-Format, einem serverseitigen Compiler, einem Client-Runtime-Modell und plattformeigenen Renderer-Komponenten basiert. Das ist eher ein Architektur- als ein Produkt-Hype-Update.",
+        "why": "Für Entwickler und Tool-Bauer ist wichtig, wie Chat-Interfaces zunehmend zu App-Frameworks werden. Das betrifft auch Creator-Tools, wenn KI-Interfaces komplexere Workflows, Layouts und interaktive Bausteine übernehmen.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://openai.com/index/how-we-built-intelligent-ui"
+        ]
+      },
+      {
+        "title": "EFF fordert, dass Google KI in der Suche abschaltbar macht, und veröffentlicht eine KI-Entfernungs-Erweiterung",
+        "originalTitle": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+        "category": "Regulierung",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Die EFF fordert Google auf, KI-Funktionen in der Suche für alle abschaltbar zu machen. Gleichzeitig hat die Organisation eine kostenlose Browser-Erweiterung veröffentlicht, die KI-generierte Zusammenfassungen aus Google und Bing entfernt.",
+        "why": "Das trifft direkt die Frage, wie sichtbar und kontrollierbar KI-Overlays auf großen Plattformen sein sollen. Für Creator und Medienmacher ist das relevant, weil Suchergebnisse, Zusammenfassungen und Sichtbarkeit von Inhalten zunehmend von KI-Schichten geprägt werden.",
+        "opportunity": "Ein Video über die Frage, ob Nutzer KI-Zusammenfassungen in Suche überhaupt wollen.",
+        "links": [
+          "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+        ]
+      },
+      {
+        "title": "FTC und DOJ sagen, dass Reverse-Acquihires eine kartellrechtliche Prüfung brauchen",
+        "originalTitle": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+        "category": "Regulierung",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "The Verge AI",
+        "summary": "FTC und DOJ haben eine gemeinsame Policy-Position zu sogenannten Reverse Acquihires veröffentlicht. Solche Deals, bei denen ein Unternehmen sowohl Talent als auch Technologie eines anderen übernimmt, sollen weiterhin gemeldet und kartellrechtlich geprüft werden.",
+        "why": "Das ist besonders relevant für den KI-Markt, in dem Talente, Modelle und Infrastruktur oft über Deals verschoben werden. Für Startups und Investoren steigt damit die Unsicherheit bei schnellen Exit- oder Übernahmestrategien.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+        ]
+      },
+      {
+        "title": "AdvancedMD nimmt Healthcare-Software wegen eines Sicherheitsvorfalls offline",
+        "originalTitle": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+        "category": "Security",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "mittel",
+        "trust": "Primärquelle",
+        "source": "TechCrunch",
+        "summary": "AdvancedMD hat seine Healthcare-Software offline genommen, die von 65.000 Anbietern genutzt wird. Der Ausfall dauert bereits den zweiten Tag und beeinträchtigt Patientendaten, E-Rezepte, Telemedizin, Terminplanung und Abrechnung.",
+        "why": "Der Vorfall zeigt, wie schnell Software-Sicherheit zu einem direkten Betriebs- und Vertriebsproblem wird. Gerade bei geschäftskritischen Plattformen ist die Ausfallsicherheit ein zentrales Vertrauenssignal.",
+        "opportunity": "Ein kurzer Explainer zu den Folgen von Sicherheitsvorfällen in SaaS-Workflows.",
+        "links": [
+          "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
+        ]
+      },
+      {
+        "title": "Anthropic will KI-Entwicklung bremsen, während Wall Street auf Beschleunigung setzt",
+        "originalTitle": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+        "category": "Business",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Einzelquelle",
+        "source": "TechCrunch AI",
+        "summary": "Anthropic steht laut TechCrunch im Spannungsfeld zwischen dem Wunsch nach gebremster Entwicklung und den Erwartungen der Finanzmärkte. Parallel dazu werden Trillionen-Umsätze projiziert, obwohl Safety-Researcher und Gesetzgeber auf Einschränkungen drängen.",
+        "why": "Die Story zeigt den Kernkonflikt der Branche: Safety, Tempo und Kapitalmärkte ziehen in unterschiedliche Richtungen. Das ist wichtig, weil diese Spannung künftig Produktzyklen, Governance und öffentliche Wahrnehmung prägen dürfte.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+        ]
+      },
+      {
+        "title": "OpenAI zeigt, wie Unternehmen ChatGPT und Codex produktiv einsetzen",
+        "originalTitle": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+        "category": "Business",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Primärquelle",
+        "source": "OpenAI News",
+        "summary": "OpenAI stellt einen Business-Fall von Abundance Wealth Counselors vor. Das Unternehmen nutzt KI, um Papierarbeit zu automatisieren, eigene Tools zu bauen und Probleme früh zu erkennen.",
+        "why": "Solche Praxisbeispiele sind für Creator- und Produktionsbetriebe interessant, weil sie zeigen, wie KI in administrative und operative Routinen eingebaut wird. Das ist oft der realistischere Nutzen als große Modell-Demos.",
+        "opportunity": "Eine Videoidee über konkrete KI-Workflows im kleinen Team.",
+        "links": [
+          "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+        ]
+      },
+      {
+        "title": "OpenAI berichtet, dass Etched-Inferenz deutlich schneller wurde",
+        "originalTitle": "From better models to faster inference with Etched",
+        "category": "Infrastruktur",
+        "priority": "niedrig",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Primärquelle",
+        "source": "OpenAI News",
+        "summary": "OpenAI berichtet, dass Modelle auf Etched-Chips schneller inferieren und ein Kimi-K3-Kernel in 28 Stunden auf 97% des geschätzten Leistungslimits gebracht wurde. Der Fokus liegt klar auf Effizienz und Hardware-Optimierung.",
+        "why": "Für den KI-Stack ist das wichtig, weil Inferenzkosten und Laufzeit zu den zentralen Engpässen gehören. Das betrifft indirekt auch Creator-Tools, sobald Echtzeit-Funktionen günstiger und skalierbarer werden.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://openai.com/index/faster-inference-with-etched"
+        ]
+      }
+    ],
+    "generatedAt": "2026-12-19T10:14:35.497Z",
+    "generatedAtBerlin": "19.12.2026, 11:14",
+    "mode": "ai",
+    "sourceCount": 32,
+    "highlights": [
+      "OpenAI bringt Live-Video in ChatGPT",
+      "EFF fordert, dass Google KI in der Suche abschaltbar macht, und veröffentlicht eine KI-Entfernungs-Erweiterung",
+      "FTC und DOJ sagen, dass Reverse-Acquihires eine kartellrechtliche Prüfung brauchen"
+    ],
+    "audioPath": "audio/briefing-2026-12-18.mp3",
+    "audioUrl": "audio/briefing-2026-12-18.mp3",
+    "audioGeneratedAt": "2026-12-19T10:15:11.016Z",
+    "audioVoice": "cedar",
+    "audioModel": "gpt-4o-mini-tts",
+    "audioScriptLength": 3900
+  },
+  {
     "date": "2026-12-17",
     "title": "Daily Briefing: KI-Sicherheit, neue Modelle und mehr Druck auf Chip-Lieferketten",
     "summary": "Der Vortag war geprägt von drei klaren Linien: neue KI-Produktfeatures bei Claude, Lovable, Mistral und Meta; deutlich mehr Fokus auf KI-Sicherheit und Haftung; sowie politischer Druck rund um Nvidia und Chip-Schmuggel. Dazu kamen mehrere relevante Creator- und App-Tools rund um Video, Musik und mobile Entwicklung.",
