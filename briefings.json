@@ -1,5 +1,144 @@
 [
   {
+    "date": "2026-12-20",
+    "title": "KI, Medienrechte und Chip-Politik prägen den Tag",
+    "summary": "Am 20.12. dominierten Nachrichten über KI-Grenzen in Film und Medien, politische Eingriffe bei Chips und neue Signale aus der KI-Forschung. Dazu kamen Security- und Plattform-Themen aus Hacker News sowie ein auffälliger OpenAI-Forschungsclaim, der erst noch verifiziert werden muss.",
+    "topSummary": "Heute in 30 Sekunden: KI bleibt nicht nur ein Produkt-, sondern immer stärker ein Kultur-, Politik- und Regulierungs-Thema. Während Künstler und Filmemacher öffentlich über Guardrails sprechen, verschärfen die USA die Chip-Exportkontrollen und OpenAI meldet einen neuen mathematischen Durchbruch. Für Creator und Tech-Teams heißt das: Die Debatte um KI-Nutzung, Infrastruktur und Vertrauen wird 2026 weiter enger.",
+    "implications": [
+      "KI wird zunehmend über Rechte, Verantwortung und kulturelle Akzeptanz verhandelt – nicht nur über Features.",
+      "Chip-Exportkontrollen können Lieferketten, AI-Infrastruktur und Hardware-Strategien direkt beeinflussen.",
+      "Security- und Datenschutzsignale rund um Gemini zeigen, wie sensibel KI-Produkte im Alltag genutzt werden.",
+      "Für Creator wird „AI-free“ oder „AI-guardrailed“ zunehmend selbst zu einer inhaltlichen Positionierung."
+    ],
+    "watchlist": [
+      "Ob das US-Repräsentantenhaus den Chip-Gesetzentwurf am Montag aufgreift.",
+      "Ob OpenAIs Mathematik-Claim unabhängig bestätigt wird.",
+      "Wie sich die Reaktionen auf Timothée Chalamets SNL-Appell und Denis Villeneuves Aussage in der Branche niederschlagen.",
+      "Ob die Gemini-Chat-Titel-Analyse weitere Plattform- oder Privacy-Fragen auslöst."
+    ],
+    "tags": [
+      "#KI",
+      "#Regulierung",
+      "#Security",
+      "#Creator",
+      "#Hardware",
+      "#AIResearch"
+    ],
+    "stories": [
+      {
+        "title": "Denis Villeneuve sagt, dass in „Dune“ keine KI verwendet wurde",
+        "originalTitle": "‘Dune’ director says ‘there’s no AI in the film’",
+        "category": "Creator",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Der Regisseur von „Dune“ betont, dass im Film keine KI eingesetzt wurde. In dem Zusammenhang sagt er auch, dass es ein Problem wäre, wenn KI menschliche Kreativität ersetzt.",
+        "why": "Das ist für Film, Video und Creator-Arbeit relevant, weil es die Debatte um Authentizität, Produktionsethik und den Einsatz von KI im kreativen Prozess direkt anspricht. Gerade im deutschen Medien- und Werbekontext ist das ein klares Statement mit Signalwirkung.",
+        "opportunity": "Eine Videoidee wäre ein kurzer Kommentar zu „AI-free Production“ als Marken- und Qualitätsmerkmal.",
+        "links": [
+          "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
+        ]
+      },
+      {
+        "title": "Der US-Senat verabschiedet neue Exportkontrollen für Chips",
+        "originalTitle": "US Senate passes new chip export controls",
+        "category": "Regulierung",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Der US-Senat hat neue Exportkontrollen für Chips verabschiedet. Laut Quelle könnte das Repräsentantenhaus den Entwurf am Montag aufgreifen.",
+        "why": "Chip-Exportregeln betreffen direkt die Verfügbarkeit von KI-Hardware, Rechenzentrumsplanung und internationale Tech-Lieferketten. Für AI- und Hardware-Entwicklung ist das ein strategischer Hebel.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+        ]
+      },
+      {
+        "title": "Timothée Chalamet fordert bei SNL Leitplanken für KI",
+        "originalTitle": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+        "category": "Creator",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Timothée Chalamet beendete seine vierte Moderation von „Saturday Night Live“ mit einem Appell an die KI-Branche und einem F-Bomb-Moment. Die Meldung ordnet das als öffentliche Forderung nach KI-Leitplanken ein.",
+        "why": "Prominente Stimmen prägen die öffentliche Wahrnehmung von KI und können Debatten in Medien, Werbung und Unterhaltung beschleunigen. Für Creator ist interessant, wie sich gesellschaftlicher Druck auf KI-Nutzung in der Kultur ausdrückt.",
+        "opportunity": "Ein kurzes Social-Video könnte die Frage aufgreifen, wie Prominente die KI-Debatte beeinflussen.",
+        "links": [
+          "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+        ]
+      },
+      {
+        "title": "OpenAI sagt, es habe ein weiteres Millennium-Problem der Mathematik gelöst",
+        "originalTitle": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+        "category": "Forschung",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Einzelquelle",
+        "source": "The Verge AI",
+        "summary": "OpenAI behauptet, eines der bekanntesten offenen Probleme der Mathematik gelöst zu haben. Laut Quelle wäre das – falls bestätigt – ein weiterer großer Durchbruch in der KI-Forschung.",
+        "why": "Ein solcher Claim hätte große Auswirkungen auf die Wahrnehmung von KI-Fortschritt, insbesondere wenn er verifiziert wird. Für Tech- und Creator-Kommunikation ist das ein starker Aufhänger, aber noch klar als vorläufig zu behandeln.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+        ]
+      },
+      {
+        "title": "Ein Hacker-News-Post zeigt ein Live-Feed von Gemini-Chat-Titeln",
+        "originalTitle": "I got a live feed of everyone's Gemini chat titles",
+        "category": "Security",
+        "priority": "mittel",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Community-Signal",
+        "source": "Hacker News Frontpage",
+        "summary": "Ein vielbeachteter Hacker-News-Beitrag berichtet über einen Live-Feed mit Gemini-Chat-Titeln. Der Post erhielt sehr viele Punkte und Kommentare und zieht damit breite Aufmerksamkeit auf sich.",
+        "why": "Das ist relevant für Datenschutz, Plattform-Vertrauen und den Umgang mit KI-Assistenzdaten. Für Creator und Teams, die KI-Tools täglich nutzen, ist die Frage nach Sichtbarkeit und Privatsphäre besonders wichtig.",
+        "opportunity": "Eine Videoidee wäre ein kurzer Datenschutz-Check für KI-Chattools im Alltag.",
+        "links": [
+          "https://paul.koeck.dev/writeups/gemini-chat-titles"
+        ]
+      },
+      {
+        "title": "Iskierka ist eine Programmiersprache für synthetische Datengenerierung",
+        "originalTitle": "Iskierka – programming language for synthetic data generation",
+        "category": "Developer",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Community-Signal",
+        "source": "Hacker News Frontpage",
+        "summary": "Auf Hacker News wurde ein GitHub-Projekt zu „Iskierka“ sichtbar, einer Programmiersprache für synthetische Datengenerierung. Die Diskussion deutet auf Entwicklerinteresse an Daten- und KI-Infrastruktur hin.",
+        "why": "Synthetische Daten sind ein wichtiges Thema für KI-Training, Tests und Datenschutz. Für Produkt- und Tech-Videos kann das ein gutes Beispiel sein, wie neue Tools Entwicklungsprozesse verändern.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://github.com/wojfil/iskierka"
+        ]
+      }
+    ],
+    "generatedAt": "2026-12-21T12:09:57.064Z",
+    "generatedAtBerlin": "21.12.2026, 13:09",
+    "mode": "ai",
+    "sourceCount": 9,
+    "highlights": [
+      "Denis Villeneuve sagt, dass in „Dune“ keine KI verwendet wurde",
+      "Der US-Senat verabschiedet neue Exportkontrollen für Chips",
+      "OpenAI sagt, es habe ein weiteres Millennium-Problem der Mathematik gelöst"
+    ],
+    "audioPath": "audio/briefing-2026-12-20.mp3",
+    "audioUrl": "audio/briefing-2026-12-20.mp3",
+    "audioGeneratedAt": "2026-12-21T12:10:28.919Z",
+    "audioVoice": "cedar",
+    "audioModel": "gpt-4o-mini-tts",
+    "audioScriptLength": 3900
+  },
+  {
     "date": "2026-12-19",
     "title": "KI, Creator-Tools und Sicherheit prägen den Tag",
     "summary": "Am 19.12. dominiert die Mischung aus KI-Produktentwicklungen, Sicherheitsrisiken und regulatorischen Reibungen. Besonders auffällig sind die Debatte um Anthropic, neue Hinweise auf AI-getriebene Cyberangriffe und mehrere Tools, die direkt für Creator und Entwickler relevant sind.",
