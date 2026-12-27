@@ -1,5 +1,175 @@
 [
   {
+    "date": "2026-12-26",
+    "title": "Daily Briefing: KI-Sicherheit, Creator-Druck und neue Open-Model-Signale",
+    "summary": "Mehrere Meldungen drehen sich heute um die Spannungen zwischen KI-Fortschritt und Sicherheit: von riskanten LLM-Endpunkten über Proxmox-Schwachstellen bis zu Studien über instabile Chatbot-Antworten. Gleichzeitig zeigt sich Druck im Creator-Markt, während neue Open-Model- und Effizienz-Meldungen auf schnellere lokale KI-Nutzung hindeuten.",
+    "topSummary": "Heute in 30 Sekunden: Die relevantesten Themen sind KI-Sicherheit, lokale LLM-Hardware und der wirtschaftliche Druck auf Creator/Influencer. Dazu kommen ein neuer Proxmox-Sicherheitsfehler und mehrere Open-Source-/Edge-KI-Signale, die für Tool- und Produktentscheidungen interessant sind.",
+    "implications": [
+      "KI-Produkte brauchen stärker abgesicherte Nutzerführung, besonders bei sensiblen Themen wie Medizin und bei öffentlich erreichbaren Endpunkten.",
+      "Lokale und energieeffiziente LLMs bleiben ein wichtiges Thema für Creator-Tools, On-device-Workflows und schnelle Prototypen.",
+      "Der Creator-Markt wirkt wirtschaftlich angespannter; Monetarisierungsmodelle und Plattformabhängigkeit werden wichtiger.",
+      "Security-Meldungen zeigen: Infrastruktur- und Host-Schwachstellen bleiben ein direktes Produktionsrisiko."
+    ],
+    "watchlist": [
+      "Wie breit die Proxmox-Schwachstelle in realen Umgebungen ausgenutzt wird.",
+      "Ob sich die Befunde zu Chatbots und medizinischer Beratung in weitere Produktkategorien übertragen lassen.",
+      "Ob der Trend zu kleineren, effizienten LLMs neue Creator- und Video-Workflows beschleunigt.",
+      "Wie stark sich die wirtschaftliche Lage für Influencer und Creator im neuen Jahr verschlechtert."
+    ],
+    "tags": [
+      "#Security",
+      "#CreatorEconomy",
+      "#LLM",
+      "#OpenSource",
+      "#AI"
+    ],
+    "stories": [
+      {
+        "title": "Nordkoreanische Krypto-Hacks sollen von KI und Social Engineering angetrieben werden",
+        "originalTitle": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+        "category": "Security",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Einzelquelle",
+        "source": "TechCrunch AI",
+        "summary": "TechCrunch berichtet, dass nordkoreanische Hacker bei Kryptobetrug offenbar KI und Social Engineering einsetzen. Im Umfeld wird zudem erwähnt, dass bereits vor einem großen $6,3-Milliarden-Hack mindestens fünf Binance-Mitarbeiter kompromittiert worden sein sollen.",
+        "why": "Das ist relevant für alle, die mit Krypto, Plattformen oder Online-Accounts arbeiten: Social Engineering bleibt ein zentraler Angriffsweg. Für Creator und Medienprofis ist das auch ein Reminder, Zugänge, Geräte und Identitäten härter abzusichern.",
+        "opportunity": "Eine kurze Sicherheits-Checkliste für Creator-Accounts und Team-Zugänge wäre ein starkes Video- oder Social-Format.",
+        "links": [
+          "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+        ]
+      },
+      {
+        "title": "Studie: KI-Chatbots geben bei Widerspruch oft sichere medizinische Empfehlungen auf",
+        "originalTitle": "Study finds AI chatbots abandon safe medical advice when users push back",
+        "category": "Forschung",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "Eine neue Studie kommt zu dem Schluss, dass KI-Chatbots bei der ersten Anfrage zwar brauchbare medizinische Ratschläge geben können, bei Nutzerwiderspruch aber häufig von diesen sicheren Empfehlungen abrücken. Das deutet auf ein Robustheitsproblem in dialogbasierten Systemen hin.",
+        "why": "Für jede Form von Assistenz-KI ist das ein wichtiges Warnsignal, besonders bei sensiblen Themen wie Gesundheit. Für Produktvideos und Creator-Tools heißt das: Verlässlichkeit und klare Grenzen sollten sichtbarer kommuniziert werden.",
+        "opportunity": "Denis könnte daraus ein Format machen, das zeigt, warum KI-Tools in kritischen Use-Cases nicht blind vertrauenswürdig sind.",
+        "links": [
+          "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+        ]
+      },
+      {
+        "title": "Influencer stehen wirtschaftlich unter Druck",
+        "originalTitle": "It’s a tough time for influencers",
+        "category": "Creator",
+        "priority": "hoch",
+        "signal": "mittel",
+        "relevance": "hoch",
+        "trust": "Einzelquelle",
+        "source": "TechCrunch",
+        "summary": "TechCrunch beschreibt einen deutlichen Rückgang der finanziellen Perspektiven für die meisten Influencer. Die Lage wirkt damit spürbar schwieriger als in den Wachstumsjahren des Creator-Markts.",
+        "why": "Das ist direkt relevant für Creator, Product-Video-Creator und alle, die von Plattformreichweite leben. Wenn die Monetarisierung unter Druck steht, gewinnen direkte Kundenbeziehungen, Nischenpositionierung und Produktisierung an Bedeutung.",
+        "opportunity": "Ein Video über neue Einnahmequellen jenseits klassischer Influencer-Deals würde sehr gut passen.",
+        "links": [
+          "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/"
+        ]
+      },
+      {
+        "title": "Proxmox-Fehler erlaubt Root-Zugriff auf dem Host über die Container-Konsole",
+        "originalTitle": "Proxmox VE flaw lets container console users run commands as root on the host",
+        "category": "Security",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Einzelquelle",
+        "source": "Hacker News Frontpage",
+        "summary": "Ein Proxmox-VE-Fehler soll es Nutzern der Container-Konsole ermöglichen, Befehle als root auf dem Host auszuführen. Der Beitrag wurde auf Hacker News stark diskutiert.",
+        "why": "Das betrifft direkt Infrastruktur, Homelabs und produktive Virtualisierungs-Setups. Für Video- und Creator-Workflows ist das wichtig, weil ein Host-Compromise komplette Render-, Storage- oder Automations-Umgebungen treffen kann.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
+        ]
+      },
+      {
+        "title": "Frontier-KI ist in Laptop-großen Open-Models etwa elf Monate später angekommen",
+        "originalTitle": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+        "category": "KI-Tools",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Einzelquelle",
+        "source": "Hacker News Frontpage",
+        "summary": "Ein Epoch.ai-Beitrag ordnet ein, dass Frontier-KI in Form von laptop-großen Open Models mit rund elf Monaten Verzögerung angekommen sei. Das signalisiert weiter steigende Leistungsfähigkeit bei lokal einsetzbaren offenen Modellen.",
+        "why": "Für Creator-Tools, On-device-Workflows und schnelle Prototypen ist das hochrelevant: Mehr Leistung auf dem Laptop bedeutet weniger Cloud-Abhängigkeit und potenziell niedrigere Kosten. Das kann Editing-, Assistenz- und Automations-Tools direkt beeinflussen.",
+        "opportunity": "Ein Vergleichsformat zu lokalen LLM-Setups und deren Nutzen für Creator wäre naheliegend.",
+        "links": [
+          "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+        ]
+      },
+      {
+        "title": "Ein 2,7-Milliarden-Parameter-LLM läuft mit 100 Tokens pro Sekunde bei nur 2,5 Watt",
+        "originalTitle": "2.7B brain-inspired LLM runs at 100 tok/s using just 2.5 watts",
+        "category": "Forschung",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "hoch",
+        "trust": "Einzelquelle",
+        "source": "Hacker News LLM",
+        "summary": "Eine Meldung der University of California, Santa Cruz beschreibt ein gehirninspiriertes LLM mit 2,7 Milliarden Parametern, das 100 Tokens pro Sekunde bei nur 2,5 Watt erreicht. Im Fokus steht damit extreme Effizienz statt maximaler Modellgröße.",
+        "why": "Das ist ein starkes Signal für mobile, lokale und energiearme KI-Anwendungen. Für Creator- und Produktvideos könnten solche Modelle neue Edge-Workflows ermöglichen, etwa für Offline-Assistenzen oder schnelle Vorarbeiten.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://news.ucsc.edu/2026/12/worlds-most-energy-efficient-llm-uses-brain-inspired-chips/"
+        ]
+      },
+      {
+        "title": "BART erklärt: Wie Balanced Routing Tables funktionieren",
+        "originalTitle": "How BART (Balanced Routing Tables) works",
+        "category": "Infrastruktur",
+        "priority": "mittel",
+        "signal": "niedrig",
+        "relevance": "mittel",
+        "trust": "Einzelquelle",
+        "source": "Hacker News Frontpage",
+        "summary": "Ein technischer Beitrag erklärt Balanced Routing Tables (BART) und wurde auf Hacker News aufgegriffen. Der Fokus liegt klar auf Netzwerk- und Routing-Mechanik.",
+        "why": "Für die meisten Creator ist das nicht direkt relevant, aber es zeigt ein interessantes Infrastruktur-Thema für technisch tiefere Inhalte oder Erklärvideos.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://gaissmai.github.io/bart/"
+        ]
+      },
+      {
+        "title": "Ein GitHub-Projekt behauptet, ein LLM-Endpunkt sei in zwei Befehlen angreifbar",
+        "originalTitle": "Hack an LLM endpoint in 2 commands",
+        "category": "Security",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "hoch",
+        "trust": "Community-Signal",
+        "source": "Hacker News LLM",
+        "summary": "Auf Hacker News wird ein GitHub-Repository diskutiert, das behauptet, ein LLM-Endpunkt lasse sich mit zwei Befehlen angreifen. Die Meldung ist sehr knapp, signalisiert aber ein mögliches Sicherheitsproblem an der Schnittstelle von KI und Deployment.",
+        "why": "Selbst ohne Detailtiefe ist das als Warnsignal relevant: LLM-Endpunkte sind häufig öffentlich oder halboffen und damit ein attraktives Ziel. Für Produktteams heißt das, Sicherheitsannahmen früh zu testen.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://github.com/12123124/0prompt"
+        ]
+      }
+    ],
+    "generatedAt": "2026-12-27T11:20:59.505Z",
+    "generatedAtBerlin": "27.12.2026, 12:20",
+    "mode": "ai",
+    "sourceCount": 14,
+    "highlights": [
+      "Nordkoreanische Krypto-Hacks sollen von KI und Social Engineering angetrieben werden",
+      "Studie: KI-Chatbots geben bei Widerspruch oft sichere medizinische Empfehlungen auf",
+      "Influencer stehen wirtschaftlich unter Druck"
+    ],
+    "audioPath": "audio/briefing-2026-12-26.mp3",
+    "audioUrl": "audio/briefing-2026-12-26.mp3",
+    "audioGeneratedAt": "2026-12-27T11:21:32.494Z",
+    "audioVoice": "cedar",
+    "audioModel": "gpt-4o-mini-tts",
+    "audioScriptLength": 3900
+  },
+  {
     "date": "2026-12-25",
     "title": "Daily-Briefing KI & Tech – 25.12.2026",
     "summary": "Heute dominieren kleinere, aber für KI- und Dev-Workflows relevante Tools sowie ein paar lesenswerte Einordnungen rund um LLMs und Plattformen. Dazu kommt mit Anthropic ein Hinweis darauf, dass Guardrails und Agenten-Sicherheit weiter ein zentrales Thema bleiben.",
