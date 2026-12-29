@@ -1,5 +1,176 @@
 [
   {
+    "date": "2026-12-28",
+    "title": "Daily-Briefing: KI-Sicherheitsrisiken, Chip-Exportpolitik und Creator-Tools",
+    "summary": "Heute dominieren drei Themen: KI verschiebt Arbeit stärker in Richtung Sicherheit und Infrastruktur, während Politik und Regulierung bei Chips und Plattformen nachziehen. Für Creator und Produkt-Teams sind außerdem neue Dictation-Tools, ein möglicher Inbox-Autopilot und Signale aus der Startup-Szene relevant.",
+    "topSummary": "Heute in 30 Sekunden: KI wird weniger als Job-Killer, sondern eher als Treiber für neue Sicherheits- und Infrastrukturaufgaben sichtbar. Gleichzeitig verschärfen sich die Fronten bei Chips, Regulierung und Plattformpolitik – mit direkten Folgen für AI-Startups und deren Märkte. Für Creator und Medienmacher sind vor allem Tools rund um Sprache, Inbox-Automation und die Diskussion um KI-Textproduktion spannend.",
+    "implications": [
+      "Mehr KI-Einsatz bedeutet offenbar auch mehr Angriffsfläche, Audit- und Security-Bedarf.",
+      "Exportkontrollen und Plattformregeln bleiben ein zentraler Faktor für AI-Hardware und Startups.",
+      "Creator- und Produkt-Workflows werden weiter von Dictation, Inbox- und Agenten-Tools durchdrungen.",
+      "Die Debatte um KI-Inhalte und Authentizität verschärft sich im Medien- und Publishing-Markt."
+    ],
+    "watchlist": [
+      "Wie sich die neue US-Exportkontrolle auf Chipzugang und AI-Infrastruktur auswirkt.",
+      "Ob weitere Sicherheitsvorfälle rund um Registries, Paketquellen oder AI-Deployments auftauchen.",
+      "Welche Dictation- und Inbox-Tools sich tatsächlich im Alltag durchsetzen.",
+      "Ob die Diskussion um KI-generierte Texte in Medien und Verlagen in echte Richtlinien mündet."
+    ],
+    "tags": [
+      "#KI",
+      "#Security",
+      "#CreatorTools",
+      "#Regulierung",
+      "#Startups",
+      "#Hardware"
+    ],
+    "stories": [
+      {
+        "title": "KI verschiebt Arbeit in Richtung Security und Infrastruktur",
+        "originalTitle": "AI’s gift to workers in 2027 could be more security holes to patch",
+        "category": "Security",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Einzelquelle",
+        "source": "TechCrunch AI",
+        "summary": "TechCrunch beschreibt KI nicht als unmittelbare Job-Apokalypse, sondern als Druck auf Junior-Programmierer und als Treiber für mehr Bau- und Sicherheitsarbeit. Besonders relevant ist die These, dass mit mehr KI-Nutzung auch mehr Bedarf an Verteidigung gegen Cyberbedrohungen entsteht.",
+        "why": "Für Software- und Medienteams heißt das: KI spart nicht nur Zeit, sondern erzeugt neue Risikoflächen, die abgesichert werden müssen. Gerade bei Creator-Workflows, Produktionen und Automatisierung kann Security schnell zum Engpass werden.",
+        "opportunity": "Eine Videoidee wäre: „Warum KI nicht nur Jobs ersetzt, sondern neue Security-Jobs schafft“.",
+        "links": [
+          "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+        ]
+      },
+      {
+        "title": "OpenAI und Anthropic drücken AI-Startups stärker in Richtung Differenzierung",
+        "originalTitle": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+        "category": "Business",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Einzelquelle",
+        "source": "TechCrunch AI",
+        "summary": "TechCrunch fasst fünf Lektionen für AI-Founder zusammen, weil OpenAI und Anthropic in neue Märkte vordringen. Der Kern: Wer im AI-Markt bestehen will, muss sich gegen die Produkte der Plattformen klar abgrenzen.",
+        "why": "Das ist besonders wichtig für SaaS-, Creator-Tool- und Video-Produktfirmen, deren Kernfunktionen schnell von großen Modellanbietern „mitgeschoben“ werden können. Wer auf KI baut, braucht eine klare Vertikal- oder Workflow-Strategie.",
+        "opportunity": "Denis könnte daraus ein Creator-Video machen: „Welche AI-Startups 2027 wirklich überleben“.",
+        "links": [
+          "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+        ]
+      },
+      {
+        "title": "Singapore erhebt Anklage gegen Megaspeed wegen mutmaßlich illegaler Server-Transfers",
+        "originalTitle": "Megaspeed now faces criminal charges in Singapore",
+        "category": "Regulierung",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Einzelquelle",
+        "source": "TechCrunch",
+        "summary": "Singapore hat Megaspeed angeklagt, das mit dem Nvidia-Skandal in Verbindung steht. Es geht um den angeblich illegalen Transfer von Servern mit Nvidia-Chips im Wert von rund 162 Millionen Dollar; der Fall ist getrennt von der US-Exportuntersuchung.",
+        "why": "Das unterstreicht, wie empfindlich der Markt für KI-Hardware, Re-Exports und Lieferketten derzeit ist. Für alle, die mit Rechenkapazität, GPUs oder internationalen Beschaffungsketten arbeiten, ist das ein Warnsignal.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+        ]
+      },
+      {
+        "title": "Trump lässt strengeres US-Exportkontrollgesetz zu",
+        "originalTitle": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+        "category": "Regulierung",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Einzelquelle",
+        "source": "The Verge AI",
+        "summary": "Donald Trump will ein Gesetz zu strengeren Exportkontrollen nicht unterschreiben, lässt es aber dennoch in Kraft treten. Laut The Verge kritisiert er die Regelung als „missguided“ und warnt vor Schäden für die Beziehungen zu China.",
+        "why": "Für die KI-Industrie ist das direkt relevant, weil der Zugang zu fortgeschrittenen Chips und damit auch zum Training und Betrieb großer Modelle politisch weiter reguliert wird. Das betrifft Cloud-Anbieter, Startups und alle Projekte mit hoher Compute-Abhängigkeit.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+        ]
+      },
+      {
+        "title": "TechCrunch zeigt neue Dictation-Gadgets mit Ring-, Keypad- und Earbud-Formfaktoren",
+        "originalTitle": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+        "category": "Creator",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Einzelquelle",
+        "source": "TechCrunch",
+        "summary": "TechCrunch stellt sechs Dictation-Gadgets für das neue Jahr vor, darunter Geräte in Ring-, Keypad- und Earbud-Formfaktoren. Die Botschaft ist, dass Spracheingabe in immer mehr Hardwareformen wandert.",
+        "why": "Für Creator, Journalisten und Produzenten ist das interessant, weil Diktieren, Skriptideen und schnelles Notieren direkt im Workflow landen könnten. Solche Geräte könnten besonders für unterwegs und für spontane Content-Ideen praktisch sein.",
+        "opportunity": "Eine Testidee: „Welche Diktier-Hardware taugt wirklich für Creator im Alltag?“",
+        "links": [
+          "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/"
+        ]
+      },
+      {
+        "title": "Hinge setzt bei einer KI-skeptischen Gen Z auf Zurückhaltung statt auf maximalen AI-Einsatz",
+        "originalTitle": "How Hinge is courting an AI-wary Gen Z",
+        "category": "Plattformen",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Einzelquelle",
+        "source": "TechCrunch",
+        "summary": "Hinge wächst weiter, obwohl der Dating-App-Markt unter Druck steht. CEO Jackie Jantos sagt, das liege daran, dass Hinge sich an Nutzerwünsche anpasst, bei KI eher vorsichtig bleibt, die Sicherheit in Indien ausbaut und die Gratisversion stark betont.",
+        "why": "Die Story zeigt, dass Nutzer nicht automatisch mehr KI wollen, selbst wenn Plattformen technisch dazu in der Lage wären. Das ist ein nützliches Signal für produktnahe Creator- und App-Teams: Nutzen vor Demo-Effekt.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/"
+        ]
+      },
+      {
+        "title": "Ansible-Galaxy-Komprimittierung zeigt erneut Verwundbarkeit von Paket- und Registry-Infrastruktur",
+        "originalTitle": "Major breach of Ansible's official registry",
+        "category": "Security",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Einzelquelle",
+        "source": "Hacker News Frontpage",
+        "summary": "Auf Hacker News wird ein größerer Vorfall rund um Ansible's offizielle Registry diskutiert. Die Quelle verweist auf einen Sicherheitsbericht über die Kompromittierung von Ansible Galaxy.",
+        "why": "Das betrifft Entwickler, DevOps und alle Teams, die auf Automatisierung und externe Pakete setzen. Gerade bei Creator-Backends, Medien-Pipelines oder Video-Produktions-Tools kann Supply-Chain-Security ein echter Risikofaktor sein.",
+        "opportunity": "Eine Videoidee wäre: „Warum Paket-Registries 2027 eines der größten Sicherheitsrisiken bleiben“.",
+        "links": [
+          "https://lava.security/blog/ansible-galaxy-compromise"
+        ]
+      },
+      {
+        "title": "HN-Hype um Linux-Manpages zeigt Finanzierungsproblem bei kritischer Open-Source-Infrastruktur",
+        "originalTitle": "Linux man-pages are no longer maintained due to lack of funding",
+        "category": "Open Source",
+        "priority": "mittel",
+        "signal": "hoch",
+        "relevance": "mittel",
+        "trust": "Einzelquelle",
+        "source": "Hacker News Frontpage",
+        "summary": "Ein viel diskutierter Hacker-News-Post meldet, dass Linux man-pages wegen fehlender Finanzierung nicht mehr gepflegt werden. Der Thread deutet auf breite Aufmerksamkeit für die Frage hin, wer kritische Open-Source-Bausteine bezahlt.",
+        "why": "Das ist wichtig, weil selbst zentrale Infrastruktur von knapper Finanzierung abhängen kann. Für produktive Teams heißt das: Nicht nur Code konsumieren, sondern auch die Pflege der Basis mitdenken.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
+        ]
+      }
+    ],
+    "generatedAt": "2026-12-29T12:55:58.949Z",
+    "generatedAtBerlin": "29.12.2026, 13:55",
+    "mode": "ai",
+    "sourceCount": 30,
+    "highlights": [
+      "KI verschiebt Arbeit in Richtung Security und Infrastruktur",
+      "OpenAI und Anthropic drücken AI-Startups stärker in Richtung Differenzierung",
+      "Singapore erhebt Anklage gegen Megaspeed wegen mutmaßlich illegaler Server-Transfers"
+    ],
+    "audioPath": "audio/briefing-2026-12-28.mp3",
+    "audioUrl": "audio/briefing-2026-12-28.mp3",
+    "audioGeneratedAt": "2026-12-29T12:56:35.134Z",
+    "audioVoice": "cedar",
+    "audioModel": "gpt-4o-mini-tts",
+    "audioScriptLength": 3900
+  },
+  {
     "date": "2026-12-27",
     "title": "Daily-Briefing: KI-Sicherheitsgrenzen, Cyberlage und Chip-Politik im Fokus",
     "summary": "Der Tag wurde vor allem von KI-Sicherheitsfragen, Cybervorfällen und geopolitischer Chip-Politik geprägt. Dazu kamen mehrere Entwickler- und Open-Source-Signale rund um LLMs, Fine-Tuning und KI-Coding-Tools.",
