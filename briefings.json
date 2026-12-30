@@ -1,5 +1,177 @@
 [
   {
+    "date": "2026-12-29",
+    "title": "KI wird günstiger in der Nutzung, aber teurer im Aufbau; dazu Security- und Plattformdruck",
+    "summary": "Der Vortag war geprägt von gegensätzlichen Signalen rund um KI: Mehrere Quellen erwarten sinkende Nutzungskosten, während Aufbau und Infrastruktur teurer und stärker konzentriert werden. Gleichzeitig gab es neue Security-Warnungen, Plattform-Fragen und Hinweise darauf, dass KI-Features in Produkten und Arbeitsabläufen weiter vorpreschen.",
+    "topSummary": "Heute in 30 Sekunden: Die KI-Ökonomie verschiebt sich weiter: günstiger für Nutzer, teurer für Anbieter und Infrastrukturbauer. Dazu kommen neue Sicherheitslücken, mehr Diskussionen über Datenzugriff und ein spürbarer Trend zu eingebetteten KI-Tools in Office-, Dev- und Creator-Workflows.",
+    "implications": [
+      "KI-Produkte werden künftig stärker über Effizienz, Inferenzkosten und Distribution statt nur über Modellgröße konkurrieren.",
+      "Sicherheit und Transparenz bei Desktop-Apps, Plattformen und Endgeräten bleiben ein echtes Reputationsrisiko.",
+      "Creator- und Produktivitäts-Tools mit integrierter KI werden normaler, aber auch kritischer beäugt.",
+      "Investoren und Startups fokussieren stärker auf Infrastruktur, Chips, Robotik und vertikale Anwendungen."
+    ],
+    "watchlist": [
+      "Wie schnell sich die Kostenstruktur bei KI-Modellen und -Plattformen tatsächlich verschiebt.",
+      "Ob die neue Linux-Kernel-Sicherheitslücke breite Auswirkungen bekommt.",
+      "Wie stark Nutzer und Regulierer auf Datenschutz- und Scan-Funktionen in Consumer- und AI-Apps reagieren.",
+      "Welche Startup-Segmente aus den TechCrunch-Listen in den nächsten Monaten die meiste Dynamik zeigen."
+    ],
+    "tags": [
+      "#KI",
+      "#Security",
+      "#DeveloperTools",
+      "#Startups",
+      "#Plattformen",
+      "#CreatorTools"
+    ],
+    "stories": [
+      {
+        "title": "KI wird 2027 günstiger in der Nutzung, aber teurer im Aufbau",
+        "originalTitle": "AI will get cheaper to use, and pricier to build, in 2027",
+        "category": "Business",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Einzelquelle",
+        "source": "TechCrunch AI",
+        "summary": "Mehrere Investoren und Gründer erwarten 2027 billigere KI-Nutzung, stärkere Infrastruktur-Konsolidierung und mehr Druck auf die Preissetzung der Frontier-Labs. Die Wettbewerbsbedingungen für KI-Anbieter sollen sich dadurch deutlich verschieben.",
+        "why": "Das ist zentral für das Geschäftsmodell fast aller KI-Tools: Wenn Nutzung billiger wird, aber der Aufbau teurer, verschiebt sich der Wettbewerb zu Skalierung, Infrastruktur und Distribution. Für Creator- und Produkt-Video-Tools kann das mittelfristig mehr Funktionen, aber auch härteren Preisdruck bedeuten.",
+        "opportunity": "Gute Grundlage für ein Video über die neue KI-Ökonomie und was das für Creator-Tools bedeutet.",
+        "links": [
+          "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+        ]
+      },
+      {
+        "title": "Nvidia setzt weiter auf große Wetten in KI und Robotik",
+        "originalTitle": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+        "category": "Business",
+        "priority": "hoch",
+        "signal": "mittel",
+        "relevance": "hoch",
+        "trust": "Einzelquelle",
+        "source": "TechCrunch AI",
+        "summary": "Nvidia hat in den vergangenen Jahren in mehr als 100 KI-Startups investiert. TechCrunch listet die größten Beteiligungen des Halbleiterkonzerns, darunter Wetten auf KI-Labs und Robotik.",
+        "why": "Nvidia bleibt nicht nur Chip-Lieferant, sondern zunehmend ein strategischer Kapitalgeber im KI-Ökosystem. Das ist relevant, weil solche Investitionen oft signalisieren, wohin sich Tools, Infrastruktur und Robotik im Markt bewegen.",
+        "opportunity": "Nützlich als Beobachtung für ein Markt-Update zu den wichtigsten KI-Ökosystem-Akteuren.",
+        "links": [
+          "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+        ]
+      },
+      {
+        "title": "XPeng erwartet, dass humanoide Roboter profitabler werden als Autos",
+        "originalTitle": "XPeng CEO says humanoid robots could become more profitable than its cars",
+        "category": "Hardware",
+        "priority": "hoch",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Einzelquelle",
+        "source": "TechCrunch AI",
+        "summary": "XPeng-Gründer und CEO He Xiaopeng sagte TechCrunch, er erwarte, dass das humanoide Robotikgeschäft des Unternehmens in drei bis vier Jahren mehr Gewinn als das Autogeschäft bringen könnte.",
+        "why": "Das ist ein starkes Signal, dass Robotik von der Zukunftswette in die Ergebnislogik rückt. Für Medien- und Creator-Perspektiven ist spannend, dass humanoide Robotik immer stärker als kommerzielles Produkt statt als Demo wahrgenommen wird.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+        ]
+      },
+      {
+        "title": "Neue Linux-Kernel-Lücke kann auf Standardkonfiguration zu Speicherkorruption führen",
+        "originalTitle": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+        "category": "Security",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Einzelquelle",
+        "source": "Hacker News Frontpage",
+        "summary": "Unter dem Namen ConfusedTCP wird eine entfernte Kernel-Speicherkorruption unter Standardkonfiguration in Linux gemeldet. Die Meldung stammt aus der Security-Liste und wurde auf Hacker News stark diskutiert.",
+        "why": "Das ist für Server, Cloud, DevOps und alle Linux-basierten Produktionsumgebungen hochrelevant. Für Creator- und Produktiv-Workflows ist es indirekt wichtig, weil viele Video-, Rendering- und Tooling-Backends auf Linux laufen.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://www.openwall.com/lists/oss-security/2026/12/29/9"
+        ]
+      },
+      {
+        "title": "Anthropic entfernt Claude-Modul, das Geräte offenbar still auslas",
+        "originalTitle": "Anthropic removes Claude feature that silently scanned your devices",
+        "category": "Security",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Einzelquelle",
+        "source": "The Verge AI",
+        "summary": "Anthropic hat ein Modul aus der Claude-Desktop-App entfernt, das laut Bericht Informationen über Geräte einiger Nutzer still gesammelt hat. Das Feature wurde nach Kritik als „spyware“ bezeichnet.",
+        "why": "Für KI-Desktop-Apps ist das ein klassischer Vertrauensfall: Wenn eine App heimlich Gerätedaten abfragt, trifft das sofort Akzeptanz und Datenschutz-Debatte. Gerade Creator und Teams, die KI-Tools auf dem Rechner nutzen, achten hier besonders auf Transparenz.",
+        "opportunity": "Gute Vorlage für ein kurzes Video über Privacy-Risiken bei Desktop-KI.",
+        "links": [
+          "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+        ]
+      },
+      {
+        "title": "Sony hat offenbar monatelang PlayStation-Nutzerdaten für KI-Training verwendet",
+        "originalTitle": "PlayStation has been training AI on your personal data for months",
+        "category": "Plattformen",
+        "priority": "hoch",
+        "signal": "mittel",
+        "relevance": "hoch",
+        "trust": "Einzelquelle",
+        "source": "The Verge AI",
+        "summary": "Laut The Verge könnte Sony seit Monaten automatisch erhobene Daten aus PlayStation-Konten für KI-Systeme genutzt haben, obwohl Nutzer erst später darüber informiert wurden. Die aktualisierte Datenschutzrichtlinie erlaubt dies offenbar seit dem 26. Dezember.",
+        "why": "Das ist relevant für Plattformen, weil Datenzugriff und Trainingsnutzung schnell zum Vertrauensproblem werden. Für Medien- und Creator-Perspektiven ist besonders wichtig, wie intransparent solche Änderungen im Consumer-Bereich kommuniziert werden.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+        ]
+      },
+      {
+        "title": "Claude bekommt Büro-Tools, aber die Kritik an der Arbeits-„Slopification“ wächst",
+        "originalTitle": "Claude’s office suite is a logical step toward workplace slopification",
+        "category": "KI-Tools",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Einzelquelle",
+        "source": "The Verge AI",
+        "summary": "The Verge beschreibt Claude’s Docs/Slides-Richtung als logische Erweiterung, kritisiert aber die Risiken einer immer stärker KI-geprägten Büroarbeit. Im Kern geht es um eingebettete Dokumenten- und Präsentationstools direkt neben dem Chatbot.",
+        "why": "Für Creator und Produktvideos ist das spannend, weil KI nicht mehr nur schreibt, sondern direkt Arbeitsartefakte erzeugt. Das verändert Workflows für Skripte, Briefings, Präsentationen und Kundenkommunikation.",
+        "opportunity": "Gute Beobachtung für ein Video über KI-Office-Tools im Alltag.",
+        "links": [
+          "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
+        ]
+      },
+      {
+        "title": "Hacker News diskutiert kompaktes LLM- und Software-Engineering-Wissen",
+        "originalTitle": "Small, quirky, needy: building language models from scratch [video]",
+        "category": "Forschung",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Community-Signal",
+        "source": "Hacker News Frontpage",
+        "summary": "Ein Video über den Aufbau von Sprachmodellen von Grund auf landete auf der HN-Frontpage und erzeugte starke Diskussion. Ebenfalls prominent war ein Beitrag über Software-Innovation durch das Entfernen von Schichten.",
+        "why": "Das zeigt, dass sich die Community weiterhin für die technischen Grundlagen hinter KI und Software interessiert, nicht nur für Produkt-Features. Für Denis kann das als Signal dienen, dass Deep-Dive-Content zu KI-Architektur weiter zieht.",
+        "opportunity": "Potenzielle Idee für ein verständliches Erklärvideo zu LLM-Grundlagen.",
+        "links": [
+          "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+          "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers"
+        ]
+      }
+    ],
+    "generatedAt": "2026-12-30T12:07:21.122Z",
+    "generatedAtBerlin": "30.12.2026, 13:07",
+    "mode": "ai",
+    "sourceCount": 27,
+    "highlights": [
+      "KI wird 2027 günstiger in der Nutzung, aber teurer im Aufbau",
+      "Nvidia setzt weiter auf große Wetten in KI und Robotik",
+      "XPeng erwartet, dass humanoide Roboter profitabler werden als Autos"
+    ],
+    "audioPath": "audio/briefing-2026-12-29.mp3",
+    "audioUrl": "audio/briefing-2026-12-29.mp3",
+    "audioGeneratedAt": "2026-12-30T12:07:54.854Z",
+    "audioVoice": "cedar",
+    "audioModel": "gpt-4o-mini-tts",
+    "audioScriptLength": 3900
+  },
+  {
     "date": "2026-12-28",
     "title": "Daily-Briefing: KI-Sicherheitsrisiken, Chip-Exportpolitik und Creator-Tools",
     "summary": "Heute dominieren drei Themen: KI verschiebt Arbeit stärker in Richtung Sicherheit und Infrastruktur, während Politik und Regulierung bei Chips und Plattformen nachziehen. Für Creator und Produkt-Teams sind außerdem neue Dictation-Tools, ein möglicher Inbox-Autopilot und Signale aus der Startup-Szene relevant.",
