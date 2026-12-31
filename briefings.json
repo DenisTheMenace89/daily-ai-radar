@@ -1,5 +1,177 @@
 [
   {
+    "date": "2026-12-30",
+    "title": "KI-Security, Google-AI-Ärger und Open-Source-Tools prägen den Tag",
+    "summary": "Heute dominieren Berichte über KI-Sicherheitsvorfälle, Googles wachsenden Produkt- und Plattformdruck sowie neue Open-Source- und Infrastruktur-Entwicklungen rund um LLMs. Dazu kommen ein paar relevante Creator- und Tech-Tools, aber der stärkste rote Faden bleibt: KI wird schneller integriert, aber auch häufiger zum Risiko- und Kostenfaktor.",
+    "topSummary": "Heute in 30 Sekunden: KI bleibt der Taktgeber, aber die Story verschiebt sich von Hype zu Nebenwirkungen. Google, Meta und Nvidia stehen für Plattformmacht, Sicherheitsrisiken und Infrastruktur-Fragen, während Open-Source-Projekte und neue Tools zeigen, wie schnell sich das Ökosystem weiterbewegt. Für Creator und Produktvideos ist besonders spannend, wie KI-Funktionen in Alltagssoftware landen – und wie leicht sie auch wieder verschwinden.",
+    "implications": [
+      "KI-Features werden immer stärker in Standardprodukte eingebaut, aber Nutzerakzeptanz und Kontrolle bleiben ein Thema.",
+      "Security ist 2026 nicht mehr Randthema, sondern Kernrisiko für KI-, Plattform- und Infrastruktur-Anbieter.",
+      "Open-Source- und Community-Projekte liefern weiter die schnellsten Experimente rund um LLMs und Browser-Technik.",
+      "Für Creator wird es wichtiger, KI-Features nicht nur zu zeigen, sondern ihre Grenzen und Abschaltoptionen mitzudenken."
+    ],
+    "watchlist": [
+      "Wie weit die FBI-Untersuchung zum Google-Gemini-Codevorfall tatsächlich reicht.",
+      "Ob Google weitere KI-Features in Docs, Pixel oder anderen Produkten zurückzieht oder umbaut.",
+      "Wie sich die Lage bei Nvidia-gestützten AI-Neoclouds und deren Finanzierung 2027 entwickelt.",
+      "Ob neue Open-Source-LLM- und Browser-Projekte von der HN-Community in echte Nutzung übergehen."
+    ],
+    "tags": [
+      "#KI",
+      "#Security",
+      "#CreatorTools",
+      "#OpenSource",
+      "#Plattformen",
+      "#Infrastruktur"
+    ],
+    "stories": [
+      {
+        "title": "Google zieht KI-Pop-ups in Google Docs zurück bzw. abschaltbar",
+        "originalTitle": "How to get the AI pop-ups in your Google Docs to go away",
+        "category": "KI-Tools",
+        "priority": "hoch",
+        "signal": "mittel",
+        "relevance": "hoch",
+        "trust": "Einzelquelle",
+        "source": "TechCrunch AI",
+        "summary": "TechCrunch erklärt, wie man die lästigen „write with Gemini“-Einblendungen in Google Docs loswird. Der Beitrag zeigt vor allem, dass KI-Features in Alltagssoftware nicht nur hinzugefügt, sondern auch aktiv wegkonfiguriert werden müssen.",
+        "why": "Für Creator und Teams, die mit Google Docs arbeiten, ist das relevant, weil KI-Assistenz nicht automatisch als Verbesserung wahrgenommen wird. Es ist ein gutes Beispiel dafür, dass Produktdesign und Nutzerkontrolle bei KI-Funktionen genauso wichtig sind wie die Funktion selbst.",
+        "opportunity": "Eine kurze Video- oder Social-Story über „KI in den Tools an- und ausschalten“ wäre sehr anschlussfähig.",
+        "links": [
+          "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+        ]
+      },
+      {
+        "title": "Das FBI untersucht Googles Gemini-Codevorfall",
+        "originalTitle": "Google’s Gemini AI code breach is being investigated by the FBI",
+        "category": "Security",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "mehrere Quellen",
+        "source": "The Verge AI / TechCrunch AI",
+        "summary": "The Verge berichtet, dass das FBI den Cyberangriff auf Google untersucht, bei dem Hacker Code aus zwei kürzlich veröffentlichten Gemini-Modellen gestohlen haben sollen. TechCrunch-AI deutet parallel an, dass Meta in der Öffentlichkeit ein positives KI-Bild zeichnet, während intern offenbar ein anderes Bild existiert.",
+        "why": "Das ist ein deutliches Signal, dass KI-Modelle und ihre Entwicklungsumgebungen zu hochattraktiven Zielen für Angriffe geworden sind. Für Medien- und Produktvideos ist das wichtig, weil sich die Erzählung von KI zunehmend um Vertrauen, Geheimhaltung und Sicherheitsrisiken dreht.",
+        "opportunity": "Ein Erklärvideo zu „Warum KI-Modelle so angreifbar sind“ hätte klare Relevanz.",
+        "links": [
+          "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+        ]
+      },
+      {
+        "title": "2026 war das Jahr der KI-Sicherheitsvorfälle",
+        "originalTitle": "The year AI hacked it all",
+        "category": "Security",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Einzelquelle",
+        "source": "The Verge AI",
+        "summary": "The Verge ordnet 2026 als Jahr ein, in dem KI-Sicherheitsprobleme fast monatlich Schlagzeilen machten. Im Mittelpunkt stehen laut Text die vielen Vorfälle und die Akteure, die versuchen, diese Risiken einzudämmen.",
+        "why": "Die Einordnung bündelt viele Einzelmeldungen zu einem klaren Muster: KI ist nicht nur Produkt- und Wachstumsstory, sondern ein Sicherheitsproblem mit Dauerpräsenz. Für Denis ist das ein gutes Thema, wenn er zeigen will, wie sich der KI-Markt professionalisiert und zugleich verwundbarer wird.",
+        "opportunity": "Gut als kommentierender Jahresrückblick oder als Gegenstück zum üblichen KI-Hype.",
+        "links": [
+          "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
+        ]
+      },
+      {
+        "title": "Nvidia könnte die von ihm mit aufgebaute AI-Neocloud-Welle 2027 unter Druck setzen",
+        "originalTitle": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+        "category": "Infrastruktur",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "hoch",
+        "trust": "Einzelquelle",
+        "source": "The Verge AI",
+        "summary": "The Verge beschreibt, wie Nvidia viele Neoclouds und KI-Infrastruktur-Firmen unterstützt hat, die Compute an KI-Unternehmen vermieten. Nun deutet der Artikel an, dass diese Firmen 2027 in eine turbulentere Phase kommen könnten.",
+        "why": "Das ist für die gesamte KI-Wertschöpfungskette wichtig, weil Rechenkapazität, Finanzierung und Chip-Strategie direkt zusammenhängen. Für Creator und Produktvideos erklärt es auch, warum KI-Dienste nicht nur Software, sondern auch Infrastrukturspiele sind.",
+        "opportunity": "Ein Video über „Wer verdient eigentlich an der KI-Welle?“ wäre naheliegend.",
+        "links": [
+          "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+        ]
+      },
+      {
+        "title": "Google zieht eine beworbene Pixel-KI-Funktion wieder zurück",
+        "originalTitle": "Google pulls yet another Pixel AI feature that it hyped at launch",
+        "category": "Hardware",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Einzelquelle",
+        "source": "The Verge AI",
+        "summary": "Google entfernt laut The Verge die Camera-Coach-Funktion aus der Pixel-Camera-App auf Pixel 10 und Pixel 11 Geräten ab dem 31. Januar. Die Funktion war erst letztes Jahr mit großem KI-Versprechen eingeführt worden.",
+        "why": "Das zeigt, wie schnell Google KI-Features testet, prominent bewirbt und dann wieder streicht. Für Creator und Video-Leute ist das interessant, weil es den Abstand zwischen Marketing und tatsächlichem Produktnutzen sichtbar macht.",
+        "opportunity": "Als Beispiel für „KI-Features, die nicht bleiben“ gut verwertbar.",
+        "links": [
+          "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+        ]
+      },
+      {
+        "title": "Ladybird ist jetzt für Windows verfügbar",
+        "originalTitle": "Ladybird is now available for Windows",
+        "category": "Open Source",
+        "priority": "mittel",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "Hacker News Frontpage",
+        "summary": "Der Browser Ladybird hat eine Windows-Alpha veröffentlicht und bekam auf Hacker News sehr viel Aufmerksamkeit. Das spricht für anhaltendes Interesse an alternativen Browser-Stacks und unabhängigen Open-Source-Projekten.",
+        "why": "Für Tech- und Creator-Publikum ist das spannend, weil Browser die Basis für Web-Apps, Creator-Tools und KI-Oberflächen bleiben. Ein neuer Browser-Player mit viel Community-Resonanz ist ein Signal für mehr Vielfalt im Web-Stack.",
+        "opportunity": "Ein kurzer Testbericht oder „Was ist Ladybird?“ wäre ein gutes Tech-Format.",
+        "links": [
+          "https://ladybird.org/posts/windows-alpha/"
+        ]
+      },
+      {
+        "title": "Ein visueller Leitfaden erklärt, wie LLMs funktionieren",
+        "originalTitle": "How LLMs work, an intuitive and visual guide",
+        "category": "Forschung",
+        "priority": "mittel",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "Hacker News Frontpage",
+        "summary": "Ein visueller Erklärartikel zu LLMs landete prominent auf Hacker News und erhielt viel Resonanz. Der Erfolg zeigt, dass verständliche Grundlagenformate rund um KI weiterhin stark nachgefragt werden.",
+        "why": "Für Denis ist das direkt relevant, weil erklärende KI-Formate für Publikum ohne Deep-Tech-Hintergrund besonders gut funktionieren. Solche Inhalte eignen sich auch hervorragend für Produktvideos oder Social Clips mit klarer Bildsprache.",
+        "opportunity": "Sehr gute Vorlage für ein eigenes, leicht verständliches KI-Erklärvideo.",
+        "links": [
+          "https://www.jonathanlhuang.com/llms/"
+        ]
+      },
+      {
+        "title": "Google Cloud stellt llm-d als offene Verteilungs-Infrastruktur für Inferenz vor",
+        "originalTitle": "llm-d: Open distributed inference for agents on Google Cloud TPUs and GPUs",
+        "category": "Infrastruktur",
+        "priority": "niedrig",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Primärquelle",
+        "source": "Hacker News LLM",
+        "summary": "Google Cloud präsentiert llm-d als Open-Source-Stack für verteilte Inferenz auf TPUs und GPUs. Auf Hacker News wurde das Thema im LLM-Umfeld aufgegriffen, wenn auch mit vergleichsweise wenig Tiefe im Datensatz.",
+        "why": "Das ist für die technische KI-Infrastruktur relevant, weil Inferenz-Stack und Skalierung zunehmend Differenzierungsmerkmale werden. Für Creator ist es eher ein Back-End-Thema, aber wichtig für das Verständnis, wie KI-Produkte ausgeliefert werden.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://cloud.google.com/blog/topics/ai-infrastructure/llm-d-1-0-an-open-source-stack-for-distributed-inference"
+        ]
+      }
+    ],
+    "generatedAt": "2026-12-31T12:37:00.026Z",
+    "generatedAtBerlin": "31.12.2026, 13:37",
+    "mode": "ai",
+    "sourceCount": 22,
+    "highlights": [
+      "Google zieht KI-Pop-ups in Google Docs zurück bzw. abschaltbar",
+      "Das FBI untersucht Googles Gemini-Codevorfall",
+      "2026 war das Jahr der KI-Sicherheitsvorfälle"
+    ],
+    "audioPath": "audio/briefing-2026-12-30.mp3",
+    "audioUrl": "audio/briefing-2026-12-30.mp3",
+    "audioGeneratedAt": "2026-12-31T12:37:34.750Z",
+    "audioVoice": "cedar",
+    "audioModel": "gpt-4o-mini-tts",
+    "audioScriptLength": 3900
+  },
+  {
     "date": "2026-12-29",
     "title": "KI wird günstiger in der Nutzung, aber teurer im Aufbau; dazu Security- und Plattformdruck",
     "summary": "Der Vortag war geprägt von gegensätzlichen Signalen rund um KI: Mehrere Quellen erwarten sinkende Nutzungskosten, während Aufbau und Infrastruktur teurer und stärker konzentriert werden. Gleichzeitig gab es neue Security-Warnungen, Plattform-Fragen und Hinweise darauf, dass KI-Features in Produkten und Arbeitsabläufen weiter vorpreschen.",
