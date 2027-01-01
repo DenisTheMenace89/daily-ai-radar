@@ -1,5 +1,176 @@
 [
   {
+    "date": "2026-12-31",
+    "title": "Daily Briefing: KI-Großmodelle, Robotik und der Energiehunger der AI-Industrie",
+    "summary": "Zum Jahresende prägen vor allem große KI-Modelle, neue Tools für LLM-Entwicklung und die wachsenden Infrastrukturkosten das Bild. Dazu kommen Robotik-Demos, ein Blick auf die Unicorn-Welle 2026 und ein Report über den Energiebedarf der AI-Industrie.",
+    "topSummary": "Heute stehen weniger einzelne Produkt-Launches als die strukturellen Folgen von KI im Mittelpunkt: mehr Rechenleistung, mehr Energiebedarf, mehr Tooling rund um Qualität, Steuerung und Betrieb von Modellen. Für Creator und Product-Video-Formate ist besonders relevant, wie sich KI von Demo-Showcase zu echter Infrastruktur, Workflow-Tool und Plattformmacht verschiebt.",
+    "implications": [
+      "KI wird stärker als Infrastruktur- und Plattformthema sichtbar, nicht nur als Feature in einzelnen Apps.",
+      "Open-Weight-Modelle und lokale LLM-Setups bleiben ein relevantes Feld für Entwickler und Creator-Workflows.",
+      "Qualitätssicherung, Steuerung und Verlässlichkeit von LLM-Ausgaben werden zu einem eigenen Tool-Markt.",
+      "Der Energiebedarf von AI könnte für Unternehmenskommunikation, Regulierung und öffentliche Debatten wichtiger werden."
+    ],
+    "watchlist": [
+      "Wie sich die großen neuen Open-Weight-Modelle in Benchmarks und Praxistests schlagen.",
+      "Ob mehr Tools rund um LLM-Validierung, Governance und lokales Serving echte Adoption bekommen.",
+      "Wie stark der Energie- und Infrastrukturbedarf von KI politische und wirtschaftliche Gegenreaktionen auslöst.",
+      "Ob Robotik-Demos wie Optimus Gen 3 nur Aufmerksamkeit erzeugen oder belastbare Produktreife zeigen."
+    ],
+    "tags": [
+      "#KI",
+      "#LLM",
+      "#CreatorTools",
+      "#Infrastruktur",
+      "#Robotik",
+      "#TechNews"
+    ],
+    "stories": [
+      {
+        "title": "KI erzeugt offenbar neue mathematische Ideen, die selbst Experten überraschen",
+        "originalTitle": "AI is coming up with math that even experts find strange",
+        "category": "Forschung",
+        "priority": "hoch",
+        "signal": "mittel",
+        "relevance": "hoch",
+        "trust": "Einzelquelle",
+        "source": "TechCrunch AI",
+        "summary": "TechCrunch berichtet, dass KI möglicherweise eigene Ideen entwickelt, darunter eine ungewöhnliche neue Art von Mathematik. Die Einordnung bleibt vorsichtig, aber der Bericht hebt den Forschungsaspekt deutlich hervor.",
+        "why": "Das ist relevant, weil es zeigt, wie weit generative Systeme inzwischen über reine Textproduktion hinaus diskutiert werden. Für Medien- und Creator-Formate ist das ein starkes Beispiel dafür, dass KI nicht nur Inhalte produziert, sondern auch wissenschaftliche Debatten verschiebt.",
+        "opportunity": "Ein kurzes Erklärvideo über „Warum KI-Forschung plötzlich wie echte Entdeckung wirkt“ wäre naheliegend.",
+        "links": [
+          "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+        ]
+      },
+      {
+        "title": "TechCrunch listet gescheiterte KI-Projekte und Startups in einem KI-Friedhof auf",
+        "originalTitle": "The AI graveyard: a running list of projects and startups that didn’t make it",
+        "category": "Business",
+        "priority": "hoch",
+        "signal": "mittel",
+        "relevance": "hoch",
+        "trust": "Einzelquelle",
+        "source": "TechCrunch AI",
+        "summary": "TechCrunch führt eine laufende Liste von KI-Projekten und Startups, die gescheitert sind oder Erwartungen verfehlt haben. Genannt werden unter anderem Apples wiederholt verzögerte Siri-KI und OpenAIs holpriger „Super-App“-Launch.",
+        "why": "Das ist wichtig, weil der KI-Markt nicht nur aus Hype, sondern auch aus vielen gescheiterten Produkten besteht. Für Denis ist das als Gegenpol zu Erfolgsgeschichten nützlich: Es zeigt, welche Versprechen sich in der Praxis nicht tragen.",
+        "opportunity": "Gute Videoidee: „Die größten KI-Versprechen von 2026, die nicht geliefert haben“.",
+        "links": [
+          "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+        ]
+      },
+      {
+        "title": "AI treibt die nächste Welle von Fusions-Startups an, die billiger und schneller sein wollen",
+        "originalTitle": "The next wave of fusion power startups promises to do it cheaper and faster",
+        "category": "Business",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Einzelquelle",
+        "source": "TechCrunch",
+        "summary": "TechCrunch beschreibt neue Fusion-Startups, die mit Hilfe von KI schneller vorankommen und kommerzielle Kraftwerke günstiger entwickeln wollen. Der Fokus liegt auf Tempo, Kosten und technischer Machbarkeit.",
+        "why": "Auch wenn das kein Creator-Tool-Thema ist, zeigt es den breiteren Einfluss von KI auf Deep-Tech und Infrastruktur. Für Business-Beobachter ist interessant, dass KI hier als Beschleuniger für kapitalintensive Industrien erscheint.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/"
+        ]
+      },
+      {
+        "title": "2026 hat fast 190 neue Unicorns hervorgebracht, angeheizt von KI-Investorenfieber",
+        "originalTitle": "Nearly 190 new unicorns were minted in 2026 — here they are",
+        "category": "Business",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Einzelquelle",
+        "source": "TechCrunch",
+        "summary": "TechCrunch berichtet, dass 2026 fast 190 neue Unicorns entstanden sind. Laut Quelle wurde dieser Boom stark durch das KI-Investorenfieber befeuert.",
+        "why": "Das ist ein nützlicher Marktindikator, weil er zeigt, wie stark Kapital weiterhin in KI-nahe Startups fließt. Für den Creator-Kontext ist relevant, dass sich daraus neue Tool-Anbieter, Plattformen und mögliche Partner ergeben.",
+        "opportunity": "Als Hintergrund für ein Markt-Update oder eine Einordnung „Wohin fließt das Geld in KI?“ nutzbar.",
+        "links": [
+          "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
+        ]
+      },
+      {
+        "title": "Tesla zeigt Optimus Gen 3 beim Fußballspielen als Video-Demo",
+        "originalTitle": "Optimus Gen 3 plays soccer [video]",
+        "category": "Hardware",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "mehrere Quellen",
+        "source": "Hacker News Frontpage / Tesla",
+        "summary": "Auf Hacker News landete ein Video von Teslas Optimus Gen 3, das den Roboter beim Fußballspielen zeigt. Die Quelle verweist auf ein Tesla-Video und einen dazugehörigen X-Post.",
+        "why": "Das ist für Video- und Social-Formate besonders relevant, weil es eine klare, visuelle Robotik-Demo ist. Solche Clips sind genau das Material, das in Creator-Feeds, Tech-Reels und Produktvideos stark funktioniert.",
+        "opportunity": "Eine kurze Reaktionsanalyse mit Fokus auf „Was kann der Roboter wirklich?“ wäre stark.",
+        "links": [
+          "https://www.youtube.com/watch?v=QdqXwaX1sqg"
+        ]
+      },
+      {
+        "title": "River veröffentlicht ein 2,66-Billionen-Parameter-Open-Weight-Modell",
+        "originalTitle": "River-1-Base: 2.66T-parameter open-weight model",
+        "category": "KI-Tools",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Community-Signal",
+        "source": "Hacker News Frontpage",
+        "summary": "River stellt mit River-1-Base ein Open-Weight-Modell mit 2,66 Billionen Parametern vor. Das Thema bekam auf Hacker News sehr viel Aufmerksamkeit.",
+        "why": "Open-Weight-Modelle sind für Entwickler, Tool-Bauer und Creator-Workflows relevant, weil sie mehr Kontrolle und potenziell eigene Hosting-Optionen ermöglichen. Die Größe des Modells zeigt außerdem, wie hart der Wettbewerb im KI-Modellmarkt geworden ist.",
+        "opportunity": "Ein Vergleichsvideo zu Open-Weight-Modellen und deren praktischer Nutzbarkeit wäre naheliegend.",
+        "links": [
+          "https://river.ai/river-1-base"
+        ]
+      },
+      {
+        "title": "Neue LLM-Tools versuchen, Antworten nur dann auszugeben, wenn sie verifizierbar sind",
+        "originalTitle": "Rsi_sunyata – Withhold LLM answers that fail recomputation",
+        "category": "Developer",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "hoch",
+        "trust": "Community-Signal",
+        "source": "Hacker News LLM",
+        "summary": "Ein GitHub-Projekt will LLM-Antworten zurückhalten, wenn sie eine erneute Berechnung nicht bestehen. Dazu kommen weitere Show-HN-Projekte rund um neuro-symbolische Kontrolle und LLM-Governance.",
+        "why": "Das ist wichtig, weil Verlässlichkeit bei KI immer stärker zum Produktmerkmal wird. Für Creator und Produktvideos ist das ein gutes Beispiel für den Trend von „demonstrieren“ zu „prüfen und absichern“.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://github.com/secondspecies02/RSI_SUNYATA"
+        ]
+      },
+      {
+        "title": "Der Energiebedarf der KI wird zu einem Macht- und Infrastrukturthema",
+        "originalTitle": "2026’s biggest power play",
+        "category": "Infrastruktur",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "The Verge AI",
+        "summary": "The Verge beschreibt, wie ein großes Meta-AI-Rechenzentrum in Louisiana ursprünglich so viel Strom verbrauchen sollte wie die Stadt New Orleans. Der Artikel ordnet ein, wie stark KI-Rechenzentren Energie- und Netzplanung beeinflussen.",
+        "why": "Das ist zentral, weil KI nicht mehr nur Software ist, sondern konkrete Infrastruktur mit realen Kosten und politischer Sprengkraft. Für Medien- und Creator-Perspektiven ist das ein starkes Thema, weil es die unsichtbare Seite von KI sichtbar macht.",
+        "opportunity": "Ein erklärendes Video über „Warum KI-Rechenzentren plötzlich Energiepolitik sind“ wäre sehr passend.",
+        "links": [
+          "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+        ]
+      }
+    ],
+    "generatedAt": "2027-01-01T13:03:28.323Z",
+    "generatedAtBerlin": "01.01.2027, 14:03",
+    "mode": "ai",
+    "sourceCount": 18,
+    "highlights": [
+      "KI erzeugt offenbar neue mathematische Ideen, die selbst Experten überraschen",
+      "TechCrunch listet gescheiterte KI-Projekte und Startups in einem KI-Friedhof auf",
+      "Tesla zeigt Optimus Gen 3 beim Fußballspielen als Video-Demo"
+    ],
+    "audioPath": "audio/briefing-2026-12-31.mp3",
+    "audioUrl": "audio/briefing-2026-12-31.mp3",
+    "audioGeneratedAt": "2027-01-01T13:04:06.616Z",
+    "audioVoice": "cedar",
+    "audioModel": "gpt-4o-mini-tts",
+    "audioScriptLength": 3900
+  },
+  {
     "date": "2026-12-30",
     "title": "KI-Security, Google-AI-Ärger und Open-Source-Tools prägen den Tag",
     "summary": "Heute dominieren Berichte über KI-Sicherheitsvorfälle, Googles wachsenden Produkt- und Plattformdruck sowie neue Open-Source- und Infrastruktur-Entwicklungen rund um LLMs. Dazu kommen ein paar relevante Creator- und Tech-Tools, aber der stärkste rote Faden bleibt: KI wird schneller integriert, aber auch häufiger zum Risiko- und Kostenfaktor.",
