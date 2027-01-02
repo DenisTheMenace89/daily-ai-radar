@@ -1,5 +1,176 @@
 [
   {
+    "date": "2027-01-01",
+    "title": "Daily Briefing: KI, Creator-Tools, Security und Tech-Regulierung",
+    "summary": "Heute dominieren vier Themen: neue Regeln für KI und Social Media, mehrere Sicherheits- und Datenschutzmeldungen rund um KI-Tools, eine mögliche Veränderung in der Developer-Infrastruktur mit dem Travis-CI-Aus sowie ein starkes Signal aus der Open-Source- und Infrastrukturwelt. Dazu kommen auffällige Diskussionen über AI-Video/Modell-Tools und die Frage, wie viel Kontrolle Creator und Nutzer über ihre Feeds und Daten behalten.",
+    "topSummary": "Am 1. Januar 2027 stehen vor allem KI-Regulierung, Datenschutz und Developer-Infrastruktur im Fokus. Gleichzeitig zeigen mehrere Meldungen, dass Creator- und Produktivitäts-Tools stärker unter Beobachtung geraten: wegen Datenabfluss, Nutzungsrechten und Plattformkontrolle. Für Denis ist das relevant, weil sich hier sowohl Video-Storys als auch praxisnahe Creator- und Tool-Checks ergeben.",
+    "implications": [
+      "KI-Produkte werden nicht nur an Features, sondern auch an Datenflüssen, Nutzungsrechten und Transparenz gemessen.",
+      "Creator-Tools und Recorder mit sensiblen Inhalten sind besonders erklärungsbedürftig, wenn Sicherheitsvorfälle öffentlich werden.",
+      "Developer-Ökosysteme können sich schnell verschieben, wenn etablierte Dienste wie CI/CD-Plattformen verschwinden.",
+      "Regulatorische Eingriffe in Feeds, Deepfakes und Frontier-AI-Transparenz werden 2027 ein zentrales Thema bleiben."
+    ],
+    "watchlist": [
+      "Wie viele weitere Plattformen 2027 bei Datenweitergabe oder Tracking-Skripten nachbessern müssen.",
+      "Ob sich nach dem Travis-CI-Aus neue Standard-Workflows bei Build- und Deploy-Pipelines durchsetzen.",
+      "Wie stark die neuen Tech-Gesetze in den US-Bundesstaaten konkrete Produktentscheidungen beeinflussen.",
+      "Ob Creator- und AI-Tooling-Anbieter ihre Terms of Service transparenter formulieren müssen."
+    ],
+    "tags": [
+      "#KI",
+      "#Security",
+      "#DeveloperTools",
+      "#CreatorTools",
+      "#Regulierung",
+      "#OpenSource"
+    ],
+    "stories": [
+      {
+        "title": "Neue Tech-Gesetze 2027 setzen KI- und Social-Media-Plattformen stärker unter Druck",
+        "originalTitle": "Meet the new tech laws of 2027",
+        "category": "Regulierung",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "The Verge AI",
+        "summary": "Mit dem Jahreswechsel gelten in vielen US-Bundesstaaten neue Regeln für KI und Social Media. Laut Quelle geht es unter anderem um Einschränkungen algorithmischer Feeds für Kinder, Transparenzpflichten für Frontier-AI-Anbieter und Vorgaben gegen undisclosed Deepfakes.",
+        "why": "Das ist relevant für alle, die mit KI-Content, Social Distribution oder Video-Formaten arbeiten: Plattformlogik und Kennzeichnung werden stärker reguliert. Für Creator und Medienproduktionen kann das Auswirkungen auf Reichweite, Format-Design und Compliance haben.",
+        "opportunity": "Eine Videoidee wäre ein kurzer Überblick: Was 2027 bei KI, Feeds und Deepfakes jetzt anders wird.",
+        "links": [
+          "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+        ]
+      },
+      {
+        "title": "Anthropic hat laut eigener Angabe versehentlich Chat- und Standortdaten an einen Dritten gesendet",
+        "originalTitle": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+        "category": "Security",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "The Verge AI",
+        "summary": "Anthropic räumt ein, Claude-Chat-Titel und Standortdaten über mehr als zwei Jahre an die Fraud-Prevention-Plattform Sift gesendet zu haben. Das Unternehmen sagt selbst, dass diese Daten nicht nötig gewesen seien.",
+        "why": "Für KI-Tools ist das ein klassisches Vertrauensproblem: Selbst scheinbar kleine Metadaten können sensibel sein. Für Creator und Produktionen, die mit Prompts, Skripten oder vertraulichen Ideen arbeiten, ist das ein wichtiges Warnsignal.",
+        "opportunity": "Denis könnte daraus ein kurzes Sicherheitsformat machen: Welche Daten KI-Tools heimlich oder unnötig mitbewegen können.",
+        "links": [
+          "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+        ]
+      },
+      {
+        "title": "Plaud meldet einen Datenvorfall bei privaten Aufnahmen und Gesprächen",
+        "originalTitle": "Plaud says a hacker may have accessed your private recordings and conversations",
+        "category": "Security",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Primärquelle",
+        "source": "The Verge AI",
+        "summary": "Plaud hat einen Datenvorfall bestätigt, bei dem ein Hacker offenbar auf private Aufnahmen, Transkriptionen und/oder KI-Zusammenfassungen zugegriffen hat. Betroffen sein können Inhalte aus Gesprächen, die mit einem Plaud-AI-Recorder aufgenommen wurden.",
+        "why": "Das ist besonders relevant für Creator, Journalist:innen und Produktionsumfelder, in denen Gespräche aufgezeichnet werden. Der Vorfall zeigt, wie sensibel KI-Recorder sind, wenn private Audio- und Transkript-Daten zentral verarbeitet werden.",
+        "opportunity": "Gute Story für einen Praxis-Check: Welche Recorder- und Notiz-Tools sind wirklich sicher genug für vertrauliche Gespräche?",
+        "links": [
+          "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+        ]
+      },
+      {
+        "title": "Travis CI will seine Online-CI/CD-Plattform bis Juni 2027 einstellen",
+        "originalTitle": "Tell HN: Travis CI shutting down by July 2027",
+        "category": "Developer",
+        "priority": "hoch",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Einzelquelle",
+        "source": "Hacker News Frontpage",
+        "summary": "Ein Nutzer berichtet über eine Mitteilung von Travis CI, wonach die Online-CI/CD-Plattform am 30. Juni 2027 nicht mehr verfügbar sein wird. Bis dahin soll der Dienst normal weiterlaufen.",
+        "why": "Für Entwicklerteams ist das ein Infrastruktur-Thema mit direktem Migrationsdruck. Wenn etablierte CI/CD-Dienste verschwinden, müssen Build-, Deploy- und Automations-Setups oft kurzfristig umgestellt werden.",
+        "opportunity": "Eine sinnvolle Beobachtung wäre ein Video über Alternativen und typische Migrationsfehler bei CI/CD-Wechseln.",
+        "links": [
+          "https://news.ycombinator.com/item?id=51150413"
+        ]
+      },
+      {
+        "title": "Eine neue Methode zur Spracherkennung kommt ohne KI und passt in 18 KiB C-Code",
+        "originalTitle": "Detecting speech without AI in just 18 KiB of C",
+        "category": "Forschung",
+        "priority": "mittel",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Einzelquelle",
+        "source": "Hacker News Frontpage",
+        "summary": "Auf Hacker News steht ein Forschungsbeitrag im Fokus, der Spracherkennung ohne KI in nur 18 KiB C-Code beschreibt. Die Aufmerksamkeit ist hoch, obwohl die Quelle zunächst auf ein technisches Paper verweist.",
+        "why": "Für Creator-Tools und Hardware-nahe Anwendungen ist das interessant, weil es zeigt, dass manche Sprachfunktionen auch sehr schlank und offline umsetzbar sind. Das kann für Edge-Geräte, Demos oder Embedded-Workflows spannend sein.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://arxiv.org/abs/2612.49265"
+        ]
+      },
+      {
+        "title": "Microsoft zeigt TRELLIS.3 als neues Tool/Projekt mit großer Aufmerksamkeit auf Hacker News",
+        "originalTitle": "TRELLIS.3",
+        "category": "KI-Tools",
+        "priority": "mittel",
+        "signal": "hoch",
+        "relevance": "mittel",
+        "trust": "Einzelquelle",
+        "source": "Hacker News Frontpage",
+        "summary": "TRELLIS.3 ist auf Hacker News stark sichtbar und kommt von Microsoft. Die Quelle selbst liefert nur den Projekttitel, aber das Interesse der Community ist deutlich.",
+        "why": "Auch ohne Details ist die hohe Resonanz ein Signal, dass das Projekt für KI-Workflows oder kreative Anwendungen relevant sein könnte. Solche Tools sind oft interessant für Produktvideo-Tests, wenn sie visuell oder praktisch gut demonstrierbar sind.",
+        "opportunity": "Nur beobachten.",
+        "links": [
+          "https://microsoft.github.io/TRELLIS.3/"
+        ]
+      },
+      {
+        "title": "Hacker News diskutiert, dass Grok-Nutzungsbedingungen ein weitreichendes Nutzungsrecht an Inhalten beanspruchen",
+        "originalTitle": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+        "category": "Regulierung",
+        "priority": "mittel",
+        "signal": "hoch",
+        "relevance": "hoch",
+        "trust": "Community-Signal",
+        "source": "Hacker News Frontpage",
+        "summary": "Die Diskussion dreht sich um Nutzungsbedingungen von Grok, die laut Titel ein unwiderrufliches Recht zur Nutzung, Vervielfältigung und Weiterverbreitung von Nutzerinhalten beanspruchen. Die eigentliche Debatte entsteht auf Basis der Terms of Service-Quelle und der HN-Aufmerksamkeit.",
+        "why": "Für Creator ist das besonders relevant, weil damit die Frage aufkommt, was mit Skripten, Texten, Rohideen oder anderen Inputs in KI-Tools passiert. Gerade bei Medien- und Videoarbeit ist die Vertrags- und Rechtefrage zentral.",
+        "opportunity": "Eine gute Videoidee wäre ein Rechte-Check: Welche KI-Tools beanspruchen was an deinen Inhalten?",
+        "links": [
+          "https://spacexsi.com/legal/terms-of-service"
+        ]
+      },
+      {
+        "title": "Social-Media-Nutzer können ihre Feeds stärker selbst kontrollieren statt nur auszusteigen",
+        "originalTitle": "How to regain control of your feed if you’re sticking with social media",
+        "category": "Plattformen",
+        "priority": "niedrig",
+        "signal": "mittel",
+        "relevance": "mittel",
+        "trust": "Primärquelle",
+        "source": "TechCrunch AI",
+        "summary": "TechCrunch beschreibt Möglichkeiten, den eigenen Social-Media-Feed wieder stärker zu kontrollieren, ohne die Plattformen komplett zu verlassen. Im Kern geht es um Nutzerkontrolle statt radikalem Ausstieg.",
+        "why": "Für Creator ist Feed-Kontrolle relevant, weil Distribution, Relevanz und Nutzererlebnis direkt zusammenhängen. Das Thema passt außerdem gut zu der größeren Debatte um algorithmische Kontrolle und Plattformmacht.",
+        "opportunity": "Ein kurzes Creator-Format könnte zeigen, wie man den eigenen Feed und damit auch die Content-Umgebung bewusster steuert.",
+        "links": [
+          "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
+        ]
+      }
+    ],
+    "generatedAt": "2027-01-02T11:41:17.312Z",
+    "generatedAtBerlin": "02.01.2027, 12:41",
+    "mode": "ai",
+    "sourceCount": 15,
+    "highlights": [
+      "Neue Tech-Gesetze 2027 setzen KI- und Social-Media-Plattformen stärker unter Druck",
+      "Anthropic hat laut eigener Angabe versehentlich Chat- und Standortdaten an einen Dritten gesendet",
+      "Plaud meldet einen Datenvorfall bei privaten Aufnahmen und Gesprächen"
+    ],
+    "audioPath": "audio/briefing-2027-01-01.mp3",
+    "audioUrl": "audio/briefing-2027-01-01.mp3",
+    "audioGeneratedAt": "2027-01-02T11:41:52.125Z",
+    "audioVoice": "cedar",
+    "audioModel": "gpt-4o-mini-tts",
+    "audioScriptLength": 3900
+  },
+  {
     "date": "2026-12-31",
     "title": "Daily Briefing: KI-Großmodelle, Robotik und der Energiehunger der AI-Industrie",
     "summary": "Zum Jahresende prägen vor allem große KI-Modelle, neue Tools für LLM-Entwicklung und die wachsenden Infrastrukturkosten das Bild. Dazu kommen Robotik-Demos, ein Blick auf die Unicorn-Welle 2026 und ein Report über den Energiebedarf der AI-Industrie.",
